@@ -1,0 +1,21 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Food_Wildmeat_Raw.name"
+  },
+  "Icon": "Icons/ItemsGenerated/Food_Wildmeat_Raw.png",
+  "Quality": "Technical",
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Solid",
+    "DrawType": "Model",
+    "Opacity": "Transparent",
+    "CustomModel": "Blocks/HS_Gancho/Montones/HS_Monte_Carne_3.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Blocks/HS_Gancho/Montones/HS_Monte_Carne.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 1.0
+  }
+}

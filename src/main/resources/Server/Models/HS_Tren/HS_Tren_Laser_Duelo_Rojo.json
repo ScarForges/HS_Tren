@@ -1,0 +1,30 @@
+{
+ "Model": "VFX/HS_Tren/Laser/Duelo_Rojo.blockymodel",
+ "Texture": "VFX/HS_Tren/Laser/Laser.png",
+ "EyeHeight": 0,
+ "HitBox": {
+  "Min": {
+   "X": -2,
+   "Y": -2,
+   "Z": -2
+  },
+  "Max": {
+   "X": 2,
+   "Y": 2,
+   "Z": 2
+  }
+ },
+ "MinScale": 0.05,
+ "MaxScale": 64,
+ "Light": {
+  "Color": "#f42"
+ },
+ "Particles": [
+  {
+   "TargetEntityPart": "Self",
+   "SystemId": "HS_Tren_Laser_Brillo",
+   "Scale": 0.6,
+   "TargetNodeName": "Luz"
+  }
+ ]
+}

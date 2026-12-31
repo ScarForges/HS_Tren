@@ -1,0 +1,15 @@
+{
+ "Spawners": [
+  {
+   "SpawnerId": "HS_Tren_Choque_Halo"
+  },
+  {
+   "SpawnerId": "HS_Tren_Choque_Chispa_Roja"
+  },
+  {
+   "SpawnerId": "HS_Tren_Choque_Chispa_Azul"
+  }
+ ],
+ "CullDistance": 260.0,
+ "IsImportant": true
+}

@@ -1,0 +1,23 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Gem_Sparks",
+      "LifeSpan": {
+        "Min": 2.5,
+        "Max": 2.5
+      },
+      "FixedRotation": true
+    },
+    {
+      "SpawnerId": "Block_Treasure_Glitter",
+      "LifeSpan": {
+        "Min": 2.5,
+        "Max": 2.5
+      },
+      "PositionOffset": {
+        "Y": 0.6
+      }
+    }
+  ],
+  "CullDistance": 70
+}

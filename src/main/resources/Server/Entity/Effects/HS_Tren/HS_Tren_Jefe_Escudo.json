@@ -1,0 +1,8 @@
+{
+ "RemovalBehavior": "Infinite",
+ "Infinite": true,
+ "ApplicationEffects": {
+  "ModelVFXId": "HS_Tren_Jefe_Escudo_VFX"
+ },
+ "OverlapBehavior": "Overwrite"
+}

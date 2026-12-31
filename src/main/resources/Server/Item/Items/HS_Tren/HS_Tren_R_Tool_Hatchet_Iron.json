@@ -1,0 +1,43 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Tool_Hatchet_Iron.name",
+    "Description": "server.items.Tool_Hatchet_Crude.description"
+  },
+  "Variant": true,
+  "Parent": "Tool_Hatchet_Iron",
+  "Recipe": {
+    "Input": [
+      {
+        "ItemId": "Ingredient_Bar_Iron",
+        "Quantity": 3
+      },
+      {
+        "ItemId": "Ingredient_Stick",
+        "Quantity": 2
+      },
+      {
+        "ItemId": "Ingredient_Leather_Medium",
+        "Quantity": 1
+      }
+    ],
+    "Output": [
+      {
+        "ItemId": "Tool_Hatchet_Iron",
+        "Quantity": 1
+      }
+    ],
+    "OutputQuantity": 1,
+    "BenchRequirement": [
+      {
+        "Type": "Crafting",
+        "Id": "HS_Tren_Mesa_Taller",
+        "Categories": [
+          "HS_Tren_Herramientas"
+        ]
+      }
+    ],
+    "TimeSeconds": 1,
+    "KnowledgeRequired": false
+  },
+  "Icon": "Icons/ItemsGenerated/Tool_Hatchet_Iron.png"
+}

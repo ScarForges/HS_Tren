@@ -1,0 +1,12 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "HS_Tren_Niebla_Baja",
+      "LifeSpan": {
+        "Min": 1.2,
+        "Max": 1.2
+      }
+    }
+  ],
+  "CullDistance": 160
+}

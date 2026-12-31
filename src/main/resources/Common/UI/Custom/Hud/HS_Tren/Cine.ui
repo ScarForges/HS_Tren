@@ -1,0 +1,5 @@
+Group #CineRaiz {
+  Anchor: (Left: 0, Right: 0, Top: 0, Bottom: 0);
+  Group #CineArriba { Anchor: (Left: 0, Right: 0, Top: 0, Height: 64); Background: #000000; }
+  Group #CineAbajo { Anchor: (Left: 0, Right: 0, Bottom: 0, Height: 64); Background: #000000; }
+}

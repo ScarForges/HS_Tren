@@ -1,0 +1,20 @@
+{
+ "Model": "VFX/HS_Tren/Acoso/Marco.blockymodel",
+ "Texture": "VFX/HS_Tren/Acoso/Marco.png",
+ "EyeHeight": 0,
+ "HitBox": {
+  "Min": {
+   "X": -0.04,
+   "Y": -0.25,
+   "Z": -0.25
+  },
+  "Max": {
+   "X": 0.04,
+   "Y": 0.25,
+   "Z": 0.25
+  }
+ },
+ "MinScale": 0.05,
+ "MaxScale": 64,
+ "Icon": "Icons/ModelsGenerated/HS_Tren_Acoso_Marco_Hueco.png"
+}

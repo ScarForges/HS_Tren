@@ -1,0 +1,184 @@
+{
+  "RenderMode": "BlendLinear",
+  "EmitOffset": {
+    "X": {
+      "Min": 0,
+      "Max": 3.0
+    },
+    "Y": {
+      "Min": 0,
+      "Max": 3.0
+    },
+    "Z": {
+      "Min": 0,
+      "Max": 3.0
+    }
+  },
+  "ParticleRotationInfluence": "Billboard",
+  "LinearFiltering": true,
+  "LightInfluence": 1,
+  "ParticleRotateWithSpawner": false,
+  "TrailSpawnerPositionMultiplier": 1,
+  "TrailSpawnerRotationMultiplier": 1,
+  "MaxConcurrentParticles": 60,
+  "ParticleLifeSpan": {
+    "Min": 3.5,
+    "Max": 5.0
+  },
+  "SpawnRate": {
+    "Min": 8,
+    "Max": 12
+  },
+  "InitialVelocity": {
+    "Speed": {
+      "Min": 0.3,
+      "Max": 0.9
+    },
+    "Yaw": {
+      "Min": 0,
+      "Max": 360
+    },
+    "Pitch": {
+      "Min": -10,
+      "Max": 10
+    }
+  },
+  "Attractors": [
+    {
+      "Position": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      },
+      "RadialAxis": {
+        "X": 0,
+        "Y": 1,
+        "Z": 0
+      },
+      "Radius": 0,
+      "RadialAcceleration": 0,
+      "RadialTangentAcceleration": 0.3,
+      "RadialImpulse": 0,
+      "LinearAcceleration": {
+        "X": 0,
+        "Y": 0.05,
+        "Z": 0
+      },
+      "DampingMultiplier": {
+        "X": 0.97,
+        "Y": 0.97,
+        "Z": 0.97
+      }
+    }
+  ],
+  "Particle": {
+    "Texture": "Particles/Textures/Smoke/Smoke.png",
+    "FrameSize": {
+      "Width": 64,
+      "Height": 64
+    },
+    "ScaleRatioConstraint": "Preserved",
+    "UVOption": "RandomFlipU",
+    "Animation": {
+      "0": {
+        "FrameIndex": {
+          "Min": 0,
+          "Max": 0
+        },
+        "Opacity": 0,
+        "Color": "#cfd3d6",
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          },
+          "Y": {
+            "Min": 1,
+            "Max": 1
+          }
+        },
+        "Rotation": {
+          "X": {
+            "Min": 0,
+            "Max": 0
+          },
+          "Y": {
+            "Min": 0,
+            "Max": 0
+          },
+          "Z": {
+            "Min": 0,
+            "Max": 0
+          }
+        }
+      },
+      "100": {
+        "Opacity": 0,
+        "Color": "#9aa0a5",
+        "Scale": {
+          "X": {
+            "Min": 2.2,
+            "Max": 2.8
+          },
+          "Y": {
+            "Min": 2.2,
+            "Max": 2.8
+          }
+        },
+        "Rotation": {
+          "X": {
+            "Min": 0,
+            "Max": 0
+          },
+          "Y": {
+            "Min": 0,
+            "Max": 0
+          },
+          "Z": {
+            "Min": 90,
+            "Max": 200
+          }
+        }
+      },
+      "12": {
+        "Opacity": 0.45
+      },
+      "60": {
+        "Opacity": 0.315,
+        "Color": "#9aa0a5"
+      }
+    },
+    "InitialAnimationFrame": {
+      "Rotation": {
+        "X": {
+          "Min": 0,
+          "Max": 0
+        },
+        "Y": {
+          "Min": 0,
+          "Max": 0
+        },
+        "Z": {
+          "Min": 0,
+          "Max": 90
+        }
+      },
+      "Scale": {
+        "X": {
+          "Min": 1.6,
+          "Max": 2.4
+        },
+        "Y": {
+          "Min": 1.6,
+          "Max": 2.4
+        }
+      },
+      "Opacity": 1,
+      "Color": "#cfd3d6",
+      "FrameIndex": {
+        "Min": 0,
+        "Max": 0
+      }
+    }
+  }
+}

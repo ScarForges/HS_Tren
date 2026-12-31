@@ -1,0 +1,14 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/HS_Tren/HS_Tren_Arranque.ogg"
+      ],
+      "Volume": 0
+    }
+  ],
+  "Parent": "SFX_Attn_Loud",
+  "PreventSoundInterruption": true,
+  "MaxInstance": 1,
+  "Volume": 0
+}

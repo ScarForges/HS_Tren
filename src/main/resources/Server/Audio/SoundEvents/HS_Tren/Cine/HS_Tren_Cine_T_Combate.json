@@ -1,0 +1,33 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/HS_Tren/Tren/Tension.ogg"
+      ],
+      "Volume": -12,
+      "Looping": true,
+      "RandomSettings": {
+        "MaxStartOffset": 5
+      },
+      "FadeIn": 1.0
+    }
+  ],
+  "Parent": "SFX_Attn_Loud",
+  "AudioCategory": "AudioCat_SFX",
+  "PreventSoundInterruption": true,
+  "MaxInstance": 1,
+  "Volume": 0,
+  "StartAttenuationDistance": 60,
+  "MaxDistance": 140,
+  "DuckingRules": [
+    {
+      "TargetCategory": "AudioCat_Ambient",
+      "DuckingVolumeDb": -5,
+      "AttackMs": 900,
+      "HoldMs": 1500,
+      "ReleaseMs": 2500,
+      "Curve": "SCurve",
+      "ReleaseCurve": "SCurve"
+    }
+  ]
+}

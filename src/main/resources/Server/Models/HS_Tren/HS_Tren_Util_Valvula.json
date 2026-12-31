@@ -1,0 +1,38 @@
+{
+ "Model": "Items/HS_Tren/Faenas/Valvula.blockymodel",
+ "Texture": "Items/HS_Tren/Faenas/Valvula.png",
+ "MinScale": 0.05,
+ "MaxScale": 3,
+ "EyeHeight": 0,
+ "HitBox": {
+  "Min": {
+   "X": -0.6,
+   "Y": 0,
+   "Z": -0.5
+  },
+  "Max": {
+   "X": 0.6,
+   "Y": 1.8,
+   "Z": 0.5
+  }
+ },
+ "Particles": [
+  {
+   "SystemId": "Goblin_Decorative_Steam",
+   "PositionOffset": {
+    "Y": 1.8
+   }
+  },
+  {
+   "SystemId": "Goblin_Decorative_Steam",
+   "PositionOffset": {
+    "Y": 1.35
+   },
+   "Scale": 0.6
+  }
+ ],
+ "Light": {
+  "Color": "#f83",
+  "Radius": 3
+ }
+}

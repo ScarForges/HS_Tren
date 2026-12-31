@@ -1,0 +1,19 @@
+{
+ "Model": "NPC/HS_Tren/Piloto/Piloto_Invisible.blockymodel",
+ "Texture": "Characters/Player_Textures/Player_Greyscale.png",
+ "EyeHeight": 0,
+ "HitBox": {
+  "Min": {
+   "X": -1,
+   "Y": -1,
+   "Z": -1
+  },
+  "Max": {
+   "X": 1,
+   "Y": 1,
+   "Z": 1
+  }
+ },
+ "MinScale": 1,
+ "MaxScale": 1
+}

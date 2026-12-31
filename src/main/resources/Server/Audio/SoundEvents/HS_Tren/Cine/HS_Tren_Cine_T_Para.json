@@ -1,0 +1,83 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/HS_Tren/Tren/Vapor_Largo_01.ogg",
+        "Sounds/HS_Tren/Tren/Vapor_Largo_02.ogg",
+        "Sounds/HS_Tren/Tren/Vapor_Largo_03.ogg"
+      ],
+      "Volume": 0,
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1
+      },
+      "RoundRobinHistorySize": 1
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Tren/Vapor_01.ogg",
+        "Sounds/HS_Tren/Tren/Vapor_02.ogg",
+        "Sounds/HS_Tren/Tren/Vapor_03.ogg",
+        "Sounds/HS_Tren/Tren/Vapor_04.ogg",
+        "Sounds/HS_Tren/Tren/Vapor_05.ogg",
+        "Sounds/HS_Tren/Tren/Vapor_06.ogg"
+      ],
+      "Volume": -4,
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1
+      },
+      "RoundRobinHistorySize": 1,
+      "StartDelay": 0.9
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/Vapor_01_Baja3.ogg",
+        "Sounds/HS_Tren/Cine/Vapor_02_Baja3.ogg",
+        "Sounds/HS_Tren/Cine/Vapor_03_Baja3.ogg",
+        "Sounds/HS_Tren/Cine/Vapor_04_Baja3.ogg",
+        "Sounds/HS_Tren/Cine/Vapor_05_Baja3.ogg",
+        "Sounds/HS_Tren/Cine/Vapor_06_Baja3.ogg"
+      ],
+      "Volume": -8,
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1
+      },
+      "RoundRobinHistorySize": 1,
+      "StartDelay": 1.7
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/Enganche_01_Baja3.ogg",
+        "Sounds/HS_Tren/Cine/Enganche_02_Baja3.ogg",
+        "Sounds/HS_Tren/Cine/Enganche_03_Baja3.ogg",
+        "Sounds/HS_Tren/Cine/Enganche_04_Baja3.ogg"
+      ],
+      "Volume": -4,
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1
+      },
+      "RoundRobinHistorySize": 1,
+      "StartDelay": 0.2
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/Block_Hit_Weight_Baja3.ogg"
+      ],
+      "Volume": 6,
+      "RandomSettings": {
+        "MinPitch": -1.0,
+        "MaxPitch": 1.0
+      }
+    }
+  ],
+  "Parent": "SFX_Attn_Loud",
+  "AudioCategory": "AudioCat_SFX",
+  "PreventSoundInterruption": true,
+  "MaxInstance": 1,
+  "Volume": 0,
+  "StartAttenuationDistance": 20,
+  "MaxDistance": 60
+}

@@ -1,0 +1,19 @@
+{
+ "Model": "Items/HS_Tren/Troncos/Aviso.blockymodel",
+ "Texture": "Items/HS_Tren/Troncos/Aviso.png",
+ "EyeHeight": 0,
+ "HitBox": {
+  "Min": {
+   "X": -1.9,
+   "Y": 0,
+   "Z": -4.6
+  },
+  "Max": {
+   "X": 1.9,
+   "Y": 0.3,
+   "Z": 4.6
+  }
+ },
+ "MinScale": 0.05,
+ "MaxScale": 12
+}

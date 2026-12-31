@@ -1,0 +1,30 @@
+{
+ "Model": "VFX/HS_Tren/Laser/Rojo.blockymodel",
+ "Texture": "VFX/HS_Tren/Laser/Laser.png",
+ "EyeHeight": 0,
+ "HitBox": {
+  "Min": {
+   "X": -3,
+   "Y": -3,
+   "Z": -3
+  },
+  "Max": {
+   "X": 3,
+   "Y": 3,
+   "Z": 3
+  }
+ },
+ "MinScale": 0.05,
+ "MaxScale": 64,
+ "Light": {
+  "Color": "#f42"
+ },
+ "Particles": [
+  {
+   "TargetEntityPart": "Self",
+   "SystemId": "HS_Tren_Laser_Brillo",
+   "Scale": 1,
+   "TargetNodeName": "Luz"
+  }
+ ]
+}

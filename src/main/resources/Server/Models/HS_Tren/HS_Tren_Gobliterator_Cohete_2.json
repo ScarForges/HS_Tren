@@ -1,0 +1,510 @@
+{
+ "Model": "NPC/Boss/Goblin_Gobliterator/Models/Model.blockymodel",
+ "Texture": "NPC/Boss/Goblin_Gobliterator/Models/Texture.png",
+ "EyeHeight": 4.5,
+ "CrouchOffset": -0.4,
+ "HitBox": {
+  "Max": {
+   "X": 1.2,
+   "Y": 4.25,
+   "Z": 1.2
+  },
+  "Min": {
+   "X": -1.2,
+   "Y": 0,
+   "Z": -1.2
+  }
+ },
+ "Camera": {
+  "PositionOffset": {
+   "X": 0.55,
+   "Y": 0.2,
+   "Z": 4
+  }
+ },
+ "MinScale": 1,
+ "MaxScale": 1,
+ "Light": {
+  "Color": "#ddb"
+ },
+ "DefaultAttachments": [
+  {
+   "Model": "NPC/Boss/Goblin_Gobliterator/Models/Attachments/Goblin_Pilot_Attachment.blockymodel",
+   "Texture": "NPC/Boss/Goblin_Gobliterator/Models/Attachments/Goblin_Pilot_Attachment_Texture.png"
+  },
+  {
+   "Model": "NPC/HS_Tren/Jefe/Piernas.blockymodel",
+   "Texture": "NPC/HS_Tren/Jefe/Piernas.png"
+  },
+  {
+   "Model": "NPC/HS_Tren/Jefe/Mochila.blockymodel",
+   "Texture": "NPC/HS_Tren/Jefe/Mochila.png"
+  },
+  {
+   "Model": "NPC/Boss/Goblin_Gobliterator/Models/Attachments/Gobliterator_Saw_R.blockymodel",
+   "Texture": "NPC/Boss/Goblin_Gobliterator/Models/Texture.png"
+  },
+  {
+   "Model": "NPC/Boss/Goblin_Gobliterator/Models/Attachments/Gobliterator_Saw_L.blockymodel",
+   "Texture": "NPC/Boss/Goblin_Gobliterator/Models/Texture.png"
+  }
+ ],
+ "Particles": [
+  {
+   "TargetEntityPart": "Self",
+   "SystemId": "HS_Tren_Jefe_Llama",
+   "Scale": 0.859,
+   "TargetNodeName": "HS-Grande-L-Fuego"
+  },
+  {
+   "TargetEntityPart": "Self",
+   "SystemId": "HS_Tren_Jefe_Llama",
+   "Scale": 0.55,
+   "TargetNodeName": "HS-Lado-L-Fuego"
+  },
+  {
+   "TargetEntityPart": "Self",
+   "SystemId": "HS_Tren_Jefe_Llama",
+   "Scale": 0.859,
+   "TargetNodeName": "HS-Grande-R-Fuego"
+  },
+  {
+   "TargetEntityPart": "Self",
+   "SystemId": "HS_Tren_Jefe_Llama",
+   "Scale": 0.55,
+   "TargetNodeName": "HS-Lado-R-Fuego"
+  },
+  {
+   "TargetEntityPart": "Self",
+   "SystemId": "HS_Tren_Jefe_Llama",
+   "Scale": 0.395,
+   "TargetNodeName": "HS-Pie-L1-Fuego"
+  },
+  {
+   "TargetEntityPart": "Self",
+   "SystemId": "HS_Tren_Jefe_Llama",
+   "Scale": 0.395,
+   "TargetNodeName": "HS-Pie-L2-Fuego"
+  },
+  {
+   "TargetEntityPart": "Self",
+   "SystemId": "HS_Tren_Jefe_Llama",
+   "Scale": 0.395,
+   "TargetNodeName": "HS-Pie-R1-Fuego"
+  },
+  {
+   "TargetEntityPart": "Self",
+   "SystemId": "HS_Tren_Jefe_Llama",
+   "Scale": 0.395,
+   "TargetNodeName": "HS-Pie-R2-Fuego"
+  }
+ ],
+ "AnimationSets": {
+  "Idle": {
+   "Animations": [
+    {
+     "Animation": "NPC/HS_Tren/Jefe/Vuela.blockyanim",
+     "Looping": true
+    }
+   ]
+  },
+  "SawChargePrepare": {
+   "Animations": [
+    {
+     "Animation": "NPC/Boss/Goblin_Gobliterator/Animations/Attacks/Saw_Charge/Saw_Charge_Entry.blockyanim",
+     "Looping": false,
+     "SoundEventId": "SFX_Gobliterator_Saw_Charge_Pre"
+    }
+   ]
+  },
+  "SawCharge": {
+   "Animations": [
+    {
+     "Animation": "NPC/Boss/Goblin_Gobliterator/Animations/Attacks/Saw_Charge/Saw_Charge_Charging.blockyanim",
+     "Looping": true,
+     "Weight": 5
+    }
+   ]
+  },
+  "SawChargeCrash": {
+   "Animations": [
+    {
+     "Animation": "NPC/Boss/Goblin_Gobliterator/Animations/Attacks/Saw_Charge/Saw_Charge_Crash.blockyanim",
+     "Looping": false,
+     "SoundEventId": "SFX_Gobliterator_Saw_Charge_End"
+    }
+   ]
+  },
+  "SawChargeMiss": {
+   "Animations": [
+    {
+     "Animation": "NPC/Boss/Goblin_Gobliterator/Animations/Attacks/Saw_Charge/Saw_Charge_Recover.blockyanim",
+     "Looping": false,
+     "SoundEventId": "SFX_Gobliterator_Saw_Charge_End"
+    }
+   ]
+  },
+  "SawChargeImpact": {
+   "Animations": [
+    {
+     "Animation": "NPC/Boss/Goblin_Gobliterator/Animations/Attacks/Saw_Charge/Saw_Charge_Crash.blockyanim",
+     "Looping": false,
+     "SoundEventId": "SFX_Gobliterator_Saw_Charge_End"
+    }
+   ]
+  },
+  "Walk": {
+   "Animations": [
+    {
+     "Animation": "NPC/HS_Tren/Jefe/Vuela.blockyanim",
+     "Looping": true
+    }
+   ]
+  },
+  "WalkBackward": {
+   "Animations": [
+    {
+     "Animation": "NPC/HS_Tren/Jefe/Vuela.blockyanim",
+     "Looping": true
+    }
+   ]
+  },
+  "Run": {
+   "Animations": [
+    {
+     "Animation": "NPC/HS_Tren/Jefe/Vuela.blockyanim",
+     "Looping": true
+    }
+   ]
+  },
+  "RunBackward": {
+   "Animations": [
+    {
+     "Animation": "NPC/HS_Tren/Jefe/Vuela.blockyanim",
+     "Looping": true
+    }
+   ]
+  },
+  "Sprint": {
+   "Animations": [
+    {
+     "Animation": "NPC/HS_Tren/Jefe/Vuela.blockyanim",
+     "Looping": true
+    }
+   ]
+  },
+  "Crouch": {
+   "Animations": [
+    {
+     "Animation": "NPC/Undead/Shadow_Knight/Animations/Default/Crouch.blockyanim",
+     "BlendingDuration": 0.1
+    }
+   ]
+  },
+  "CrouchWalk": {
+   "Animations": [
+    {
+     "Animation": "NPC/Undead/Shadow_Knight/Animations/Default/Crouch_Walk.blockyanim",
+     "BlendingDuration": 0.1
+    }
+   ]
+  },
+  "CrouchWalkBackward": {
+   "Animations": [
+    {
+     "Animation": "NPC/Undead/Shadow_Knight/Animations/Default/Crouch_Walk_Backward.blockyanim",
+     "BlendingDuration": 0.1
+    }
+   ]
+  },
+  "Jump": {
+   "Animations": [
+    {
+     "Animation": "NPC/HS_Tren/Jefe/Vuela.blockyanim",
+     "Looping": true
+    }
+   ]
+  },
+  "JumpWalk": {
+   "Animations": [
+    {
+     "Animation": "NPC/HS_Tren/Jefe/Vuela.blockyanim",
+     "Looping": true
+    }
+   ]
+  },
+  "JumpRun": {
+   "Animations": [
+    {
+     "Animation": "NPC/HS_Tren/Jefe/Vuela.blockyanim",
+     "Looping": true
+    }
+   ]
+  },
+  "Fall": {
+   "Animations": [
+    {
+     "Animation": "NPC/HS_Tren/Jefe/Vuela.blockyanim",
+     "Looping": true
+    }
+   ]
+  },
+  "FallFar": {
+   "Animations": [
+    {
+     "Animation": "NPC/HS_Tren/Jefe/Vuela.blockyanim",
+     "Looping": true
+    }
+   ]
+  },
+  "Alerted": {
+   "Animations": [
+    {
+     "Animation": "NPC/Undead/Shadow_Knight/Animations/Default/Alerted.blockyanim",
+     "Looping": false
+    }
+   ]
+  },
+  "FlyIdle": {
+   "Animations": [
+    {
+     "Animation": "NPC/HS_Tren/Jefe/Vuela.blockyanim",
+     "Looping": true
+    }
+   ]
+  },
+  "Fly": {
+   "Animations": [
+    {
+     "Animation": "NPC/HS_Tren/Jefe/Vuela.blockyanim",
+     "Looping": true
+    }
+   ]
+  },
+  "FlyBackward": {
+   "Animations": [
+    {
+     "Animation": "NPC/HS_Tren/Jefe/Vuela.blockyanim",
+     "Looping": true
+    }
+   ]
+  },
+  "FlyFast": {
+   "Animations": [
+    {
+     "Animation": "NPC/HS_Tren/Jefe/Vuela.blockyanim",
+     "Looping": true
+    }
+   ]
+  },
+  "ClimbIdle": {
+   "Animations": [
+    {
+     "Animation": "NPC/Undead/Shadow_Knight/Animations/Climb/Climb_Idle.blockyanim",
+     "Speed": 0.5
+    }
+   ]
+  },
+  "ClimbUp": {
+   "Animations": [
+    {
+     "Animation": "NPC/Undead/Shadow_Knight/Animations/Climb/Climb_Up.blockyanim"
+    }
+   ]
+  },
+  "ClimbDown": {
+   "Animations": [
+    {
+     "Animation": "NPC/Undead/Shadow_Knight/Animations/Climb/Climb_Down.blockyanim"
+    }
+   ]
+  },
+  "ClimbLeft": {
+   "Animations": [
+    {
+     "Animation": "NPC/Undead/Shadow_Knight/Animations/Climb/Climb_Left.blockyanim"
+    }
+   ]
+  },
+  "ClimbRight": {
+   "Animations": [
+    {
+     "Animation": "NPC/Undead/Shadow_Knight/Animations/Climb/Climb_Right.blockyanim"
+    }
+   ]
+  },
+  "Death": {
+   "Animations": [
+    {
+     "Animation": "NPC/Boss/Goblin_Gobliterator/Animations/Phase_1/Death.blockyanim",
+     "Looping": false
+    }
+   ]
+  },
+  "Spawn": {
+   "Animations": [
+    {
+     "Animation": "NPC/Undead/Shadow_Knight/Animations/Default/Spawn.blockyanim",
+     "Looping": false,
+     "BlendingDuration": 0
+    }
+   ]
+  },
+  "SwimIdle": {
+   "Animations": [
+    {
+     "Animation": "NPC/Undead/Shadow_Knight/Animations/Swim/Swim_Idle.blockyanim"
+    }
+   ]
+  },
+  "Swim": {
+   "Animations": [
+    {
+     "Speed": 0.6,
+     "Animation": "NPC/Undead/Shadow_Knight/Animations/Swim/Swim.blockyanim"
+    }
+   ]
+  },
+  "SwimBackward": {
+   "Animations": [
+    {
+     "Speed": 1,
+     "Animation": "NPC/Undead/Shadow_Knight/Animations/Swim/Swim_Backward.blockyanim"
+    }
+   ]
+  },
+  "SwimFast": {
+   "Animations": [
+    {
+     "Speed": 0.6,
+     "Animation": "NPC/Undead/Shadow_Knight/Animations/Swim/Swim_Fast.blockyanim"
+    }
+   ]
+  },
+  "SwimJump": {
+   "Animations": [
+    {
+     "BlendingDuration": 0.1,
+     "Looping": false,
+     "Speed": 0.8,
+     "Animation": "NPC/Undead/Shadow_Knight/Animations/Swim/Swim_Jump.blockyanim"
+    }
+   ]
+  },
+  "SwimFloat": {
+   "Animations": [
+    {
+     "Animation": "NPC/Undead/Shadow_Knight/Animations/Swim/Swim_Float.blockyanim"
+    }
+   ]
+  },
+  "SwimSink": {
+   "Animations": [
+    {
+     "Animation": "NPC/Undead/Shadow_Knight/Animations/Swim/Swim_Sink.blockyanim"
+    }
+   ]
+  },
+  "SwimDive": {
+   "Animations": [
+    {
+     "Speed": 0.6,
+     "Animation": "NPC/Undead/Shadow_Knight/Animations/Swim/Swim.blockyanim"
+    }
+   ]
+  },
+  "SwimDiveBackward": {
+   "Animations": [
+    {
+     "Speed": 1,
+     "Animation": "NPC/Undead/Shadow_Knight/Animations/Swim/Swim_Backward.blockyanim"
+    }
+   ]
+  },
+  "SwimDiveFast": {
+   "Animations": [
+    {
+     "Speed": 0.6,
+     "Animation": "NPC/Undead/Shadow_Knight/Animations/Swim/Swim_Dive_Fast.blockyanim"
+    }
+   ]
+  },
+  "DeathSwim": {
+   "Animations": [
+    {
+     "Animation": "NPC/Undead/Shadow_Knight/Animations/Damage/Death_Swim.blockyanim",
+     "Looping": false
+    }
+   ]
+  },
+  "DeathDrown": {
+   "Animations": [
+    {
+     "Animation": "NPC/Undead/Shadow_Knight/Animations/Damage/Death_Drown.blockyanim",
+     "Looping": false
+    }
+   ]
+  },
+  "DeathFly": {
+   "Animations": [
+    {
+     "Animation": "NPC/Undead/Shadow_Knight/Animations/Damage/Death_Fly.blockyanim",
+     "BlendingDuration": 0.6
+    }
+   ]
+  },
+  "DeathFlyImpact": {
+   "Animations": [
+    {
+     "Looping": false,
+     "BlendingDuration": 0.05,
+     "Animation": "NPC/Undead/Shadow_Knight/Animations/Damage/Death_Fly_Impact.blockyanim"
+    }
+   ]
+  },
+  "PhaseTransitionStart": {
+   "Animations": [
+    {
+     "Animation": "NPC/Boss/Goblin_Gobliterator/Animations/Attacks/Phase_Transition/Phase_Transition_Start.blockyanim",
+     "Looping": false,
+     "BlendingDuration": 0,
+     "SoundEventId": "SFX_Gobliterator_Stagger"
+    }
+   ]
+  },
+  "SawPhaseTransition": {
+   "Animations": [
+    {
+     "Animation": "NPC/Boss/Goblin_Gobliterator/Animations/Attacks/Phase_Transition/Phase2_Transition.blockyanim",
+     "Looping": false,
+     "BlendingDuration": 0
+    }
+   ]
+  },
+  "P2toP3_Fall": {
+   "Animations": [
+    {
+     "Animation": "NPC/Boss/Goblin_Gobliterator/Animations/Attacks/Phase_Transition/P2toP3_Fall.blockyanim",
+     "Looping": false,
+     "BlendingDuration": 0
+    }
+   ]
+  },
+  "ArmFall": {
+   "Animations": [
+    {
+     "Animation": "NPC/Boss/Goblin_Gobliterator/Animations/Attacks/Phase_Transition/Phase1_Transition.blockyanim"
+    }
+   ]
+  },
+  "Hurt": {
+   "Animations": [
+    {
+     "Animation": "NPC/Boss/Goblin_Gobliterator/Animations/Phase_1/Hurt.blockyanim",
+     "Looping": false,
+     "BlendingDuration": 0.1
+    }
+   ]
+  }
+ }
+}

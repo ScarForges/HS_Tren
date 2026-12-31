@@ -1,0 +1,47 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Blocks/Ice/Ice_Break_01.ogg",
+        "Sounds/Blocks/Ice/Ice_Break_02.ogg",
+        "Sounds/Blocks/Ice/Ice_Break_03.ogg"
+      ],
+      "Volume": -2,
+      "RandomSettings": {
+        "MinPitch": -2,
+        "MaxPitch": 2
+      },
+      "RoundRobinHistorySize": 1
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/Ice_Hit_01_Baja5.ogg",
+        "Sounds/HS_Tren/Cine/Ice_Hit_02_Baja5.ogg",
+        "Sounds/HS_Tren/Cine/Ice_Hit_03_Baja5.ogg",
+        "Sounds/HS_Tren/Cine/Ice_Hit_04_Baja5.ogg",
+        "Sounds/HS_Tren/Cine/Ice_Hit_05_Baja5.ogg"
+      ],
+      "Volume": -4,
+      "RandomSettings": {
+        "MinPitch": -1.0,
+        "MaxPitch": 1.0
+      },
+      "RoundRobinHistorySize": 1
+    },
+    {
+      "Files": [
+        "Sounds/Blocks/Generic/Block_Hit_Weight.ogg"
+      ],
+      "Volume": 6,
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1
+      }
+    }
+  ],
+  "Parent": "SFX_Attn_VeryLoud",
+  "AudioCategory": "AudioCat_SFX",
+  "PreventSoundInterruption": true,
+  "MaxInstance": 4,
+  "Volume": -2
+}

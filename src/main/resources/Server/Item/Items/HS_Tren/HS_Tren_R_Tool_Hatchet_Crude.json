@@ -1,0 +1,43 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Tool_Hatchet_Crude.name",
+    "Description": "server.items.Tool_Hatchet_Crude.description"
+  },
+  "Variant": true,
+  "Parent": "Tool_Hatchet_Crude",
+  "Recipe": {
+    "Input": [
+      {
+        "ItemId": "Rubble_Stone",
+        "Quantity": 3
+      },
+      {
+        "ItemId": "Ingredient_Fibre",
+        "Quantity": 2
+      },
+      {
+        "ItemId": "Ingredient_Stick",
+        "Quantity": 2
+      }
+    ],
+    "Output": [
+      {
+        "ItemId": "Tool_Hatchet_Crude",
+        "Quantity": 1
+      }
+    ],
+    "OutputQuantity": 1,
+    "BenchRequirement": [
+      {
+        "Type": "Crafting",
+        "Id": "HS_Tren_Mesa_Taller",
+        "Categories": [
+          "HS_Tren_Herramientas"
+        ]
+      }
+    ],
+    "TimeSeconds": 1,
+    "KnowledgeRequired": false
+  },
+  "Icon": "Icons/ItemsGenerated/Tool_Hatchet_Crude.png"
+}

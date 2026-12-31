@@ -1,0 +1,20 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/Heartbeat_90bpm_Baja3.ogg"
+      ],
+      "Volume": 6
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/Block_Hit_Weight_Baja9.ogg"
+      ],
+      "Volume": 3
+    }
+  ],
+  "AudioCategory": "AudioCat_SFX",
+  "PreventSoundInterruption": true,
+  "MaxInstance": 3,
+  "Volume": 0
+}

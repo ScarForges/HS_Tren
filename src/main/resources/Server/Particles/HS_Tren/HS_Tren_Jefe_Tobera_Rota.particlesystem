@@ -1,0 +1,12 @@
+{
+ "Spawners": [
+  {
+   "SpawnerId": "HS_Tren_Tobera_Humo"
+  },
+  {
+   "SpawnerId": "HS_Tren_Llama_Chispa"
+  }
+ ],
+ "CullDistance": 260.0,
+ "IsImportant": true
+}

@@ -1,0 +1,18 @@
+{
+  "Model": "Items/Tools/Pickaxe/Copper.blockymodel",
+  "Texture": "Items/Tools/Pickaxe/Copper_Texture.png",
+  "HitBox": {
+    "Min": {
+      "X": -0.25,
+      "Y": 0,
+      "Z": -0.25
+    },
+    "Max": {
+      "X": 0.25,
+      "Y": 0.5,
+      "Z": 0.25
+    }
+  },
+  "MinScale": 0.05,
+  "MaxScale": 10
+}

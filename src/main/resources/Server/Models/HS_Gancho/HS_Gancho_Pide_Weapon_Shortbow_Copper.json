@@ -1,0 +1,18 @@
+{
+  "Model": "Items/Weapons/Bow/Copper.blockymodel",
+  "Texture": "Items/Weapons/Bow/Copper_Texture.png",
+  "HitBox": {
+    "Min": {
+      "X": -0.25,
+      "Y": 0,
+      "Z": -0.25
+    },
+    "Max": {
+      "X": 0.25,
+      "Y": 0.5,
+      "Z": 0.25
+    }
+  },
+  "MinScale": 0.05,
+  "MaxScale": 10
+}

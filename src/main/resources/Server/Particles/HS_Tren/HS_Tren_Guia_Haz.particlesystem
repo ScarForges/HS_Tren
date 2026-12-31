@@ -1,0 +1,9 @@
+{
+  "Spawners": [
+    { "SpawnerId": "HS_Tren_Guia_Rayo", "PositionOffset": { "Y": 4.5 }, "LifeSpan": { "Min": 1.1, "Max": 1.1 } },
+    { "SpawnerId": "HS_Tren_Guia_Suelo", "PositionOffset": { "Y": 0.05 }, "FixedRotation": true, "LifeSpan": { "Min": 1.1, "Max": 1.1 } }
+  ],
+  "BoundingRadius": 8,
+  "CullDistance": 140,
+  "IsImportant": true
+}

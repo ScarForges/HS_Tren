@@ -1,0 +1,38 @@
+{
+  "Model": "HS_Gancho_Palo",
+  "SpawnRotationOffset": {
+    "Pitch": 0,
+    "Yaw": 0.0,
+    "Roll": 0
+  },
+  "LaunchWorldSoundEventId": "SFX_Tool_Hookshot_Reel",
+  "Physics": {
+    "Type": "Standard",
+    "Gravity": 0,
+    "TerminalVelocityAir": 60,
+    "TerminalVelocityWater": 30,
+    "RotationMode": "VelocityDamped",
+    "Bounciness": 0.0,
+    "SticksVertically": false
+  },
+  "LaunchForce": 18,
+  "Interactions": {
+    "ProjectileSpawn": {
+      "Interactions": [
+        {
+          "Type": "AttachBeam",
+          "BeamConfig": "Rope",
+          "TargetEntity": "Owner",
+          "Scale": 0.25,
+          "TargetNodeName": "R-Attachment"
+        },
+        {
+          "Type": "Simple",
+          "Effects": {
+            "WorldSoundEventId": "SFX_Tool_Hookshot_Attach"
+          }
+        }
+      ]
+    }
+  }
+}

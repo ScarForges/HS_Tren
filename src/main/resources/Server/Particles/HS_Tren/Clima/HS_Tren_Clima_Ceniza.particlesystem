@@ -1,0 +1,23 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "HS_Tren_Clima_Copo",
+      "FixedRotation": true,
+      "PositionOffset": {
+        "X": 0,
+        "Y": 0.0,
+        "Z": 0
+      }
+    },
+    {
+      "SpawnerId": "HS_Tren_Clima_Brasa",
+      "FixedRotation": true,
+      "PositionOffset": {
+        "X": 0,
+        "Y": 0.0,
+        "Z": 0
+      }
+    }
+  ],
+  "CullDistance": 40
+}

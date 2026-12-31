@@ -1,0 +1,122 @@
+{
+  "Parent": "Zone2_Blazing_Light",
+  "Tags": {
+    "Zone2": [
+      "Sandstorm",
+      "Storm"
+    ]
+  },
+  "SkyTopColors": [
+    {
+      "Hour": 0,
+      "Color": "rgba(#8a4a2c, 1.0)"
+    }
+  ],
+  "SkyBottomColors": [
+    {
+      "Hour": 0,
+      "Color": "rgba(#e09a58, 1.0)"
+    }
+  ],
+  "SkySunsetColors": [
+    {
+      "Hour": 0,
+      "Color": "rgba(#e09a58, 0.0)"
+    }
+  ],
+  "FogColors": [
+    {
+      "Hour": 0,
+      "Color": "#c9793f"
+    }
+  ],
+  "FogDensities": [
+    {
+      "Hour": 0,
+      "Value": 0.5
+    }
+  ],
+  "FogHeightFalloffs": [
+    {
+      "Hour": 0,
+      "Value": 2.5
+    }
+  ],
+  "FogDistance": [
+    -16.0,
+    480.0
+  ],
+  "SunScales": [
+    {
+      "Hour": 0,
+      "Value": 1.4
+    }
+  ],
+  "SunColors": [
+    {
+      "Hour": 0,
+      "Color": "#ffd9a0"
+    }
+  ],
+  "SunGlowColors": [
+    {
+      "Hour": 0,
+      "Color": "rgba(#ff9a4a, 0.8)"
+    }
+  ],
+  "SunlightColors": [
+    {
+      "Hour": 0,
+      "Color": "#f0a868"
+    }
+  ],
+  "SunlightDampingMultipliers": [
+    {
+      "Hour": 0,
+      "Value": 0.85
+    }
+  ],
+  "ColorFilters": [
+    {
+      "Hour": 0,
+      "Color": "#ffefe0"
+    }
+  ],
+  "Clouds": [
+    {
+      "Texture": "Sky/Clouds/Twirled.png",
+      "Colors": [
+        {
+          "Hour": 0,
+          "Color": "rgba(#b5673a, 0.8)"
+        }
+      ],
+      "Speeds": [
+        {
+          "Hour": 0,
+          "Value": 6.0
+        }
+      ]
+    },
+    {
+      "Texture": "Sky/Clouds/Storm_Highlights.png",
+      "Colors": [
+        {
+          "Hour": 0,
+          "Color": "rgba(#f0b070, 0.6)"
+        }
+      ],
+      "Speeds": [
+        {
+          "Hour": 0,
+          "Value": 8.0
+        }
+      ]
+    }
+  ],
+  "Particle": {
+    "SystemId": "HS_Tren_Clima_Polvo",
+    "OvergroundOnly": true,
+    "Color": "#dd9455"
+  }
+}

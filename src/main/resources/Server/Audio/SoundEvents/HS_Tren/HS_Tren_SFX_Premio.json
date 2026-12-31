@@ -1,0 +1,71 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/HS_Tren/Tren/Echa_01.ogg",
+        "Sounds/HS_Tren/Tren/Echa_02.ogg",
+        "Sounds/HS_Tren/Tren/Echa_03.ogg",
+        "Sounds/HS_Tren/Tren/Echa_04.ogg"
+      ],
+      "Volume": 0,
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1,
+        "MinVolume": -2.0
+      },
+      "RoundRobinHistorySize": 2,
+      "StartDelay": 0.9
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Tren/Mecanismo.ogg"
+      ],
+      "Volume": -4,
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1,
+        "MinVolume": -2.0
+      },
+      "StartDelay": 0.75
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Tren/Echa_01.ogg",
+        "Sounds/HS_Tren/Tren/Echa_02.ogg",
+        "Sounds/HS_Tren/Tren/Echa_03.ogg",
+        "Sounds/HS_Tren/Tren/Echa_04.ogg"
+      ],
+      "Volume": -2,
+      "RandomSettings": {
+        "MinPitch": -2,
+        "MaxPitch": 2,
+        "MinVolume": -2.0
+      },
+      "RoundRobinHistorySize": 2,
+      "StartDelay": 1.1
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Tren/Carbon_01.ogg",
+        "Sounds/HS_Tren/Tren/Carbon_02.ogg",
+        "Sounds/HS_Tren/Tren/Carbon_03.ogg",
+        "Sounds/HS_Tren/Tren/Carbon_04.ogg"
+      ],
+      "Volume": -5,
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1,
+        "MinVolume": -2.0
+      },
+      "RoundRobinHistorySize": 2,
+      "StartDelay": 1.25
+    }
+  ],
+  "Parent": "SFX_Attn_VeryLoud",
+  "AudioCategory": "AudioCat_SFX",
+  "PreventSoundInterruption": true,
+  "MaxInstance": 1,
+  "Volume": 0,
+  "StartAttenuationDistance": 40,
+  "MaxDistance": 160
+}

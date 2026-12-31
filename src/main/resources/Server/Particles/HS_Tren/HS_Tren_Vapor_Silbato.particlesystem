@@ -1,0 +1,12 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "HS_Tren_Vapor_Chorro",
+      "LifeSpan": {
+        "Min": 0.14,
+        "Max": 0.14
+      }
+    }
+  ],
+  "CullDistance": 160
+}

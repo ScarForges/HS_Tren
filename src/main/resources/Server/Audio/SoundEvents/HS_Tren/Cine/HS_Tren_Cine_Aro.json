@@ -1,0 +1,56 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/HS_Tren/Tren/Hierro_01.ogg",
+        "Sounds/HS_Tren/Tren/Hierro_02.ogg",
+        "Sounds/HS_Tren/Tren/Hierro_03.ogg",
+        "Sounds/HS_Tren/Tren/Hierro_04.ogg",
+        "Sounds/HS_Tren/Tren/Hierro_05.ogg"
+      ],
+      "Volume": -1,
+      "RandomSettings": {
+        "MinPitch": -0.5,
+        "MaxPitch": 0.5
+      },
+      "RoundRobinHistorySize": 1
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Tren/Vapor_01.ogg",
+        "Sounds/HS_Tren/Tren/Vapor_02.ogg",
+        "Sounds/HS_Tren/Tren/Vapor_03.ogg",
+        "Sounds/HS_Tren/Tren/Vapor_04.ogg",
+        "Sounds/HS_Tren/Tren/Vapor_05.ogg",
+        "Sounds/HS_Tren/Tren/Vapor_06.ogg"
+      ],
+      "Volume": -8,
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1
+      },
+      "RoundRobinHistorySize": 1,
+      "StartDelay": 0.04
+    },
+    {
+      "Files": [
+        "Sounds/Abilities/Wind_Strike/Ability_Wind_Strike_Slash_01.ogg",
+        "Sounds/Abilities/Wind_Strike/Ability_Wind_Strike_Slash_02.ogg",
+        "Sounds/Abilities/Wind_Strike/Ability_Wind_Strike_Slash_03.ogg",
+        "Sounds/Abilities/Wind_Strike/Ability_Wind_Strike_Slash_04.ogg",
+        "Sounds/Abilities/Wind_Strike/Ability_Wind_Strike_Slash_05.ogg",
+        "Sounds/Abilities/Wind_Strike/Ability_Wind_Strike_Slash_06.ogg"
+      ],
+      "Volume": -8,
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1
+      },
+      "RoundRobinHistorySize": 1
+    }
+  ],
+  "AudioCategory": "AudioCat_SFX",
+  "PreventSoundInterruption": true,
+  "MaxInstance": 3,
+  "Volume": -2
+}

@@ -1,0 +1,42 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/HS_Tren/Tren/Enganche_01.ogg",
+        "Sounds/HS_Tren/Tren/Enganche_02.ogg",
+        "Sounds/HS_Tren/Tren/Enganche_03.ogg",
+        "Sounds/HS_Tren/Tren/Enganche_04.ogg"
+      ],
+      "Volume": -2,
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1,
+        "MinVolume": -2.0
+      },
+      "RoundRobinHistorySize": 2
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Tren/Vapor_01.ogg",
+        "Sounds/HS_Tren/Tren/Vapor_02.ogg",
+        "Sounds/HS_Tren/Tren/Vapor_03.ogg",
+        "Sounds/HS_Tren/Tren/Vapor_04.ogg",
+        "Sounds/HS_Tren/Tren/Vapor_05.ogg",
+        "Sounds/HS_Tren/Tren/Vapor_06.ogg"
+      ],
+      "Volume": -9,
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1,
+        "MinVolume": -2.0
+      },
+      "RoundRobinHistorySize": 2,
+      "StartDelay": 0.16
+    }
+  ],
+  "Parent": "SFX_Attn_Moderate",
+  "AudioCategory": "AudioCat_SFX",
+  "PreventSoundInterruption": true,
+  "MaxInstance": 3,
+  "Volume": -1
+}

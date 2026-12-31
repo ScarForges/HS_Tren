@@ -1,0 +1,8429 @@
+{
+ "version": 8,
+ "blockIdVersion": 11,
+ "anchorX": 0,
+ "anchorY": 0,
+ "anchorZ": 0,
+ "blocks": [
+  {
+   "x": -4,
+   "y": -5,
+   "z": -17,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -4,
+   "y": -5,
+   "z": -16,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -4,
+   "y": -5,
+   "z": -15,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -4,
+   "y": -5,
+   "z": -14,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -4,
+   "y": -5,
+   "z": -9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -4,
+   "y": -5,
+   "z": -8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -4,
+   "y": -5,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -4,
+   "y": -5,
+   "z": 9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -4,
+   "y": -5,
+   "z": 15,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -4,
+   "y": -5,
+   "z": 16,
+   "name": "Rock_Slate_Cobble"
+  },
+  {
+   "x": -4,
+   "y": -5,
+   "z": 17,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -4,
+   "y": -4,
+   "z": -17,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -4,
+   "y": -4,
+   "z": -16,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -4,
+   "y": -4,
+   "z": -15,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -4,
+   "y": -4,
+   "z": -14,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -4,
+   "y": -4,
+   "z": -9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -4,
+   "y": -4,
+   "z": -8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -4,
+   "y": -4,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -4,
+   "y": -4,
+   "z": 9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -4,
+   "y": -4,
+   "z": 15,
+   "name": "Rock_Slate_Cobble"
+  },
+  {
+   "x": -4,
+   "y": -4,
+   "z": 16,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -4,
+   "y": -4,
+   "z": 17,
+   "name": "Rock_Slate_Cobble"
+  },
+  {
+   "x": -4,
+   "y": -3,
+   "z": -17,
+   "name": "Rock_Slate_Cobble"
+  },
+  {
+   "x": -4,
+   "y": -3,
+   "z": -16,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -4,
+   "y": -3,
+   "z": -15,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -4,
+   "y": -3,
+   "z": -14,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -4,
+   "y": -3,
+   "z": -9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -4,
+   "y": -3,
+   "z": -8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -4,
+   "y": -3,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -4,
+   "y": -3,
+   "z": 9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -4,
+   "y": -3,
+   "z": 15,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -4,
+   "y": -3,
+   "z": 16,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -4,
+   "y": -3,
+   "z": 17,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -4,
+   "y": -2,
+   "z": -17,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -4,
+   "y": -2,
+   "z": -16,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -4,
+   "y": -2,
+   "z": -15,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -4,
+   "y": -2,
+   "z": -8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -4,
+   "y": -2,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -4,
+   "y": -2,
+   "z": 17,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -4,
+   "y": -1,
+   "z": -15,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -4,
+   "y": -1,
+   "z": -8,
+   "name": "Deco_Bone_Spike"
+  },
+  {
+   "x": -4,
+   "y": -1,
+   "z": 8,
+   "name": "Deco_Bone_Spike"
+  },
+  {
+   "x": -4,
+   "y": -1,
+   "z": 15,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -4,
+   "y": 0,
+   "z": -15,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -4,
+   "y": 0,
+   "z": 15,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -4,
+   "y": 1,
+   "z": -15,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -4,
+   "y": 1,
+   "z": -14,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -4,
+   "y": 1,
+   "z": 14,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -4,
+   "y": 1,
+   "z": 15,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -4,
+   "y": 2,
+   "z": -15,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -4,
+   "y": 2,
+   "z": -14,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -4,
+   "y": 2,
+   "z": 14,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -4,
+   "y": 2,
+   "z": 15,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -4,
+   "y": 3,
+   "z": -16,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -4,
+   "y": 3,
+   "z": -15,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -4,
+   "y": 3,
+   "z": -14,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -4,
+   "y": 3,
+   "z": 14,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -4,
+   "y": 3,
+   "z": 15,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -4,
+   "y": 3,
+   "z": 16,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -4,
+   "y": 4,
+   "z": -16,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -4,
+   "y": 4,
+   "z": -15,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -4,
+   "y": 4,
+   "z": -14,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -4,
+   "y": 4,
+   "z": 14,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -4,
+   "y": 4,
+   "z": 15,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -4,
+   "y": 4,
+   "z": 16,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -4,
+   "y": 5,
+   "z": -16,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -4,
+   "y": 5,
+   "z": -15,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -4,
+   "y": 5,
+   "z": -14,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -4,
+   "y": 5,
+   "z": 14,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -4,
+   "y": 5,
+   "z": 15,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -4,
+   "y": 5,
+   "z": 16,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -4,
+   "y": 6,
+   "z": -16,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -4,
+   "y": 6,
+   "z": -15,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -4,
+   "y": 6,
+   "z": -14,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -4,
+   "y": 6,
+   "z": 14,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -4,
+   "y": 6,
+   "z": 15,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -4,
+   "y": 6,
+   "z": 16,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -4,
+   "y": 7,
+   "z": -16,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -4,
+   "y": 7,
+   "z": -15,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -4,
+   "y": 7,
+   "z": -14,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -4,
+   "y": 7,
+   "z": 14,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -4,
+   "y": 7,
+   "z": 15,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -4,
+   "y": 7,
+   "z": 16,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -4,
+   "y": 8,
+   "z": -16,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -4,
+   "y": 8,
+   "z": -15,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -4,
+   "y": 8,
+   "z": -14,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -4,
+   "y": 8,
+   "z": 14,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -4,
+   "y": 8,
+   "z": 15,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -4,
+   "y": 8,
+   "z": 16,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -4,
+   "y": 9,
+   "z": -16,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -4,
+   "y": 9,
+   "z": -15,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -4,
+   "y": 9,
+   "z": -14,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -4,
+   "y": 9,
+   "z": 14,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -4,
+   "y": 9,
+   "z": 15,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -4,
+   "y": 9,
+   "z": 16,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -4,
+   "y": 10,
+   "z": -16,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -4,
+   "y": 10,
+   "z": -15,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -4,
+   "y": 10,
+   "z": 15,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -4,
+   "y": 10,
+   "z": 16,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -4,
+   "y": 11,
+   "z": -16,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -4,
+   "y": 11,
+   "z": -15,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -4,
+   "y": 11,
+   "z": 15,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -4,
+   "y": 11,
+   "z": 16,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -4,
+   "y": 12,
+   "z": -16,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -4,
+   "y": 12,
+   "z": 16,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -4,
+   "y": 16,
+   "z": -16,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -4,
+   "y": 16,
+   "z": -15,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -4,
+   "y": 17,
+   "z": -15,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -3,
+   "y": -5,
+   "z": -17,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -3,
+   "y": -5,
+   "z": -16,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -3,
+   "y": -5,
+   "z": -15,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -3,
+   "y": -5,
+   "z": -14,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -3,
+   "y": -5,
+   "z": -13,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -3,
+   "y": -5,
+   "z": -12,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -3,
+   "y": -5,
+   "z": -11,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -3,
+   "y": -5,
+   "z": -10,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -3,
+   "y": -5,
+   "z": -9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -3,
+   "y": -5,
+   "z": -8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -3,
+   "y": -5,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -3,
+   "y": -5,
+   "z": 9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -3,
+   "y": -5,
+   "z": 10,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -3,
+   "y": -5,
+   "z": 11,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -3,
+   "y": -5,
+   "z": 12,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -3,
+   "y": -5,
+   "z": 13,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -3,
+   "y": -5,
+   "z": 14,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -3,
+   "y": -5,
+   "z": 15,
+   "name": "Rock_Slate_Cobble"
+  },
+  {
+   "x": -3,
+   "y": -5,
+   "z": 16,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -3,
+   "y": -5,
+   "z": 17,
+   "name": "Rock_Slate_Cobble"
+  },
+  {
+   "x": -3,
+   "y": -4,
+   "z": -17,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -3,
+   "y": -4,
+   "z": -14,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -3,
+   "y": -4,
+   "z": -13,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -3,
+   "y": -4,
+   "z": -12,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -3,
+   "y": -4,
+   "z": -11,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -3,
+   "y": -4,
+   "z": -10,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -3,
+   "y": -4,
+   "z": -9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -3,
+   "y": -4,
+   "z": -8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -3,
+   "y": -4,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -3,
+   "y": -4,
+   "z": 9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -3,
+   "y": -4,
+   "z": 10,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -3,
+   "y": -4,
+   "z": 11,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -3,
+   "y": -4,
+   "z": 12,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -3,
+   "y": -4,
+   "z": 13,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -3,
+   "y": -4,
+   "z": 14,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -3,
+   "y": -4,
+   "z": 17,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -3,
+   "y": -3,
+   "z": -17,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -3,
+   "y": -3,
+   "z": -15,
+   "name": "Rock_Slate_Cobble"
+  },
+  {
+   "x": -3,
+   "y": -3,
+   "z": -14,
+   "name": "Soil_Snow_Half"
+  },
+  {
+   "x": -3,
+   "y": -3,
+   "z": -13,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -3,
+   "y": -3,
+   "z": -12,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -3,
+   "y": -3,
+   "z": -11,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -3,
+   "y": -3,
+   "z": -10,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -3,
+   "y": -3,
+   "z": -9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -3,
+   "y": -3,
+   "z": -8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -3,
+   "y": -3,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -3,
+   "y": -3,
+   "z": 9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -3,
+   "y": -3,
+   "z": 10,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -3,
+   "y": -3,
+   "z": 11,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -3,
+   "y": -3,
+   "z": 12,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -3,
+   "y": -3,
+   "z": 13,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -3,
+   "y": -3,
+   "z": 14,
+   "name": "Soil_Snow_Half"
+  },
+  {
+   "x": -3,
+   "y": -3,
+   "z": 15,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -3,
+   "y": -3,
+   "z": 17,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -3,
+   "y": -2,
+   "z": -17,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -3,
+   "y": -2,
+   "z": -16,
+   "name": "Rock_Slate_Cobble"
+  },
+  {
+   "x": -3,
+   "y": -2,
+   "z": -15,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -3,
+   "y": -2,
+   "z": -14,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -3,
+   "y": -2,
+   "z": -13,
+   "name": "Soil_Snow_Half"
+  },
+  {
+   "x": -3,
+   "y": -2,
+   "z": -12,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -3,
+   "y": -2,
+   "z": -11,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -3,
+   "y": -2,
+   "z": -10,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -3,
+   "y": -2,
+   "z": -8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -3,
+   "y": -2,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -3,
+   "y": -2,
+   "z": 10,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -3,
+   "y": -2,
+   "z": 11,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -3,
+   "y": -2,
+   "z": 12,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -3,
+   "y": -2,
+   "z": 13,
+   "name": "Soil_Snow_Half"
+  },
+  {
+   "x": -3,
+   "y": -2,
+   "z": 15,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -3,
+   "y": -2,
+   "z": 16,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -3,
+   "y": -2,
+   "z": 17,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -3,
+   "y": -1,
+   "z": -16,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -3,
+   "y": -1,
+   "z": -15,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -3,
+   "y": -1,
+   "z": -14,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -3,
+   "y": -1,
+   "z": -12,
+   "name": "Soil_Snow_Half"
+  },
+  {
+   "x": -3,
+   "y": -1,
+   "z": -11,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -3,
+   "y": -1,
+   "z": -10,
+   "name": "Soil_Snow_Half"
+  },
+  {
+   "x": -3,
+   "y": -1,
+   "z": 10,
+   "name": "Soil_Snow_Half"
+  },
+  {
+   "x": -3,
+   "y": -1,
+   "z": 11,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -3,
+   "y": -1,
+   "z": 12,
+   "name": "Soil_Snow_Half"
+  },
+  {
+   "x": -3,
+   "y": -1,
+   "z": 15,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -3,
+   "y": -1,
+   "z": 17,
+   "name": "Rock_Slate_Cobble"
+  },
+  {
+   "x": -3,
+   "y": 0,
+   "z": -15,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -3,
+   "y": 0,
+   "z": -14,
+   "name": "Rock_Ice_Icicles",
+   "rotation": 8
+  },
+  {
+   "x": -3,
+   "y": 0,
+   "z": -11,
+   "name": "Soil_Snow_Half"
+  },
+  {
+   "x": -3,
+   "y": 0,
+   "z": 11,
+   "name": "Soil_Snow_Half"
+  },
+  {
+   "x": -3,
+   "y": 0,
+   "z": 14,
+   "name": "Rock_Ice_Icicles",
+   "rotation": 8
+  },
+  {
+   "x": -3,
+   "y": 0,
+   "z": 15,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -3,
+   "y": 0,
+   "z": 17,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -3,
+   "y": 1,
+   "z": -15,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -3,
+   "y": 1,
+   "z": -14,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -3,
+   "y": 1,
+   "z": 14,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -3,
+   "y": 1,
+   "z": 15,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -3,
+   "y": 2,
+   "z": -16,
+   "name": "Rock_Ice_Icicles",
+   "rotation": 8
+  },
+  {
+   "x": -3,
+   "y": 2,
+   "z": -15,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -3,
+   "y": 2,
+   "z": -14,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -3,
+   "y": 2,
+   "z": 14,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -3,
+   "y": 2,
+   "z": 15,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -3,
+   "y": 2,
+   "z": 16,
+   "name": "Rock_Ice_Icicles",
+   "rotation": 8
+  },
+  {
+   "x": -3,
+   "y": 3,
+   "z": -16,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -3,
+   "y": 3,
+   "z": -14,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -3,
+   "y": 3,
+   "z": 14,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -3,
+   "y": 3,
+   "z": 15,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -3,
+   "y": 3,
+   "z": 16,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -3,
+   "y": 4,
+   "z": -17,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -3,
+   "y": 4,
+   "z": -14,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -3,
+   "y": 4,
+   "z": -13,
+   "name": "Rock_Ice_Icicles",
+   "rotation": 8
+  },
+  {
+   "x": -3,
+   "y": 4,
+   "z": 13,
+   "name": "Rock_Ice_Icicles",
+   "rotation": 8
+  },
+  {
+   "x": -3,
+   "y": 4,
+   "z": 14,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -3,
+   "y": 4,
+   "z": 15,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -3,
+   "y": 4,
+   "z": 16,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -3,
+   "y": 5,
+   "z": -16,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -3,
+   "y": 5,
+   "z": -13,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -3,
+   "y": 5,
+   "z": 13,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -3,
+   "y": 5,
+   "z": 14,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -3,
+   "y": 5,
+   "z": 15,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -3,
+   "y": 5,
+   "z": 16,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -3,
+   "y": 6,
+   "z": -16,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -3,
+   "y": 6,
+   "z": -14,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -3,
+   "y": 6,
+   "z": -13,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -3,
+   "y": 6,
+   "z": 13,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -3,
+   "y": 6,
+   "z": 14,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -3,
+   "y": 6,
+   "z": 15,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -3,
+   "y": 6,
+   "z": 16,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -3,
+   "y": 7,
+   "z": -16,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -3,
+   "y": 7,
+   "z": -15,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -3,
+   "y": 7,
+   "z": -14,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -3,
+   "y": 7,
+   "z": -13,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -3,
+   "y": 7,
+   "z": 13,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -3,
+   "y": 7,
+   "z": 14,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -3,
+   "y": 7,
+   "z": 16,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -3,
+   "y": 8,
+   "z": -16,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -3,
+   "y": 8,
+   "z": -15,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -3,
+   "y": 8,
+   "z": -14,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -3,
+   "y": 8,
+   "z": -13,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -3,
+   "y": 8,
+   "z": 13,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -3,
+   "y": 8,
+   "z": 14,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -3,
+   "y": 8,
+   "z": 16,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -3,
+   "y": 9,
+   "z": -16,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -3,
+   "y": 9,
+   "z": -15,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -3,
+   "y": 9,
+   "z": -14,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -3,
+   "y": 9,
+   "z": -13,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -3,
+   "y": 9,
+   "z": 13,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -3,
+   "y": 9,
+   "z": 14,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -3,
+   "y": 9,
+   "z": 16,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -3,
+   "y": 10,
+   "z": -16,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -3,
+   "y": 10,
+   "z": -14,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -3,
+   "y": 10,
+   "z": -13,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -3,
+   "y": 10,
+   "z": -7,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -3,
+   "y": 10,
+   "z": 7,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -3,
+   "y": 10,
+   "z": 13,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -3,
+   "y": 10,
+   "z": 14,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -3,
+   "y": 10,
+   "z": 16,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -3,
+   "y": 11,
+   "z": -16,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -3,
+   "y": 11,
+   "z": -14,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -3,
+   "y": 11,
+   "z": -13,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -3,
+   "y": 11,
+   "z": -7,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -3,
+   "y": 11,
+   "z": 7,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -3,
+   "y": 11,
+   "z": 13,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -3,
+   "y": 11,
+   "z": 14,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -3,
+   "y": 11,
+   "z": 15,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -3,
+   "y": 11,
+   "z": 16,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -3,
+   "y": 12,
+   "z": -16,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -3,
+   "y": 12,
+   "z": -15,
+   "name": "Rock_Slate_Cobble"
+  },
+  {
+   "x": -3,
+   "y": 12,
+   "z": -14,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -3,
+   "y": 12,
+   "z": -13,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -3,
+   "y": 12,
+   "z": -7,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -3,
+   "y": 12,
+   "z": -6,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -3,
+   "y": 12,
+   "z": -5,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -3,
+   "y": 12,
+   "z": -3,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -3,
+   "y": 12,
+   "z": -1,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -3,
+   "y": 12,
+   "z": 1,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -3,
+   "y": 12,
+   "z": 3,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -3,
+   "y": 12,
+   "z": 5,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -3,
+   "y": 12,
+   "z": 6,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -3,
+   "y": 12,
+   "z": 7,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -3,
+   "y": 12,
+   "z": 13,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -3,
+   "y": 12,
+   "z": 14,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -3,
+   "y": 12,
+   "z": 15,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -3,
+   "y": 12,
+   "z": 16,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -3,
+   "y": 13,
+   "z": -16,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -3,
+   "y": 13,
+   "z": -15,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -3,
+   "y": 13,
+   "z": -13,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -3,
+   "y": 13,
+   "z": -7,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -3,
+   "y": 13,
+   "z": -6,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -3,
+   "y": 13,
+   "z": -5,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -3,
+   "y": 13,
+   "z": -4,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -3,
+   "y": 13,
+   "z": -3,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -3,
+   "y": 13,
+   "z": -2,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -3,
+   "y": 13,
+   "z": 0,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -3,
+   "y": 13,
+   "z": 2,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -3,
+   "y": 13,
+   "z": 3,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -3,
+   "y": 13,
+   "z": 4,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -3,
+   "y": 13,
+   "z": 5,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -3,
+   "y": 13,
+   "z": 6,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -3,
+   "y": 13,
+   "z": 7,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -3,
+   "y": 13,
+   "z": 13,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -3,
+   "y": 13,
+   "z": 15,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -3,
+   "y": 13,
+   "z": 16,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -3,
+   "y": 14,
+   "z": -16,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -3,
+   "y": 14,
+   "z": -15,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -3,
+   "y": 14,
+   "z": -5,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -3,
+   "y": 14,
+   "z": -4,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -3,
+   "y": 14,
+   "z": -3,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -3,
+   "y": 14,
+   "z": -2,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -3,
+   "y": 14,
+   "z": 0,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -3,
+   "y": 14,
+   "z": 2,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -3,
+   "y": 14,
+   "z": 3,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -3,
+   "y": 14,
+   "z": 4,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -3,
+   "y": 14,
+   "z": 5,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -3,
+   "y": 14,
+   "z": 15,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -3,
+   "y": 14,
+   "z": 16,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -3,
+   "y": 15,
+   "z": -17,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -3,
+   "y": 15,
+   "z": -16,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -3,
+   "y": 15,
+   "z": -15,
+   "name": "Rock_Slate_Cobble"
+  },
+  {
+   "x": -3,
+   "y": 15,
+   "z": -3,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -3,
+   "y": 15,
+   "z": -2,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -3,
+   "y": 15,
+   "z": -1,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -3,
+   "y": 15,
+   "z": 0,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -3,
+   "y": 15,
+   "z": 1,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -3,
+   "y": 15,
+   "z": 2,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -3,
+   "y": 15,
+   "z": 3,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -3,
+   "y": 15,
+   "z": 16,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -3,
+   "y": 16,
+   "z": -16,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -3,
+   "y": 16,
+   "z": -15,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -3,
+   "y": 16,
+   "z": -1,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -3,
+   "y": 16,
+   "z": 0,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -3,
+   "y": 16,
+   "z": 1,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -3,
+   "y": 17,
+   "z": -15,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -3,
+   "y": 18,
+   "z": -4,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -3,
+   "y": 18,
+   "z": -3,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -3,
+   "y": 18,
+   "z": 3,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -3,
+   "y": 18,
+   "z": 4,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": -5,
+   "z": -17,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -2,
+   "y": -5,
+   "z": -16,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -2,
+   "y": -5,
+   "z": -15,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -2,
+   "y": -5,
+   "z": -14,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -2,
+   "y": -5,
+   "z": -13,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -2,
+   "y": -5,
+   "z": -12,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -2,
+   "y": -5,
+   "z": -11,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -2,
+   "y": -5,
+   "z": -10,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -2,
+   "y": -5,
+   "z": -9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": -5,
+   "z": -8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": -5,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": -5,
+   "z": 9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": -5,
+   "z": 10,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -2,
+   "y": -5,
+   "z": 11,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -2,
+   "y": -5,
+   "z": 12,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -2,
+   "y": -5,
+   "z": 13,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -2,
+   "y": -5,
+   "z": 14,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -2,
+   "y": -5,
+   "z": 15,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -2,
+   "y": -5,
+   "z": 16,
+   "name": "Rock_Slate_Cobble"
+  },
+  {
+   "x": -2,
+   "y": -5,
+   "z": 17,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -2,
+   "y": -4,
+   "z": -17,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -2,
+   "y": -4,
+   "z": -14,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -2,
+   "y": -4,
+   "z": -10,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -2,
+   "y": -4,
+   "z": -9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": -4,
+   "z": -8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": -4,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": -4,
+   "z": 9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": -4,
+   "z": 10,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -2,
+   "y": -4,
+   "z": 17,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -2,
+   "y": -3,
+   "z": -17,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -2,
+   "y": -3,
+   "z": -15,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -2,
+   "y": -3,
+   "z": -14,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -2,
+   "y": -3,
+   "z": -13,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -2,
+   "y": -3,
+   "z": -10,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -2,
+   "y": -3,
+   "z": -9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": -3,
+   "z": -8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": -3,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": -3,
+   "z": 9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": -3,
+   "z": 10,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -2,
+   "y": -3,
+   "z": 14,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -2,
+   "y": -3,
+   "z": 17,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -2,
+   "y": -2,
+   "z": -17,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -2,
+   "y": -2,
+   "z": -16,
+   "name": "Rock_Slate_Cobble"
+  },
+  {
+   "x": -2,
+   "y": -2,
+   "z": -15,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -2,
+   "y": -2,
+   "z": -14,
+   "name": "Soil_Snow_Half"
+  },
+  {
+   "x": -2,
+   "y": -2,
+   "z": -13,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -2,
+   "y": -2,
+   "z": -10,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -2,
+   "y": -2,
+   "z": -8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": -2,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": -2,
+   "z": 10,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -2,
+   "y": -2,
+   "z": 13,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -2,
+   "y": -2,
+   "z": 14,
+   "name": "Soil_Snow_Half"
+  },
+  {
+   "x": -2,
+   "y": -2,
+   "z": 15,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -2,
+   "y": -2,
+   "z": 17,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -2,
+   "y": -1,
+   "z": -17,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -2,
+   "y": -1,
+   "z": -16,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -2,
+   "y": -1,
+   "z": -15,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -2,
+   "y": -1,
+   "z": -14,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -2,
+   "y": -1,
+   "z": -13,
+   "name": "Soil_Snow_Half"
+  },
+  {
+   "x": -2,
+   "y": -1,
+   "z": -12,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -2,
+   "y": -1,
+   "z": -10,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -2,
+   "y": -1,
+   "z": -8,
+   "name": "Deco_Bone_Spike"
+  },
+  {
+   "x": -2,
+   "y": -1,
+   "z": 8,
+   "name": "Deco_Bone_Spike"
+  },
+  {
+   "x": -2,
+   "y": -1,
+   "z": 10,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -2,
+   "y": -1,
+   "z": 12,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -2,
+   "y": -1,
+   "z": 13,
+   "name": "Soil_Snow_Half"
+  },
+  {
+   "x": -2,
+   "y": -1,
+   "z": 14,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -2,
+   "y": -1,
+   "z": 15,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -2,
+   "y": -1,
+   "z": 16,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -2,
+   "y": -1,
+   "z": 17,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": -16,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": -14,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": -12,
+   "name": "Soil_Snow_Half"
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": -11,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": -10,
+   "name": "Soil_Snow_Half"
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": -8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": 10,
+   "name": "Soil_Snow_Half"
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": 11,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": 12,
+   "name": "Soil_Snow_Half"
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": 14,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": 17,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -2,
+   "y": 1,
+   "z": -16,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -2,
+   "y": 1,
+   "z": -14,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -2,
+   "y": 1,
+   "z": -11,
+   "name": "Soil_Snow_Half"
+  },
+  {
+   "x": -2,
+   "y": 1,
+   "z": -8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 1,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 1,
+   "z": 11,
+   "name": "Soil_Snow_Half"
+  },
+  {
+   "x": -2,
+   "y": 1,
+   "z": 17,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -2,
+   "y": 2,
+   "z": -16,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -2,
+   "y": 2,
+   "z": -14,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -2,
+   "y": 2,
+   "z": -8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 2,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 2,
+   "z": 17,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -2,
+   "y": 3,
+   "z": -17,
+   "name": "Rock_Slate_Cobble"
+  },
+  {
+   "x": -2,
+   "y": 3,
+   "z": -14,
+   "name": "Rock_Slate_Cobble"
+  },
+  {
+   "x": -2,
+   "y": 3,
+   "z": -8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 3,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 3,
+   "z": 17,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -2,
+   "y": 4,
+   "z": -17,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -2,
+   "y": 4,
+   "z": -14,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -2,
+   "y": 4,
+   "z": -8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 4,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 4,
+   "z": 17,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -2,
+   "y": 5,
+   "z": -17,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -2,
+   "y": 5,
+   "z": -14,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -2,
+   "y": 5,
+   "z": -13,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -2,
+   "y": 5,
+   "z": -8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 5,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 5,
+   "z": 13,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -2,
+   "y": 5,
+   "z": 17,
+   "name": "Rock_Slate_Cobble"
+  },
+  {
+   "x": -2,
+   "y": 6,
+   "z": -17,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -2,
+   "y": 6,
+   "z": -16,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -2,
+   "y": 6,
+   "z": -15,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -2,
+   "y": 6,
+   "z": -13,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -2,
+   "y": 6,
+   "z": -8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 6,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 6,
+   "z": 13,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -2,
+   "y": 6,
+   "z": 17,
+   "name": "Rock_Slate_Cobble"
+  },
+  {
+   "x": -2,
+   "y": 7,
+   "z": -17,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -2,
+   "y": 7,
+   "z": -13,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -2,
+   "y": 7,
+   "z": -8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 7,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 7,
+   "z": 13,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -2,
+   "y": 7,
+   "z": 15,
+   "name": "Rock_Slate_Cobble"
+  },
+  {
+   "x": -2,
+   "y": 7,
+   "z": 16,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -2,
+   "y": 7,
+   "z": 17,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -2,
+   "y": 8,
+   "z": -17,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -2,
+   "y": 8,
+   "z": -13,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -2,
+   "y": 8,
+   "z": -8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 8,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 8,
+   "z": 13,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -2,
+   "y": 8,
+   "z": 15,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -2,
+   "y": 8,
+   "z": 16,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -2,
+   "y": 9,
+   "z": -17,
+   "name": "Rock_Slate_Cobble"
+  },
+  {
+   "x": -2,
+   "y": 9,
+   "z": -13,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -2,
+   "y": 9,
+   "z": -8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 9,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 9,
+   "z": 13,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -2,
+   "y": 9,
+   "z": 15,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -2,
+   "y": 9,
+   "z": 16,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -2,
+   "y": 10,
+   "z": -17,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -2,
+   "y": 10,
+   "z": -16,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -2,
+   "y": 10,
+   "z": -15,
+   "name": "Rock_Slate_Cobble"
+  },
+  {
+   "x": -2,
+   "y": 10,
+   "z": -14,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -2,
+   "y": 10,
+   "z": -13,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -2,
+   "y": 10,
+   "z": -8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 10,
+   "z": -7,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 10,
+   "z": 7,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 10,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 10,
+   "z": 13,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -2,
+   "y": 10,
+   "z": 14,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -2,
+   "y": 10,
+   "z": 15,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -2,
+   "y": 10,
+   "z": 16,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -2,
+   "y": 11,
+   "z": -16,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -2,
+   "y": 11,
+   "z": -13,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -2,
+   "y": 11,
+   "z": -7,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 11,
+   "z": -6,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 11,
+   "z": -5,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 11,
+   "z": 5,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 11,
+   "z": 6,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 11,
+   "z": 7,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 11,
+   "z": 13,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -2,
+   "y": 11,
+   "z": 14,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -2,
+   "y": 12,
+   "z": -16,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -2,
+   "y": 12,
+   "z": -13,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -2,
+   "y": 12,
+   "z": -5,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 12,
+   "z": -4,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 12,
+   "z": -3,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 12,
+   "z": -2,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 12,
+   "z": -1,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 12,
+   "z": 0,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 12,
+   "z": 1,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 12,
+   "z": 2,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 12,
+   "z": 3,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 12,
+   "z": 4,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 12,
+   "z": 5,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 12,
+   "z": 13,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -2,
+   "y": 12,
+   "z": 14,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -2,
+   "y": 12,
+   "z": 15,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -2,
+   "y": 13,
+   "z": -16,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -2,
+   "y": 13,
+   "z": -14,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -2,
+   "y": 13,
+   "z": -13,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -2,
+   "y": 13,
+   "z": -8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 13,
+   "z": -7,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 13,
+   "z": -6,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 13,
+   "z": -5,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 13,
+   "z": -4,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 13,
+   "z": -3,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 13,
+   "z": -2,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 13,
+   "z": -1,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 13,
+   "z": 0,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 13,
+   "z": 1,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 13,
+   "z": 2,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 13,
+   "z": 3,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 13,
+   "z": 4,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 13,
+   "z": 5,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 13,
+   "z": 6,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 13,
+   "z": 7,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 13,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 13,
+   "z": 13,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -2,
+   "y": 13,
+   "z": 15,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -2,
+   "y": 13,
+   "z": 16,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -2,
+   "y": 14,
+   "z": -17,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -2,
+   "y": 14,
+   "z": -14,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -2,
+   "y": 14,
+   "z": -8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 14,
+   "z": -7,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 14,
+   "z": -6,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 14,
+   "z": -5,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 14,
+   "z": -4,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 14,
+   "z": -3,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 14,
+   "z": -2,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 14,
+   "z": -1,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 14,
+   "z": 0,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 14,
+   "z": 1,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 14,
+   "z": 2,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 14,
+   "z": 3,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 14,
+   "z": 4,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 14,
+   "z": 5,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 14,
+   "z": 6,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 14,
+   "z": 7,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 14,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 14,
+   "z": 15,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -2,
+   "y": 14,
+   "z": 16,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -2,
+   "y": 15,
+   "z": -17,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -2,
+   "y": 15,
+   "z": -14,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -2,
+   "y": 15,
+   "z": -8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 15,
+   "z": -7,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 15,
+   "z": -6,
+   "name": "Soil_Snow_Half"
+  },
+  {
+   "x": -2,
+   "y": 15,
+   "z": -5,
+   "name": "Soil_Snow_Half"
+  },
+  {
+   "x": -2,
+   "y": 15,
+   "z": -3,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 15,
+   "z": -2,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 15,
+   "z": -1,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 15,
+   "z": 0,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 15,
+   "z": 1,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 15,
+   "z": 2,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 15,
+   "z": 3,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 15,
+   "z": 5,
+   "name": "Soil_Snow_Half"
+  },
+  {
+   "x": -2,
+   "y": 15,
+   "z": 6,
+   "name": "Soil_Snow_Half"
+  },
+  {
+   "x": -2,
+   "y": 15,
+   "z": 7,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 15,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 15,
+   "z": 16,
+   "name": "Rock_Ice"
+  },
+  {
+   "x": -2,
+   "y": 16,
+   "z": -16,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -2,
+   "y": 16,
+   "z": -14,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -2,
+   "y": 16,
+   "z": -8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 16,
+   "z": -7,
+   "name": "Soil_Snow_Half"
+  },
+  {
+   "x": -2,
+   "y": 16,
+   "z": -3,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 16,
+   "z": -2,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 16,
+   "z": -1,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 16,
+   "z": 0,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 16,
+   "z": 1,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 16,
+   "z": 2,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 16,
+   "z": 3,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 16,
+   "z": 7,
+   "name": "Soil_Snow_Half"
+  },
+  {
+   "x": -2,
+   "y": 16,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 17,
+   "z": -15,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -2,
+   "y": 17,
+   "z": -14,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -2,
+   "y": 17,
+   "z": -11,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 17,
+   "z": -8,
+   "name": "Soil_Snow_Half"
+  },
+  {
+   "x": -2,
+   "y": 17,
+   "z": -4,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 17,
+   "z": -3,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 17,
+   "z": -2,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 17,
+   "z": -1,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 17,
+   "z": 0,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 17,
+   "z": 1,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 17,
+   "z": 2,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 17,
+   "z": 3,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 17,
+   "z": 4,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 17,
+   "z": 8,
+   "name": "Soil_Snow_Half"
+  },
+  {
+   "x": -2,
+   "y": 17,
+   "z": 11,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 17,
+   "z": 14,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -2,
+   "y": 18,
+   "z": -14,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -2,
+   "y": 18,
+   "z": -12,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 18,
+   "z": -11,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 18,
+   "z": -4,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 18,
+   "z": -3,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 18,
+   "z": -2,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 18,
+   "z": -1,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 18,
+   "z": 0,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 18,
+   "z": 1,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 18,
+   "z": 2,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 18,
+   "z": 3,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 18,
+   "z": 4,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 18,
+   "z": 11,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 18,
+   "z": 12,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 19,
+   "z": -4,
+   "name": "Soil_Snow_Half"
+  },
+  {
+   "x": -2,
+   "y": 19,
+   "z": -3,
+   "name": "Soil_Snow_Half"
+  },
+  {
+   "x": -2,
+   "y": 19,
+   "z": -2,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 19,
+   "z": -1,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 19,
+   "z": 0,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 19,
+   "z": 1,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 19,
+   "z": 2,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -2,
+   "y": 19,
+   "z": 3,
+   "name": "Soil_Snow_Half"
+  },
+  {
+   "x": -2,
+   "y": 19,
+   "z": 4,
+   "name": "Soil_Snow_Half"
+  },
+  {
+   "x": -2,
+   "y": 20,
+   "z": -2,
+   "name": "Soil_Snow_Half"
+  },
+  {
+   "x": -2,
+   "y": 20,
+   "z": -1,
+   "name": "Soil_Snow_Half"
+  },
+  {
+   "x": -2,
+   "y": 20,
+   "z": 0,
+   "name": "Soil_Snow_Half"
+  },
+  {
+   "x": -2,
+   "y": 20,
+   "z": 1,
+   "name": "Soil_Snow_Half"
+  },
+  {
+   "x": -2,
+   "y": 20,
+   "z": 2,
+   "name": "Soil_Snow_Half"
+  },
+  {
+   "x": -1,
+   "y": -5,
+   "z": -17,
+   "name": "Rock_Slate_Cobble"
+  },
+  {
+   "x": -1,
+   "y": -5,
+   "z": -16,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": -5,
+   "z": -15,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": -5,
+   "z": -14,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -1,
+   "y": -5,
+   "z": -13,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -1,
+   "y": -5,
+   "z": -12,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -1,
+   "y": -5,
+   "z": -11,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -1,
+   "y": -5,
+   "z": -10,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -1,
+   "y": -5,
+   "z": -9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": -5,
+   "z": -8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": -5,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": -5,
+   "z": 9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": -5,
+   "z": 10,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -1,
+   "y": -5,
+   "z": 11,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -1,
+   "y": -5,
+   "z": 12,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -1,
+   "y": -5,
+   "z": 13,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -1,
+   "y": -5,
+   "z": 14,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -1,
+   "y": -5,
+   "z": 15,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": -5,
+   "z": 16,
+   "name": "Rock_Slate_Cobble"
+  },
+  {
+   "x": -1,
+   "y": -5,
+   "z": 17,
+   "name": "Rock_Slate_Cobble"
+  },
+  {
+   "x": -1,
+   "y": -4,
+   "z": -17,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": -4,
+   "z": -10,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -1,
+   "y": -4,
+   "z": -9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": -4,
+   "z": -8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": -4,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": -4,
+   "z": 9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": -4,
+   "z": 10,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -1,
+   "y": -4,
+   "z": 17,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": -3,
+   "z": -17,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": -3,
+   "z": -14,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -1,
+   "y": -3,
+   "z": -10,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -1,
+   "y": -3,
+   "z": -9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": -3,
+   "z": -8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": -3,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": -3,
+   "z": 9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": -3,
+   "z": 10,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -1,
+   "y": -3,
+   "z": 17,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": -2,
+   "z": -17,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": -2,
+   "z": -15,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": -2,
+   "z": -14,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -1,
+   "y": -2,
+   "z": -10,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -1,
+   "y": -2,
+   "z": -9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": -2,
+   "z": -8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": -2,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": -2,
+   "z": 9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": -2,
+   "z": 10,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -1,
+   "y": -2,
+   "z": 14,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -1,
+   "y": -2,
+   "z": 17,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": -1,
+   "z": -17,
+   "name": "Rock_Slate_Cobble"
+  },
+  {
+   "x": -1,
+   "y": -1,
+   "z": -15,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": -1,
+   "z": -13,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -1,
+   "y": -1,
+   "z": -10,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -1,
+   "y": -1,
+   "z": -9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": -1,
+   "z": -8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": -1,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": -1,
+   "z": 9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": -1,
+   "z": 10,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -1,
+   "y": -1,
+   "z": 13,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -1,
+   "y": -1,
+   "z": 15,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": -1,
+   "z": 17,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": -17,
+   "name": "Rock_Slate_Cobble"
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": -14,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": -13,
+   "name": "Soil_Snow_Half"
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": -12,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": -10,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": -9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": -8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": 9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": 10,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": 12,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": 13,
+   "name": "Soil_Snow_Half"
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": 14,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": 15,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": 16,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": 17,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 1,
+   "z": -17,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 1,
+   "z": -13,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 1,
+   "z": -12,
+   "name": "Soil_Snow_Half"
+  },
+  {
+   "x": -1,
+   "y": 1,
+   "z": -11,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -1,
+   "y": 1,
+   "z": -10,
+   "name": "Soil_Snow_Half"
+  },
+  {
+   "x": -1,
+   "y": 1,
+   "z": -9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 1,
+   "z": -8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 1,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 1,
+   "z": 9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 1,
+   "z": 10,
+   "name": "Soil_Snow_Half"
+  },
+  {
+   "x": -1,
+   "y": 1,
+   "z": 11,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -1,
+   "y": 1,
+   "z": 12,
+   "name": "Soil_Snow_Half"
+  },
+  {
+   "x": -1,
+   "y": 1,
+   "z": 13,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 1,
+   "z": 14,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 1,
+   "z": 15,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 1,
+   "z": 16,
+   "name": "Rock_Slate_Cobble"
+  },
+  {
+   "x": -1,
+   "y": 1,
+   "z": 17,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 2,
+   "z": -17,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 2,
+   "z": -13,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 2,
+   "z": -11,
+   "name": "Soil_Snow_Half"
+  },
+  {
+   "x": -1,
+   "y": 2,
+   "z": -9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 2,
+   "z": -8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 2,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 2,
+   "z": 9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 2,
+   "z": 11,
+   "name": "Soil_Snow_Half"
+  },
+  {
+   "x": -1,
+   "y": 2,
+   "z": 13,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 2,
+   "z": 14,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 2,
+   "z": 15,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 2,
+   "z": 16,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 2,
+   "z": 17,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 3,
+   "z": -17,
+   "name": "Rock_Slate_Cobble"
+  },
+  {
+   "x": -1,
+   "y": 3,
+   "z": -13,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 3,
+   "z": -9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 3,
+   "z": -8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 3,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 3,
+   "z": 9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 3,
+   "z": 13,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 3,
+   "z": 14,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 3,
+   "z": 15,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 3,
+   "z": 16,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 3,
+   "z": 17,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 4,
+   "z": -17,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 4,
+   "z": -13,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 4,
+   "z": -9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 4,
+   "z": -8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 4,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 4,
+   "z": 9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 4,
+   "z": 13,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 4,
+   "z": 14,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 4,
+   "z": 15,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 4,
+   "z": 16,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 4,
+   "z": 17,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 5,
+   "z": -17,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 5,
+   "z": -13,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 5,
+   "z": -9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 5,
+   "z": -8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 5,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 5,
+   "z": 9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 5,
+   "z": 13,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 5,
+   "z": 14,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 5,
+   "z": 15,
+   "name": "Rock_Slate_Cobble"
+  },
+  {
+   "x": -1,
+   "y": 5,
+   "z": 16,
+   "name": "Rock_Slate_Cobble"
+  },
+  {
+   "x": -1,
+   "y": 5,
+   "z": 17,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 6,
+   "z": -17,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 6,
+   "z": -14,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 6,
+   "z": -13,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 6,
+   "z": -9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 6,
+   "z": -8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 6,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 6,
+   "z": 9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 6,
+   "z": 13,
+   "name": "Rock_Slate_Cobble"
+  },
+  {
+   "x": -1,
+   "y": 6,
+   "z": 14,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 6,
+   "z": 15,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 6,
+   "z": 16,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 6,
+   "z": 17,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 7,
+   "z": -17,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 7,
+   "z": -16,
+   "name": "Rock_Slate_Cobble"
+  },
+  {
+   "x": -1,
+   "y": 7,
+   "z": -15,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 7,
+   "z": -14,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 7,
+   "z": -13,
+   "name": "Rock_Slate_Cobble"
+  },
+  {
+   "x": -1,
+   "y": 7,
+   "z": -9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 7,
+   "z": -8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 7,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 7,
+   "z": 9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 7,
+   "z": 13,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -1,
+   "y": 7,
+   "z": 14,
+   "name": "Rock_Slate_Cobble"
+  },
+  {
+   "x": -1,
+   "y": 7,
+   "z": 17,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 8,
+   "z": -17,
+   "name": "Rock_Slate_Cobble"
+  },
+  {
+   "x": -1,
+   "y": 8,
+   "z": -16,
+   "name": "Rock_Slate_Cobble"
+  },
+  {
+   "x": -1,
+   "y": 8,
+   "z": -15,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 8,
+   "z": -14,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 8,
+   "z": -13,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 8,
+   "z": -9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 8,
+   "z": -8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 8,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 8,
+   "z": 9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 8,
+   "z": 14,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 8,
+   "z": 17,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 9,
+   "z": -17,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 9,
+   "z": -16,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 9,
+   "z": -15,
+   "name": "Rock_Slate_Cobble"
+  },
+  {
+   "x": -1,
+   "y": 9,
+   "z": -14,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 9,
+   "z": -13,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 9,
+   "z": -9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 9,
+   "z": -8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 9,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 9,
+   "z": 9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 9,
+   "z": 14,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 9,
+   "z": 17,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 10,
+   "z": -17,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 10,
+   "z": -13,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 10,
+   "z": -9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 10,
+   "z": -8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 10,
+   "z": -7,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 10,
+   "z": 7,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 10,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 10,
+   "z": 9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 10,
+   "z": 14,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 10,
+   "z": 17,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 11,
+   "z": -17,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 11,
+   "z": -13,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 11,
+   "z": -8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 11,
+   "z": -7,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 11,
+   "z": -6,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 11,
+   "z": -5,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 11,
+   "z": 5,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 11,
+   "z": 6,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 11,
+   "z": 7,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 11,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 11,
+   "z": 14,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 11,
+   "z": 15,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 11,
+   "z": 16,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 11,
+   "z": 17,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 12,
+   "z": -17,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 12,
+   "z": -13,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 12,
+   "z": -7,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 12,
+   "z": -6,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 12,
+   "z": -5,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 12,
+   "z": -4,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 12,
+   "z": -3,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 12,
+   "z": -2,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 12,
+   "z": -1,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 12,
+   "z": 0,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 12,
+   "z": 1,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 12,
+   "z": 2,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 12,
+   "z": 3,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 12,
+   "z": 4,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 12,
+   "z": 5,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 12,
+   "z": 6,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 12,
+   "z": 7,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 12,
+   "z": 14,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 12,
+   "z": 16,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 12,
+   "z": 17,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 13,
+   "z": -17,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 13,
+   "z": -13,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 13,
+   "z": -10,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 13,
+   "z": -9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 13,
+   "z": -8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 13,
+   "z": -7,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 13,
+   "z": -6,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 13,
+   "z": -5,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 13,
+   "z": -4,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 13,
+   "z": -3,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 13,
+   "z": -2,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 13,
+   "z": -1,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 13,
+   "z": 0,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 13,
+   "z": 1,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 13,
+   "z": 2,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 13,
+   "z": 3,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 13,
+   "z": 4,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 13,
+   "z": 5,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 13,
+   "z": 6,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 13,
+   "z": 7,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 13,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 13,
+   "z": 9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 13,
+   "z": 10,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 13,
+   "z": 14,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 13,
+   "z": 17,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 14,
+   "z": -17,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 14,
+   "z": -13,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 14,
+   "z": -10,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 14,
+   "z": -9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 14,
+   "z": -8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 14,
+   "z": -7,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 14,
+   "z": -6,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 14,
+   "z": -5,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 14,
+   "z": -4,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 14,
+   "z": -3,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 14,
+   "z": -2,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 14,
+   "z": -1,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 14,
+   "z": 0,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 14,
+   "z": 1,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 14,
+   "z": 2,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 14,
+   "z": 3,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 14,
+   "z": 4,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 14,
+   "z": 5,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 14,
+   "z": 6,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 14,
+   "z": 7,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 14,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 14,
+   "z": 9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 14,
+   "z": 10,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 14,
+   "z": 13,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 14,
+   "z": 14,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 14,
+   "z": 17,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 15,
+   "z": -17,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -1,
+   "y": 15,
+   "z": -13,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 15,
+   "z": -10,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 15,
+   "z": -9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 15,
+   "z": -8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 15,
+   "z": -7,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 15,
+   "z": -6,
+   "name": "Rock_Crystal_Blue_Block"
+  },
+  {
+   "x": -1,
+   "y": 15,
+   "z": -5,
+   "name": "Rock_Crystal_Blue_Block"
+  },
+  {
+   "x": -1,
+   "y": 15,
+   "z": -4,
+   "name": "Rock_Crystal_Blue_Block"
+  },
+  {
+   "x": -1,
+   "y": 15,
+   "z": -3,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 15,
+   "z": -2,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 15,
+   "z": -1,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 15,
+   "z": 0,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 15,
+   "z": 1,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 15,
+   "z": 2,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 15,
+   "z": 3,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 15,
+   "z": 4,
+   "name": "Rock_Crystal_Blue_Block"
+  },
+  {
+   "x": -1,
+   "y": 15,
+   "z": 5,
+   "name": "Rock_Crystal_Blue_Block"
+  },
+  {
+   "x": -1,
+   "y": 15,
+   "z": 6,
+   "name": "Rock_Crystal_Blue_Block"
+  },
+  {
+   "x": -1,
+   "y": 15,
+   "z": 7,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 15,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 15,
+   "z": 9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 15,
+   "z": 10,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 15,
+   "z": 13,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 15,
+   "z": 14,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 15,
+   "z": 15,
+   "name": "Rock_Slate_Cobble"
+  },
+  {
+   "x": -1,
+   "y": 15,
+   "z": 17,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -1,
+   "y": 16,
+   "z": -16,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -1,
+   "y": 16,
+   "z": -13,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 16,
+   "z": -10,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 16,
+   "z": -9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 16,
+   "z": -8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 16,
+   "z": -7,
+   "name": "Rock_Crystal_Blue_Block"
+  },
+  {
+   "x": -1,
+   "y": 16,
+   "z": -6,
+   "name": "Rock_Crystal_Blue_Block"
+  },
+  {
+   "x": -1,
+   "y": 16,
+   "z": -5,
+   "name": "Rock_Crystal_Blue_Block"
+  },
+  {
+   "x": -1,
+   "y": 16,
+   "z": -4,
+   "name": "Rock_Crystal_Blue_Block"
+  },
+  {
+   "x": -1,
+   "y": 16,
+   "z": -3,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 16,
+   "z": -2,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 16,
+   "z": -1,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 16,
+   "z": 0,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 16,
+   "z": 1,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 16,
+   "z": 2,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 16,
+   "z": 3,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 16,
+   "z": 4,
+   "name": "Rock_Crystal_Blue_Block"
+  },
+  {
+   "x": -1,
+   "y": 16,
+   "z": 5,
+   "name": "Rock_Crystal_Blue_Block"
+  },
+  {
+   "x": -1,
+   "y": 16,
+   "z": 6,
+   "name": "Rock_Crystal_Blue_Block"
+  },
+  {
+   "x": -1,
+   "y": 16,
+   "z": 7,
+   "name": "Rock_Crystal_Blue_Block"
+  },
+  {
+   "x": -1,
+   "y": 16,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 16,
+   "z": 9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 16,
+   "z": 10,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 16,
+   "z": 13,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 16,
+   "z": 14,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 16,
+   "z": 15,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 16,
+   "z": 16,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -1,
+   "y": 17,
+   "z": -15,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -1,
+   "y": 17,
+   "z": -13,
+   "name": "Rock_Slate_Cobble"
+  },
+  {
+   "x": -1,
+   "y": 17,
+   "z": -12,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 17,
+   "z": -11,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 17,
+   "z": -10,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 17,
+   "z": -9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 17,
+   "z": -8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 17,
+   "z": -7,
+   "name": "Rock_Crystal_Blue_Block"
+  },
+  {
+   "x": -1,
+   "y": 17,
+   "z": -6,
+   "name": "Rock_Crystal_Blue_Block"
+  },
+  {
+   "x": -1,
+   "y": 17,
+   "z": -5,
+   "name": "Rock_Crystal_Blue_Block"
+  },
+  {
+   "x": -1,
+   "y": 17,
+   "z": -4,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 17,
+   "z": -3,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 17,
+   "z": -2,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 17,
+   "z": -1,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 17,
+   "z": 0,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 17,
+   "z": 1,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 17,
+   "z": 2,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 17,
+   "z": 3,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 17,
+   "z": 4,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 17,
+   "z": 5,
+   "name": "Rock_Crystal_Blue_Block"
+  },
+  {
+   "x": -1,
+   "y": 17,
+   "z": 6,
+   "name": "Rock_Crystal_Blue_Block"
+  },
+  {
+   "x": -1,
+   "y": 17,
+   "z": 7,
+   "name": "Rock_Crystal_Blue_Block"
+  },
+  {
+   "x": -1,
+   "y": 17,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 17,
+   "z": 9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 17,
+   "z": 10,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 17,
+   "z": 11,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 17,
+   "z": 12,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 17,
+   "z": 13,
+   "name": "Rock_Slate_Cobble"
+  },
+  {
+   "x": -1,
+   "y": 17,
+   "z": 14,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 17,
+   "z": 15,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -1,
+   "y": 18,
+   "z": -14,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -1,
+   "y": 18,
+   "z": -13,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 18,
+   "z": -12,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 18,
+   "z": -11,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 18,
+   "z": -10,
+   "name": "Soil_Snow_Half"
+  },
+  {
+   "x": -1,
+   "y": 18,
+   "z": -9,
+   "name": "Soil_Snow_Half"
+  },
+  {
+   "x": -1,
+   "y": 18,
+   "z": -8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 18,
+   "z": -7,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 18,
+   "z": -6,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 18,
+   "z": -5,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 18,
+   "z": -4,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 18,
+   "z": -3,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 18,
+   "z": -2,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 18,
+   "z": -1,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 18,
+   "z": 0,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 18,
+   "z": 1,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 18,
+   "z": 2,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 18,
+   "z": 3,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 18,
+   "z": 4,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 18,
+   "z": 5,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 18,
+   "z": 6,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 18,
+   "z": 7,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 18,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 18,
+   "z": 9,
+   "name": "Soil_Snow_Half"
+  },
+  {
+   "x": -1,
+   "y": 18,
+   "z": 10,
+   "name": "Soil_Snow_Half"
+  },
+  {
+   "x": -1,
+   "y": 18,
+   "z": 11,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 18,
+   "z": 12,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 18,
+   "z": 13,
+   "name": "Rock_Slate"
+  },
+  {
+   "x": -1,
+   "y": 18,
+   "z": 14,
+   "name": "Soil_Snow"
+  },
+  {
+   "x": -1,
+   "y": 19,
+   "z": -13,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 19,
+   "z": -12,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 19,
+   "z": -8,
+   "name": "Soil_Snow_Half"
+  },
+  {
+   "x": -1,
+   "y": 19,
+   "z": -7,
+   "name": "Soil_Snow_Half"
+  },
+  {
+   "x": -1,
+   "y": 19,
+   "z": -6,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 19,
+   "z": -5,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 19,
+   "z": -4,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 19,
+   "z": -3,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 19,
+   "z": -2,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 19,
+   "z": -1,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 19,
+   "z": 0,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 19,
+   "z": 1,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 19,
+   "z": 2,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 19,
+   "z": 3,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 19,
+   "z": 4,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 19,
+   "z": 5,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 19,
+   "z": 6,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 19,
+   "z": 7,
+   "name": "Soil_Snow_Half"
+  },
+  {
+   "x": -1,
+   "y": 19,
+   "z": 8,
+   "name": "Soil_Snow_Half"
+  },
+  {
+   "x": -1,
+   "y": 19,
+   "z": 12,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 19,
+   "z": 13,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 20,
+   "z": -13,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 20,
+   "z": -6,
+   "name": "Soil_Snow_Half"
+  },
+  {
+   "x": -1,
+   "y": 20,
+   "z": -5,
+   "name": "Soil_Snow_Half"
+  },
+  {
+   "x": -1,
+   "y": 20,
+   "z": -4,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 20,
+   "z": -3,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 20,
+   "z": -2,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 20,
+   "z": -1,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 20,
+   "z": 0,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 20,
+   "z": 1,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 20,
+   "z": 2,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 20,
+   "z": 3,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 20,
+   "z": 4,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 20,
+   "z": 5,
+   "name": "Soil_Snow_Half"
+  },
+  {
+   "x": -1,
+   "y": 20,
+   "z": 6,
+   "name": "Soil_Snow_Half"
+  },
+  {
+   "x": -1,
+   "y": 20,
+   "z": 13,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 21,
+   "z": -14,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 21,
+   "z": -4,
+   "name": "Soil_Snow_Half"
+  },
+  {
+   "x": -1,
+   "y": 21,
+   "z": -3,
+   "name": "Soil_Snow_Half"
+  },
+  {
+   "x": -1,
+   "y": 21,
+   "z": -2,
+   "name": "Soil_Snow_Half"
+  },
+  {
+   "x": -1,
+   "y": 21,
+   "z": -1,
+   "name": "Soil_Snow_Half"
+  },
+  {
+   "x": -1,
+   "y": 21,
+   "z": 0,
+   "name": "Soil_Snow_Half"
+  },
+  {
+   "x": -1,
+   "y": 21,
+   "z": 1,
+   "name": "Soil_Snow_Half"
+  },
+  {
+   "x": -1,
+   "y": 21,
+   "z": 2,
+   "name": "Soil_Snow_Half"
+  },
+  {
+   "x": -1,
+   "y": 21,
+   "z": 3,
+   "name": "Soil_Snow_Half"
+  },
+  {
+   "x": -1,
+   "y": 21,
+   "z": 4,
+   "name": "Soil_Snow_Half"
+  },
+  {
+   "x": -1,
+   "y": 21,
+   "z": 14,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 22,
+   "z": -14,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 22,
+   "z": 14,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": -1,
+   "y": 23,
+   "z": -14,
+   "name": "Deco_Bone_Spike"
+  },
+  {
+   "x": -1,
+   "y": 23,
+   "z": 14,
+   "name": "Deco_Bone_Spike"
+  },
+  {
+   "x": 0,
+   "y": -5,
+   "z": -10,
+   "name": "Rock_Slate_Cobble"
+  },
+  {
+   "x": 0,
+   "y": -5,
+   "z": -9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": -5,
+   "z": -8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": -5,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": -5,
+   "z": 9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": -5,
+   "z": 10,
+   "name": "Rock_Slate_Cobble"
+  },
+  {
+   "x": 0,
+   "y": -4,
+   "z": -10,
+   "name": "Rock_Slate_Cobble"
+  },
+  {
+   "x": 0,
+   "y": -4,
+   "z": -9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": -4,
+   "z": -8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": -4,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": -4,
+   "z": 9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": -4,
+   "z": 10,
+   "name": "Rock_Slate_Cobble"
+  },
+  {
+   "x": 0,
+   "y": -3,
+   "z": -10,
+   "name": "Rock_Slate_Cobble"
+  },
+  {
+   "x": 0,
+   "y": -3,
+   "z": -9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": -3,
+   "z": -8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": -3,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": -3,
+   "z": 9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": -3,
+   "z": 10,
+   "name": "Rock_Slate_Cobble"
+  },
+  {
+   "x": 0,
+   "y": -2,
+   "z": -10,
+   "name": "Rock_Slate_Cobble"
+  },
+  {
+   "x": 0,
+   "y": -2,
+   "z": -9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": -2,
+   "z": -8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": -2,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": -2,
+   "z": 9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": -2,
+   "z": 10,
+   "name": "Rock_Slate_Cobble"
+  },
+  {
+   "x": 0,
+   "y": -1,
+   "z": -10,
+   "name": "Rock_Slate_Cobble"
+  },
+  {
+   "x": 0,
+   "y": -1,
+   "z": -9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": -1,
+   "z": -8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": -1,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": -1,
+   "z": 9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": -1,
+   "z": 10,
+   "name": "Rock_Slate_Cobble"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": -10,
+   "name": "Rock_Slate_Cobble"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": -9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": -8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": 9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": 10,
+   "name": "Rock_Slate_Cobble"
+  },
+  {
+   "x": 0,
+   "y": 1,
+   "z": -10,
+   "name": "Rock_Slate_Cobble"
+  },
+  {
+   "x": 0,
+   "y": 1,
+   "z": -9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 1,
+   "z": -8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 1,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 1,
+   "z": 9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 1,
+   "z": 10,
+   "name": "Rock_Slate_Cobble"
+  },
+  {
+   "x": 0,
+   "y": 2,
+   "z": -10,
+   "name": "Rock_Slate_Cobble"
+  },
+  {
+   "x": 0,
+   "y": 2,
+   "z": -9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 2,
+   "z": -8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 2,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 2,
+   "z": 9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 2,
+   "z": 10,
+   "name": "Rock_Slate_Cobble"
+  },
+  {
+   "x": 0,
+   "y": 3,
+   "z": -10,
+   "name": "Rock_Slate_Cobble"
+  },
+  {
+   "x": 0,
+   "y": 3,
+   "z": -9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 3,
+   "z": -8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 3,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 3,
+   "z": 9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 3,
+   "z": 10,
+   "name": "Rock_Slate_Cobble"
+  },
+  {
+   "x": 0,
+   "y": 4,
+   "z": -10,
+   "name": "Rock_Slate_Cobble"
+  },
+  {
+   "x": 0,
+   "y": 4,
+   "z": -9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 4,
+   "z": -8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 4,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 4,
+   "z": 9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 4,
+   "z": 10,
+   "name": "Rock_Slate_Cobble"
+  },
+  {
+   "x": 0,
+   "y": 5,
+   "z": -10,
+   "name": "Rock_Slate_Cobble"
+  },
+  {
+   "x": 0,
+   "y": 5,
+   "z": -9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 5,
+   "z": -8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 5,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 5,
+   "z": 9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 5,
+   "z": 10,
+   "name": "Rock_Slate_Cobble"
+  },
+  {
+   "x": 0,
+   "y": 6,
+   "z": -10,
+   "name": "Rock_Slate_Cobble"
+  },
+  {
+   "x": 0,
+   "y": 6,
+   "z": -9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 6,
+   "z": -8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 6,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 6,
+   "z": 9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 6,
+   "z": 10,
+   "name": "Rock_Slate_Cobble"
+  },
+  {
+   "x": 0,
+   "y": 7,
+   "z": -10,
+   "name": "Rock_Slate_Cobble"
+  },
+  {
+   "x": 0,
+   "y": 7,
+   "z": -9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 7,
+   "z": -8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 7,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 7,
+   "z": 9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 7,
+   "z": 10,
+   "name": "Rock_Slate_Cobble"
+  },
+  {
+   "x": 0,
+   "y": 8,
+   "z": -10,
+   "name": "Rock_Slate_Cobble"
+  },
+  {
+   "x": 0,
+   "y": 8,
+   "z": -9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 8,
+   "z": -8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 8,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 8,
+   "z": 9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 8,
+   "z": 10,
+   "name": "Rock_Slate_Cobble"
+  },
+  {
+   "x": 0,
+   "y": 9,
+   "z": -10,
+   "name": "Rock_Slate_Cobble"
+  },
+  {
+   "x": 0,
+   "y": 9,
+   "z": -9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 9,
+   "z": -8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 9,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 9,
+   "z": 9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 9,
+   "z": 10,
+   "name": "Rock_Slate_Cobble"
+  },
+  {
+   "x": 0,
+   "y": 10,
+   "z": -10,
+   "name": "Rock_Slate_Cobble"
+  },
+  {
+   "x": 0,
+   "y": 10,
+   "z": -9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 10,
+   "z": -8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 10,
+   "z": -7,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 10,
+   "z": 7,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 10,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 10,
+   "z": 9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 10,
+   "z": 10,
+   "name": "Rock_Slate_Cobble"
+  },
+  {
+   "x": 0,
+   "y": 11,
+   "z": -10,
+   "name": "Rock_Slate_Cobble"
+  },
+  {
+   "x": 0,
+   "y": 11,
+   "z": -9,
+   "name": "Rock_Slate_Cobble"
+  },
+  {
+   "x": 0,
+   "y": 11,
+   "z": -8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 11,
+   "z": -7,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 11,
+   "z": -6,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 11,
+   "z": -5,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 11,
+   "z": 5,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 11,
+   "z": 6,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 11,
+   "z": 7,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 11,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 11,
+   "z": 9,
+   "name": "Rock_Slate_Cobble"
+  },
+  {
+   "x": 0,
+   "y": 11,
+   "z": 10,
+   "name": "Rock_Slate_Cobble"
+  },
+  {
+   "x": 0,
+   "y": 12,
+   "z": -9,
+   "name": "Rock_Slate_Cobble"
+  },
+  {
+   "x": 0,
+   "y": 12,
+   "z": -8,
+   "name": "Rock_Slate_Cobble"
+  },
+  {
+   "x": 0,
+   "y": 12,
+   "z": -7,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 12,
+   "z": -6,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 12,
+   "z": -5,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 12,
+   "z": -4,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 12,
+   "z": -3,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 12,
+   "z": -2,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 12,
+   "z": -1,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 12,
+   "z": 0,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 12,
+   "z": 1,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 12,
+   "z": 2,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 12,
+   "z": 3,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 12,
+   "z": 4,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 12,
+   "z": 5,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 12,
+   "z": 6,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 12,
+   "z": 7,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 12,
+   "z": 8,
+   "name": "Rock_Slate_Cobble"
+  },
+  {
+   "x": 0,
+   "y": 12,
+   "z": 9,
+   "name": "Rock_Slate_Cobble"
+  },
+  {
+   "x": 0,
+   "y": 13,
+   "z": -11,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 13,
+   "z": -10,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 13,
+   "z": -9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 13,
+   "z": -8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 13,
+   "z": -7,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 13,
+   "z": -6,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 13,
+   "z": -5,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 13,
+   "z": -4,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 13,
+   "z": -3,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 13,
+   "z": -2,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 13,
+   "z": -1,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 13,
+   "z": 0,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 13,
+   "z": 1,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 13,
+   "z": 2,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 13,
+   "z": 3,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 13,
+   "z": 4,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 13,
+   "z": 5,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 13,
+   "z": 6,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 13,
+   "z": 7,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 13,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 13,
+   "z": 9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 13,
+   "z": 10,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 13,
+   "z": 11,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 14,
+   "z": -11,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 14,
+   "z": -10,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 14,
+   "z": -9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 14,
+   "z": -8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 14,
+   "z": -7,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 14,
+   "z": -6,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 14,
+   "z": -5,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 14,
+   "z": -4,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 14,
+   "z": -3,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 14,
+   "z": -2,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 14,
+   "z": -1,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 14,
+   "z": 0,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 14,
+   "z": 1,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 14,
+   "z": 2,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 14,
+   "z": 3,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 14,
+   "z": 4,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 14,
+   "z": 5,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 14,
+   "z": 6,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 14,
+   "z": 7,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 14,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 14,
+   "z": 9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 14,
+   "z": 10,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 14,
+   "z": 11,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 15,
+   "z": -11,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 15,
+   "z": -10,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 15,
+   "z": -9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 15,
+   "z": -8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 15,
+   "z": -7,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 15,
+   "z": -6,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 15,
+   "z": -5,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 15,
+   "z": -4,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 15,
+   "z": -3,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 15,
+   "z": -2,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 15,
+   "z": -1,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 15,
+   "z": 0,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 15,
+   "z": 1,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 15,
+   "z": 2,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 15,
+   "z": 3,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 15,
+   "z": 4,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 15,
+   "z": 5,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 15,
+   "z": 6,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 15,
+   "z": 7,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 15,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 15,
+   "z": 9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 15,
+   "z": 10,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 15,
+   "z": 11,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 16,
+   "z": -11,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 16,
+   "z": -10,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 16,
+   "z": -9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 16,
+   "z": -8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 16,
+   "z": -7,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 16,
+   "z": -6,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 16,
+   "z": -5,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 16,
+   "z": -4,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 16,
+   "z": -3,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 16,
+   "z": -2,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 16,
+   "z": -1,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 16,
+   "z": 0,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 16,
+   "z": 1,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 16,
+   "z": 2,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 16,
+   "z": 3,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 16,
+   "z": 4,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 16,
+   "z": 5,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 16,
+   "z": 6,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 16,
+   "z": 7,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 16,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 16,
+   "z": 9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 16,
+   "z": 10,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 16,
+   "z": 11,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 17,
+   "z": -12,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 17,
+   "z": -11,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 17,
+   "z": -10,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 17,
+   "z": -9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 17,
+   "z": -8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 17,
+   "z": -7,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 17,
+   "z": -6,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 17,
+   "z": -5,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 17,
+   "z": -4,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 17,
+   "z": -3,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 17,
+   "z": -2,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 17,
+   "z": -1,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 17,
+   "z": 0,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 17,
+   "z": 1,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 17,
+   "z": 2,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 17,
+   "z": 3,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 17,
+   "z": 4,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 17,
+   "z": 5,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 17,
+   "z": 6,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 17,
+   "z": 7,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 17,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 17,
+   "z": 9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 17,
+   "z": 10,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 17,
+   "z": 11,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 17,
+   "z": 12,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 18,
+   "z": -12,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 18,
+   "z": -11,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 18,
+   "z": -10,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 18,
+   "z": -9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 18,
+   "z": -8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 18,
+   "z": -7,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 18,
+   "z": -6,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 18,
+   "z": -5,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 18,
+   "z": -4,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 18,
+   "z": -3,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 18,
+   "z": -2,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 18,
+   "z": -1,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 18,
+   "z": 0,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 18,
+   "z": 1,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 18,
+   "z": 2,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 18,
+   "z": 3,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 18,
+   "z": 4,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 18,
+   "z": 5,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 18,
+   "z": 6,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 18,
+   "z": 7,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 18,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 18,
+   "z": 9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 18,
+   "z": 10,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 18,
+   "z": 11,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 18,
+   "z": 12,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 19,
+   "z": -13,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 19,
+   "z": -9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 19,
+   "z": -8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 19,
+   "z": -7,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 19,
+   "z": -6,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 19,
+   "z": -5,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 19,
+   "z": -4,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 19,
+   "z": -3,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 19,
+   "z": -2,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 19,
+   "z": -1,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 19,
+   "z": 0,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 19,
+   "z": 1,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 19,
+   "z": 2,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 19,
+   "z": 3,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 19,
+   "z": 4,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 19,
+   "z": 5,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 19,
+   "z": 6,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 19,
+   "z": 7,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 19,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 19,
+   "z": 9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 19,
+   "z": 13,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 20,
+   "z": -7,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 20,
+   "z": -6,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 20,
+   "z": -5,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 20,
+   "z": -4,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 20,
+   "z": -3,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 20,
+   "z": -2,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 20,
+   "z": -1,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 20,
+   "z": 0,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 20,
+   "z": 1,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 20,
+   "z": 2,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 20,
+   "z": 3,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 20,
+   "z": 4,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 20,
+   "z": 5,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 20,
+   "z": 6,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 20,
+   "z": 7,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 21,
+   "z": -5,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 21,
+   "z": -4,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 21,
+   "z": -3,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 21,
+   "z": -2,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 21,
+   "z": -1,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 21,
+   "z": 0,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 21,
+   "z": 1,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 21,
+   "z": 2,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 21,
+   "z": 3,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 21,
+   "z": 4,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 21,
+   "z": 5,
+   "name": "Deco_Bone_Full"
+  }
+ ],
+ "fluids": [],
+ "entities": []
+}

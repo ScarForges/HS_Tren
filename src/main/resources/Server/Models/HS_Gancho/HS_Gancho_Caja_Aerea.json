@@ -1,0 +1,30 @@
+{
+  "Model": "Items/HS_Gancho/Caja_Madera.blockymodel",
+  "Texture": "Items/HS_Gancho/Caja_Madera_Texture.png",
+  "HitBox": {
+    "Min": {
+      "X": -0.5,
+      "Y": 0,
+      "Z": -0.5
+    },
+    "Max": {
+      "X": 0.5,
+      "Y": 1,
+      "Z": 0.5
+    }
+  },
+  "MinScale": 0.05,
+  "MaxScale": 10,
+  "Light": {
+    "Color": "#fc5",
+    "Radius": 10
+  },
+  "Particles": [
+    {
+      "SystemId": "HS_Gancho_Baliza",
+      "PositionOffset": {
+        "Y": 0.6
+      }
+    }
+  ]
+}

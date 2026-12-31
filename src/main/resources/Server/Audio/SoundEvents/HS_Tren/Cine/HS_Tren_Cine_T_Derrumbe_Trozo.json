@@ -1,0 +1,51 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/Stone_Break_Debris_01_Baja2.ogg",
+        "Sounds/HS_Tren/Cine/Stone_Break_Debris_02_Baja2.ogg",
+        "Sounds/HS_Tren/Cine/Stone_Break_Debris_03_Baja2.ogg",
+        "Sounds/HS_Tren/Cine/Stone_Break_Debris_04_Baja2.ogg",
+        "Sounds/HS_Tren/Cine/Stone_Break_Debris_05_Baja2.ogg",
+        "Sounds/HS_Tren/Cine/Stone_Break_Debris_06_Baja2.ogg"
+      ],
+      "Volume": 2,
+      "RandomSettings": {
+        "MinPitch": -1.0,
+        "MaxPitch": 1.0
+      },
+      "RoundRobinHistorySize": 1
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/Stalactite_Impact_01_Baja3.ogg",
+        "Sounds/HS_Tren/Cine/Stalactite_Impact_02_Baja3.ogg",
+        "Sounds/HS_Tren/Cine/Stalactite_Impact_03_Baja3.ogg",
+        "Sounds/HS_Tren/Cine/Stalactite_Impact_04_Baja3.ogg",
+        "Sounds/HS_Tren/Cine/Stalactite_Impact_05_Baja3.ogg"
+      ],
+      "Volume": -7,
+      "RandomSettings": {
+        "MinPitch": -1.0,
+        "MaxPitch": 1.0
+      },
+      "RoundRobinHistorySize": 1
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/Block_Hit_Weight_Baja3.ogg"
+      ],
+      "Volume": 4,
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1
+      },
+      "StartDelay": 0.1
+    }
+  ],
+  "Parent": "SFX_Attn_VeryLoud",
+  "AudioCategory": "AudioCat_SFX",
+  "PreventSoundInterruption": true,
+  "MaxInstance": 4,
+  "Volume": -1
+}

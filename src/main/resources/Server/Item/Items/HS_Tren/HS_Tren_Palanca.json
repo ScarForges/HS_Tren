@@ -1,0 +1,32 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Deco_Lever.name"
+  },
+  "Icon": "Icons/ItemsGenerated/Deco_Lever.png",
+  "Categories": [
+    "Blocks.Deco"
+  ],
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Solid",
+    "DrawType": "Model",
+    "BlockSoundSetId": "Metal",
+    "PhysicalMaterialId": "Metal",
+    "Opacity": "Transparent",
+    "CustomModel": "Blocks/Tinkering/Lever.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Blocks/Tinkering/Lever_Texture.png",
+        "Weight": 1
+      }
+    ],
+    "HitboxType": "Chest_Small",
+    "VariantRotation": "NESW",
+    "Interactions": {
+      "Use": "Open_Container"
+    },
+    "BlockParticleSetId": "Wood",
+    "TextureComputedColor": "#4F4D41"
+  },
+  "ItemSoundSetId": "ISS_Blocks_Wood"
+}

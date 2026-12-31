@@ -1,0 +1,106 @@
+{
+  "Parent": "Zone1_Oak_Forest_Windy",
+  "Tags": {
+    "Zone1": [
+      "Forest"
+    ]
+  },
+  "SkyTopColors": [
+    {
+      "Hour": 0,
+      "Color": "rgba(#1f4a56, 1.0)"
+    }
+  ],
+  "SkyBottomColors": [
+    {
+      "Hour": 0,
+      "Color": "rgba(#f2c474, 1.0)"
+    }
+  ],
+  "SkySunsetColors": [
+    {
+      "Hour": 0,
+      "Color": "rgba(#f2c474, 0.0)"
+    }
+  ],
+  "FogColors": [
+    {
+      "Hour": 0,
+      "Color": "#8fae86"
+    }
+  ],
+  "FogDensities": [
+    {
+      "Hour": 0,
+      "Value": 0.22
+    }
+  ],
+  "FogHeightFalloffs": [
+    {
+      "Hour": 0,
+      "Value": 8.0
+    }
+  ],
+  "FogDistance": [
+    -24.0,
+    620.0
+  ],
+  "SunScales": [
+    {
+      "Hour": 0,
+      "Value": 1.2
+    }
+  ],
+  "SunColors": [
+    {
+      "Hour": 0,
+      "Color": "#ffe6b0"
+    }
+  ],
+  "SunGlowColors": [
+    {
+      "Hour": 0,
+      "Color": "rgba(#ffcf80, 0.8)"
+    }
+  ],
+  "SunlightColors": [
+    {
+      "Hour": 0,
+      "Color": "#cfd29c"
+    }
+  ],
+  "SunlightDampingMultipliers": [
+    {
+      "Hour": 0,
+      "Value": 0.8
+    }
+  ],
+  "ColorFilters": [
+    {
+      "Hour": 0,
+      "Color": "#ffffff"
+    }
+  ],
+  "Clouds": [
+    {
+      "Texture": "Sky/Clouds/Rain_Light_Highlights.png",
+      "Colors": [
+        {
+          "Hour": 0,
+          "Color": "rgba(#ffb870, 0.3)"
+        }
+      ],
+      "Speeds": [
+        {
+          "Hour": 0,
+          "Value": 0.8
+        }
+      ]
+    }
+  ],
+  "Particle": {
+    "SystemId": "Fireflies_GS",
+    "OvergroundOnly": true,
+    "Color": "#ffe27a"
+  }
+}

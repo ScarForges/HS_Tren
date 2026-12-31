@@ -1,0 +1,107 @@
+{
+  "TranslationProperties": {
+    "Name": "hstren.items.HS_Tren_Mesa_Armeria.name",
+    "Description": "hstren.items.HS_Tren_Mesa_Armeria.description"
+  },
+  "Icon": "Icons/ItemsGenerated/Bench_Armour.png",
+  "Categories": [
+    "Furniture.Benches"
+  ],
+  "BlockType": {
+    "Material": "Solid",
+    "DrawType": "Model",
+    "Opacity": "Transparent",
+    "CustomModel": "Blocks/Benches/Armor.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Blocks/Benches/Armor_Texture.png",
+        "Weight": 1
+      }
+    ],
+    "VariantRotation": "NESW",
+    "HitboxType": "Bench_Armor",
+    "Gathering": {
+      "Breaking": {
+        "GatherType": "Benches"
+      }
+    },
+    "Bench": {
+      "Type": "Crafting",
+      "Id": "HS_Tren_Mesa_Armeria",
+      "Categories": [
+        {
+          "Id": "HS_Tren_Cabeza",
+          "Icon": "Icons/CraftingCategories/Armory/MetalHead.png",
+          "Name": "server.benchCategories.head"
+        },
+        {
+          "Id": "HS_Tren_Pecho",
+          "Icon": "Icons/CraftingCategories/Armory/MetalChest.png",
+          "Name": "server.benchCategories.chest"
+        },
+        {
+          "Id": "HS_Tren_Manos",
+          "Icon": "Icons/CraftingCategories/Armory/MetalHands.png",
+          "Name": "server.benchCategories.hands"
+        },
+        {
+          "Id": "HS_Tren_Piernas",
+          "Icon": "Icons/CraftingCategories/Armory/MetalLegs.png",
+          "Name": "server.benchCategories.legs"
+        }
+      ],
+      "LocalOpenSoundEventId": "SFX_Armour_Bench_Open",
+      "LocalCloseSoundEventId": "SFX_Armour_Bench_Close",
+      "CompletedSoundEventId": "SFX_Armour_Bench_Craft"
+    },
+    "BlockEntity": {
+      "Components": {
+        "BenchBlock": {}
+      }
+    },
+    "State": {
+      "Definitions": {
+        "CraftCompleted": {
+          "CustomModelAnimation": "Blocks/Benches/Armor_Crafting.blockyanim",
+          "Looping": true
+        },
+        "CraftCompletedInstant": {
+          "CustomModelAnimation": "Blocks/Benches/Armor_Crafting.blockyanim"
+        }
+      }
+    },
+    "BlockParticleSetId": "Wood",
+    "ParticleColor": "#64482d",
+    "Support": {
+      "Down": [
+        {
+          "FaceType": "Full"
+        }
+      ]
+    },
+    "BlockSoundSetId": "Wood",
+    "PhysicalMaterialId": "Wood",
+    "TextureComputedColor": "#534539"
+  },
+  "PlayerAnimationsId": "Block",
+  "IconProperties": {
+    "Scale": 0.33,
+    "Translation": [
+      9.6,
+      -18.6
+    ],
+    "Rotation": [
+      22.5,
+      45,
+      22.5
+    ]
+  },
+  "Tags": {
+    "Type": [
+      "Bench"
+    ]
+  },
+  "MaxStack": 1,
+  "ItemLevel": 2,
+  "ItemSoundSetId": "ISS_Blocks_Wood"
+}

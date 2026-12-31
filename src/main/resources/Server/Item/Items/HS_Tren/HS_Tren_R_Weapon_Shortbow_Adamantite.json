@@ -1,0 +1,38 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Weapon_Shortbow_Adamantite.name"
+  },
+  "Variant": true,
+  "Parent": "Weapon_Shortbow_Adamantite",
+  "Recipe": {
+    "Input": [
+      {
+        "ItemId": "Ingredient_Bar_Adamantite",
+        "Quantity": 3
+      },
+      {
+        "ItemId": "Ingredient_Bar_Cobalt",
+        "Quantity": 1
+      }
+    ],
+    "Output": [
+      {
+        "ItemId": "Weapon_Shortbow_Adamantite",
+        "Quantity": 1
+      }
+    ],
+    "OutputQuantity": 1,
+    "BenchRequirement": [
+      {
+        "Type": "Crafting",
+        "Id": "HS_Tren_Mesa_Forja",
+        "Categories": [
+          "HS_Tren_Espadas"
+        ]
+      }
+    ],
+    "TimeSeconds": 1,
+    "KnowledgeRequired": false
+  },
+  "Icon": "Icons/ItemsGenerated/Weapon_Bow_Adamantite.png"
+}

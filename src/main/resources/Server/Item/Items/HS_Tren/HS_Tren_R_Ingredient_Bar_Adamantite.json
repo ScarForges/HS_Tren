@@ -1,0 +1,43 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Ingredient_Bar_Adamantite.name",
+    "Description": "server.items.Ingredient_Bar_Adamantite.description"
+  },
+  "Variant": true,
+  "Parent": "Ingredient_Bar_Adamantite",
+  "Recipe": {
+    "Input": [
+      {
+        "ItemId": "Ore_Adamantite",
+        "Quantity": 1
+      },
+      {
+        "ItemId": "Ingredient_Fire_Essence",
+        "Quantity": 1
+      },
+      {
+        "ItemId": "Ingredient_Charcoal",
+        "Quantity": 2
+      }
+    ],
+    "Output": [
+      {
+        "ItemId": "Ingredient_Bar_Adamantite",
+        "Quantity": 1
+      }
+    ],
+    "OutputQuantity": 1,
+    "BenchRequirement": [
+      {
+        "Type": "Crafting",
+        "Id": "HS_Tren_Mesa_Fundicion",
+        "Categories": [
+          "HS_Tren_Fundir"
+        ]
+      }
+    ],
+    "TimeSeconds": 1,
+    "KnowledgeRequired": false
+  },
+  "Icon": "Icons/ItemsGenerated/Ingredient_Bar_Adamantite.png"
+}

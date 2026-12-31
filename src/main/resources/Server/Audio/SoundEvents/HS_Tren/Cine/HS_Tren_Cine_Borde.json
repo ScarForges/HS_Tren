@@ -1,0 +1,80 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/NPC_Goblin_Gobliterator_Intro_Impact_Stereo_01_Baja2.ogg"
+      ],
+      "Volume": 2
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/Explosion_Boomshroom_Barrel_01_Baja5.ogg",
+        "Sounds/HS_Tren/Cine/Explosion_Boomshroom_Barrel_02_Baja5.ogg"
+      ],
+      "Volume": -1,
+      "RandomSettings": {
+        "MinPitch": -1.0,
+        "MaxPitch": 1.0
+      }
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/Thunder_Close_01_Baja4.ogg"
+      ],
+      "Volume": -3,
+      "RandomSettings": {
+        "MinPitch": -1.0,
+        "MaxPitch": 1.0
+      }
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/NPC_Goblin_Gobliterator_Rocket_Barrage_Fire_01_Baja5.ogg"
+      ],
+      "Volume": -3,
+      "RandomSettings": {
+        "MinPitch": -1.0,
+        "MaxPitch": 1.0
+      }
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/Debris_Dull_Metal_A_01_Baja5.ogg",
+        "Sounds/HS_Tren/Cine/Debris_Dull_Metal_A_02_Baja5.ogg",
+        "Sounds/HS_Tren/Cine/Debris_Dull_Metal_A_03_Baja5.ogg",
+        "Sounds/HS_Tren/Cine/Debris_Dull_Metal_A_04_Baja5.ogg"
+      ],
+      "Volume": 0,
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1
+      },
+      "RoundRobinHistorySize": 1,
+      "StartDelay": 0.12
+    }
+  ],
+  "AudioCategory": "AudioCat_SFX",
+  "PreventSoundInterruption": true,
+  "MaxInstance": 1,
+  "Volume": -3,
+  "DuckingRules": [
+    {
+      "TargetCategory": "AudioCat_Music",
+      "DuckingVolumeDb": -3,
+      "AttackMs": 60,
+      "HoldMs": 250,
+      "ReleaseMs": 500,
+      "Curve": "SCurve",
+      "ReleaseCurve": "SCurve"
+    },
+    {
+      "TargetCategory": "AudioCat_Ambient",
+      "DuckingVolumeDb": -7,
+      "AttackMs": 60,
+      "HoldMs": 300,
+      "ReleaseMs": 600,
+      "Curve": "SCurve",
+      "ReleaseCurve": "SCurve"
+    }
+  ]
+}

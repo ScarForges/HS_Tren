@@ -1,0 +1,9 @@
+{
+ "ApplicationEffects": {
+  "EntityTopTint": "#ff7a6e",
+  "EntityBottomTint": "#e0392b"
+ },
+ "OverlapBehavior": "Overwrite",
+ "Debuff": false,
+ "Duration": 0.5
+}

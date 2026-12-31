@@ -1,0 +1,63 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/Ability_Charged_Shot_Launch_Stereo_01_Baja5.ogg",
+        "Sounds/HS_Tren/Cine/Ability_Charged_Shot_Launch_Stereo_02_Baja5.ogg",
+        "Sounds/HS_Tren/Cine/Ability_Charged_Shot_Launch_Stereo_03_Baja5.ogg",
+        "Sounds/HS_Tren/Cine/Ability_Charged_Shot_Launch_Stereo_04_Baja5.ogg",
+        "Sounds/HS_Tren/Cine/Ability_Charged_Shot_Launch_Stereo_05_Baja5.ogg"
+      ],
+      "Volume": 0,
+      "RandomSettings": {
+        "MinPitch": -1.0,
+        "MaxPitch": 1.0
+      },
+      "RoundRobinHistorySize": 1
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/Ability_Charged_Shot_Crack_Stereo_01_Baja4.ogg",
+        "Sounds/HS_Tren/Cine/Ability_Charged_Shot_Crack_Stereo_02_Baja4.ogg",
+        "Sounds/HS_Tren/Cine/Ability_Charged_Shot_Crack_Stereo_03_Baja4.ogg",
+        "Sounds/HS_Tren/Cine/Ability_Charged_Shot_Crack_Stereo_04_Baja4.ogg"
+      ],
+      "Volume": -1,
+      "RandomSettings": {
+        "MinPitch": -1.0,
+        "MaxPitch": 1.0
+      },
+      "RoundRobinHistorySize": 1
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/Portal_Void_LOOP_2_Corte.ogg"
+      ],
+      "Volume": 5
+    }
+  ],
+  "AudioCategory": "AudioCat_SFX",
+  "PreventSoundInterruption": true,
+  "MaxInstance": 1,
+  "Volume": -4,
+  "DuckingRules": [
+    {
+      "TargetCategory": "AudioCat_Music",
+      "DuckingVolumeDb": -3,
+      "AttackMs": 60,
+      "HoldMs": 250,
+      "ReleaseMs": 500,
+      "Curve": "SCurve",
+      "ReleaseCurve": "SCurve"
+    },
+    {
+      "TargetCategory": "AudioCat_Ambient",
+      "DuckingVolumeDb": -7,
+      "AttackMs": 60,
+      "HoldMs": 300,
+      "ReleaseMs": 600,
+      "Curve": "SCurve",
+      "ReleaseCurve": "SCurve"
+    }
+  ]
+}

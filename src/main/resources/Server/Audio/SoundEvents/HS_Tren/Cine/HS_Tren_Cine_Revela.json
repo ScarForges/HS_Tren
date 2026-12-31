@@ -1,0 +1,80 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/NPC/Intelligent/Goblins/Gobliterator/NPC_Goblin_Gobliterator_Intro_Impact_Stereo_01.ogg"
+      ],
+      "Volume": 0
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/Ability_Charged_Shot_Launch_Stereo_01_Baja2.ogg",
+        "Sounds/HS_Tren/Cine/Ability_Charged_Shot_Launch_Stereo_02_Baja2.ogg",
+        "Sounds/HS_Tren/Cine/Ability_Charged_Shot_Launch_Stereo_03_Baja2.ogg",
+        "Sounds/HS_Tren/Cine/Ability_Charged_Shot_Launch_Stereo_04_Baja2.ogg",
+        "Sounds/HS_Tren/Cine/Ability_Charged_Shot_Launch_Stereo_05_Baja2.ogg"
+      ],
+      "Volume": 0,
+      "RandomSettings": {
+        "MinPitch": -1.0,
+        "MaxPitch": 1.0
+      },
+      "RoundRobinHistorySize": 1
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Tren/Vapor_01.ogg",
+        "Sounds/HS_Tren/Tren/Vapor_02.ogg",
+        "Sounds/HS_Tren/Tren/Vapor_03.ogg",
+        "Sounds/HS_Tren/Tren/Vapor_04.ogg",
+        "Sounds/HS_Tren/Tren/Vapor_05.ogg",
+        "Sounds/HS_Tren/Tren/Vapor_06.ogg"
+      ],
+      "Volume": -5,
+      "RandomSettings": {
+        "MinPitch": -1.0,
+        "MaxPitch": 1.0
+      },
+      "RoundRobinHistorySize": 1
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/Debris_Dull_Metal_A_01_Baja2.ogg",
+        "Sounds/HS_Tren/Cine/Debris_Dull_Metal_A_02_Baja2.ogg",
+        "Sounds/HS_Tren/Cine/Debris_Dull_Metal_A_03_Baja2.ogg",
+        "Sounds/HS_Tren/Cine/Debris_Dull_Metal_A_04_Baja2.ogg"
+      ],
+      "Volume": 0,
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1
+      },
+      "RoundRobinHistorySize": 1,
+      "StartDelay": 0.1
+    }
+  ],
+  "AudioCategory": "AudioCat_SFX",
+  "PreventSoundInterruption": true,
+  "MaxInstance": 1,
+  "Volume": -3,
+  "DuckingRules": [
+    {
+      "TargetCategory": "AudioCat_Music",
+      "DuckingVolumeDb": -3,
+      "AttackMs": 60,
+      "HoldMs": 250,
+      "ReleaseMs": 500,
+      "Curve": "SCurve",
+      "ReleaseCurve": "SCurve"
+    },
+    {
+      "TargetCategory": "AudioCat_Ambient",
+      "DuckingVolumeDb": -7,
+      "AttackMs": 60,
+      "HoldMs": 300,
+      "ReleaseMs": 600,
+      "Curve": "SCurve",
+      "ReleaseCurve": "SCurve"
+    }
+  ]
+}

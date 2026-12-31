@@ -1,0 +1,58 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Events/Void/Event_Void_Eviction_Stereo_01.ogg"
+      ],
+      "Volume": -2
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/NPC_Goblin_Gobliterator_Control_Loss_A_01_Baja3.ogg",
+        "Sounds/HS_Tren/Cine/NPC_Goblin_Gobliterator_Control_Loss_B_01_Baja3.ogg",
+        "Sounds/HS_Tren/Cine/NPC_Goblin_Gobliterator_Control_Loss_C_01_Baja3.ogg"
+      ],
+      "Volume": -4,
+      "RoundRobinHistorySize": 1,
+      "StartDelay": 0.3
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/Vapor_Largo_01_Baja4.ogg",
+        "Sounds/HS_Tren/Cine/Vapor_Largo_02_Baja4.ogg",
+        "Sounds/HS_Tren/Cine/Vapor_Largo_03_Baja4.ogg"
+      ],
+      "Volume": -3,
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1
+      },
+      "RoundRobinHistorySize": 1,
+      "StartDelay": 1.1
+    }
+  ],
+  "AudioCategory": "AudioCat_SFX",
+  "PreventSoundInterruption": true,
+  "MaxInstance": 1,
+  "Volume": -2,
+  "DuckingRules": [
+    {
+      "TargetCategory": "AudioCat_Music",
+      "DuckingVolumeDb": -3,
+      "AttackMs": 60,
+      "HoldMs": 250,
+      "ReleaseMs": 500,
+      "Curve": "SCurve",
+      "ReleaseCurve": "SCurve"
+    },
+    {
+      "TargetCategory": "AudioCat_Ambient",
+      "DuckingVolumeDb": -7,
+      "AttackMs": 60,
+      "HoldMs": 300,
+      "ReleaseMs": 600,
+      "Curve": "SCurve",
+      "ReleaseCurve": "SCurve"
+    }
+  ]
+}

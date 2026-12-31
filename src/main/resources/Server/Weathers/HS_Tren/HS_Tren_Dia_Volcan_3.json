@@ -1,0 +1,153 @@
+{
+  "Parent": "Zone4_Lava_Fields",
+  "Tags": {
+    "Zone4": []
+  },
+  "Stars": "Sky/Stars.png",
+  "SkyTopColors": [
+    {
+      "Hour": 0,
+      "Color": "rgba(#0a0620, 0.25)"
+    }
+  ],
+  "SkyBottomColors": [
+    {
+      "Hour": 0,
+      "Color": "rgba(#3e1030, 0.75)"
+    }
+  ],
+  "SkySunsetColors": [
+    {
+      "Hour": 0,
+      "Color": "rgba(#b0352a, 0.7)"
+    }
+  ],
+  "FogColors": [
+    {
+      "Hour": 0,
+      "Color": "#2e1026"
+    }
+  ],
+  "FogDensities": [
+    {
+      "Hour": 0,
+      "Value": 0.16
+    }
+  ],
+  "FogHeightFalloffs": [
+    {
+      "Hour": 0,
+      "Value": 3.0
+    }
+  ],
+  "FogDistance": [
+    -8.0,
+    640.0
+  ],
+  "SunScales": [
+    {
+      "Hour": 0,
+      "Value": 0.0
+    }
+  ],
+  "SunColors": [
+    {
+      "Hour": 0,
+      "Color": "#ffffff"
+    }
+  ],
+  "SunGlowColors": [
+    {
+      "Hour": 0,
+      "Color": "rgba(#ffffff, 0)"
+    }
+  ],
+  "SunlightColors": [
+    {
+      "Hour": 0,
+      "Color": "#a4687c"
+    }
+  ],
+  "SunlightDampingMultipliers": [
+    {
+      "Hour": 0,
+      "Value": 1.0
+    }
+  ],
+  "Moons": [
+    {
+      "Day": 0,
+      "Texture": "Sky/MoonCycle/Moon_Full.png"
+    },
+    {
+      "Day": 1,
+      "Texture": "Sky/MoonCycle/Moon_Full.png"
+    },
+    {
+      "Day": 2,
+      "Texture": "Sky/MoonCycle/Moon_Full.png"
+    },
+    {
+      "Day": 3,
+      "Texture": "Sky/MoonCycle/Moon_Full.png"
+    },
+    {
+      "Day": 4,
+      "Texture": "Sky/MoonCycle/Moon_Full.png"
+    },
+    {
+      "Day": 5,
+      "Texture": "Sky/MoonCycle/Moon_Full.png"
+    },
+    {
+      "Day": 6,
+      "Texture": "Sky/MoonCycle/Moon_Full.png"
+    }
+  ],
+  "MoonScales": [
+    {
+      "Hour": 0,
+      "Value": 3.0
+    }
+  ],
+  "MoonColors": [
+    {
+      "Hour": 0,
+      "Color": "rgba(#ffb59a, 1.0)"
+    }
+  ],
+  "MoonGlowColors": [
+    {
+      "Hour": 0,
+      "Color": "rgba(#ff5a3a, 0.5)"
+    }
+  ],
+  "ColorFilters": [
+    {
+      "Hour": 0,
+      "Color": "#ffffff"
+    }
+  ],
+  "Clouds": [
+    {
+      "Texture": "Sky/Clouds/Void_Highlights.png",
+      "Colors": [
+        {
+          "Hour": 0,
+          "Color": "rgba(#5a2340, 0.5)"
+        }
+      ],
+      "Speeds": [
+        {
+          "Hour": 0,
+          "Value": 0.4
+        }
+      ]
+    }
+  ],
+  "Particle": {
+    "SystemId": "HS_Tren_Clima_Motas",
+    "OvergroundOnly": false,
+    "Color": "#ffb088"
+  }
+}

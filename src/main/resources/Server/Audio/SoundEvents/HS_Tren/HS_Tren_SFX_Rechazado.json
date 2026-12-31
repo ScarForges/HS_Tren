@@ -1,0 +1,57 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/HS_Tren/Tren/Vapor_Largo_01.ogg",
+        "Sounds/HS_Tren/Tren/Vapor_Largo_02.ogg",
+        "Sounds/HS_Tren/Tren/Vapor_Largo_03.ogg"
+      ],
+      "Volume": 0,
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1,
+        "MinVolume": -2.0
+      },
+      "RoundRobinHistorySize": 2
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Tren/Enganche_01.ogg",
+        "Sounds/HS_Tren/Tren/Enganche_02.ogg",
+        "Sounds/HS_Tren/Tren/Enganche_03.ogg",
+        "Sounds/HS_Tren/Tren/Enganche_04.ogg"
+      ],
+      "Volume": -3,
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1,
+        "MinVolume": -2.0
+      },
+      "RoundRobinHistorySize": 2,
+      "StartDelay": 0.1
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Tren/Martillo_01.ogg",
+        "Sounds/HS_Tren/Tren/Martillo_02.ogg",
+        "Sounds/HS_Tren/Tren/Martillo_03.ogg",
+        "Sounds/HS_Tren/Tren/Martillo_04.ogg"
+      ],
+      "Volume": -5,
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1,
+        "MinVolume": -2.0
+      },
+      "RoundRobinHistorySize": 2,
+      "StartDelay": 0.3
+    }
+  ],
+  "Parent": "SFX_Attn_VeryLoud",
+  "AudioCategory": "AudioCat_SFX",
+  "PreventSoundInterruption": true,
+  "MaxInstance": 1,
+  "Volume": -1,
+  "StartAttenuationDistance": 40,
+  "MaxDistance": 160
+}

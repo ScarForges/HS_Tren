@@ -1,0 +1,20 @@
+{
+ "Model": "VFX/HS_Tren/Acoso/Rayo_Aviso.blockymodel",
+ "Texture": "VFX/HS_Tren/Acoso/Rayo_Aviso.png",
+ "EyeHeight": 0,
+ "HitBox": {
+  "Min": {
+   "X": -0.02,
+   "Y": -0.02,
+   "Z": -0.25
+  },
+  "Max": {
+   "X": 0.02,
+   "Y": 0.02,
+   "Z": 0.25
+  }
+ },
+ "MinScale": 0.05,
+ "MaxScale": 64,
+ "Icon": "Icons/ModelsGenerated/HS_Tren_Acoso_Rayo_Aviso.png"
+}

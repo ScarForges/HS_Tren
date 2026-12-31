@@ -1,0 +1,103 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/Ability_Wind_Strike_Slash_01_Baja4.ogg",
+        "Sounds/HS_Tren/Cine/Ability_Wind_Strike_Slash_02_Baja4.ogg",
+        "Sounds/HS_Tren/Cine/Ability_Wind_Strike_Slash_03_Baja4.ogg",
+        "Sounds/HS_Tren/Cine/Ability_Wind_Strike_Slash_04_Baja4.ogg",
+        "Sounds/HS_Tren/Cine/Ability_Wind_Strike_Slash_05_Baja4.ogg",
+        "Sounds/HS_Tren/Cine/Ability_Wind_Strike_Slash_06_Baja4.ogg"
+      ],
+      "Volume": 2,
+      "RandomSettings": {
+        "MinPitch": -1.0,
+        "MaxPitch": 1.0
+      },
+      "RoundRobinHistorySize": 1
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/Ability_Wind_Strike_Slash_01_Baja2.ogg",
+        "Sounds/HS_Tren/Cine/Ability_Wind_Strike_Slash_02_Baja2.ogg",
+        "Sounds/HS_Tren/Cine/Ability_Wind_Strike_Slash_03_Baja2.ogg",
+        "Sounds/HS_Tren/Cine/Ability_Wind_Strike_Slash_04_Baja2.ogg",
+        "Sounds/HS_Tren/Cine/Ability_Wind_Strike_Slash_05_Baja2.ogg",
+        "Sounds/HS_Tren/Cine/Ability_Wind_Strike_Slash_06_Baja2.ogg"
+      ],
+      "Volume": 1,
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1
+      },
+      "RoundRobinHistorySize": 1,
+      "StartDelay": 0.75
+    },
+    {
+      "Files": [
+        "Sounds/Abilities/Wind_Strike/Ability_Wind_Strike_Slash_01.ogg",
+        "Sounds/Abilities/Wind_Strike/Ability_Wind_Strike_Slash_02.ogg",
+        "Sounds/Abilities/Wind_Strike/Ability_Wind_Strike_Slash_03.ogg",
+        "Sounds/Abilities/Wind_Strike/Ability_Wind_Strike_Slash_04.ogg",
+        "Sounds/Abilities/Wind_Strike/Ability_Wind_Strike_Slash_05.ogg",
+        "Sounds/Abilities/Wind_Strike/Ability_Wind_Strike_Slash_06.ogg"
+      ],
+      "Volume": 0,
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1
+      },
+      "RoundRobinHistorySize": 1,
+      "StartDelay": 1.5
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/Ability_Wind_Strike_Imbue_Stereo_01_Baja3.ogg",
+        "Sounds/HS_Tren/Cine/Ability_Wind_Strike_Imbue_Stereo_02_Baja3.ogg",
+        "Sounds/HS_Tren/Cine/Ability_Wind_Strike_Imbue_Stereo_03_Baja3.ogg"
+      ],
+      "Volume": 0,
+      "RandomSettings": {
+        "MinPitch": -1.0,
+        "MaxPitch": 1.0
+      },
+      "RoundRobinHistorySize": 1
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/Z3_Emit_Tree_Creak_Stereo_01_Baja2.ogg",
+        "Sounds/HS_Tren/Cine/Z3_Emit_Tree_Creak_Stereo_02_Baja2.ogg",
+        "Sounds/HS_Tren/Cine/Z3_Emit_Tree_Creak_Stereo_03_Baja2.ogg",
+        "Sounds/HS_Tren/Cine/Z3_Emit_Tree_Creak_Stereo_04_Baja2.ogg",
+        "Sounds/HS_Tren/Cine/Z3_Emit_Tree_Creak_Stereo_05_Baja2.ogg"
+      ],
+      "Volume": 0,
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1
+      },
+      "RoundRobinHistorySize": 1,
+      "StartDelay": 0.3
+    },
+    {
+      "Files": [
+        "Sounds/Environments/Zone3/Environments/Forest/Shared/Emitters/Z3_Emit_Tree_Creak_Stereo_01.ogg",
+        "Sounds/Environments/Zone3/Environments/Forest/Shared/Emitters/Z3_Emit_Tree_Creak_Stereo_02.ogg",
+        "Sounds/Environments/Zone3/Environments/Forest/Shared/Emitters/Z3_Emit_Tree_Creak_Stereo_03.ogg",
+        "Sounds/Environments/Zone3/Environments/Forest/Shared/Emitters/Z3_Emit_Tree_Creak_Stereo_04.ogg",
+        "Sounds/Environments/Zone3/Environments/Forest/Shared/Emitters/Z3_Emit_Tree_Creak_Stereo_05.ogg"
+      ],
+      "Volume": -2,
+      "RandomSettings": {
+        "MinPitch": 0,
+        "MaxPitch": 2
+      },
+      "RoundRobinHistorySize": 1,
+      "StartDelay": 1.6
+    }
+  ],
+  "AudioCategory": "AudioCat_SFX",
+  "PreventSoundInterruption": true,
+  "MaxInstance": 1,
+  "Volume": -1
+}

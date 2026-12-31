@@ -1,0 +1,12550 @@
+{
+ "version": 8,
+ "blockIdVersion": 11,
+ "anchorX": 0,
+ "anchorY": 0,
+ "anchorZ": 0,
+ "blocks": [
+  {
+   "x": -22,
+   "y": -3,
+   "z": -4,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -22,
+   "y": -3,
+   "z": -3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -22,
+   "y": -3,
+   "z": 3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -22,
+   "y": -3,
+   "z": 4,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -14,
+   "y": -3,
+   "z": -4,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -14,
+   "y": -3,
+   "z": -3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -14,
+   "y": -3,
+   "z": 3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -14,
+   "y": -3,
+   "z": 4,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -4,
+   "y": -3,
+   "z": -4,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -4,
+   "y": -3,
+   "z": -3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -4,
+   "y": -3,
+   "z": 3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -4,
+   "y": -3,
+   "z": 4,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 4,
+   "y": -3,
+   "z": -4,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 4,
+   "y": -3,
+   "z": -3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 4,
+   "y": -3,
+   "z": 3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 4,
+   "y": -3,
+   "z": 4,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 13,
+   "y": -3,
+   "z": -4,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 13,
+   "y": -3,
+   "z": -3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 13,
+   "y": -3,
+   "z": 3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 13,
+   "y": -3,
+   "z": 4,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 20,
+   "y": -3,
+   "z": -4,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 20,
+   "y": -3,
+   "z": -3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 20,
+   "y": -3,
+   "z": 3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 20,
+   "y": -3,
+   "z": 4,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 24,
+   "y": -3,
+   "z": -4,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 24,
+   "y": -3,
+   "z": -3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 24,
+   "y": -3,
+   "z": 3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 24,
+   "y": -3,
+   "z": 4,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 28,
+   "y": -3,
+   "z": -4,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 28,
+   "y": -3,
+   "z": -3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 28,
+   "y": -3,
+   "z": 3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 28,
+   "y": -3,
+   "z": 4,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -25,
+   "y": -2,
+   "z": -3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -25,
+   "y": -2,
+   "z": -2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -25,
+   "y": -2,
+   "z": -1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -25,
+   "y": -2,
+   "z": 0,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -25,
+   "y": -2,
+   "z": 1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -25,
+   "y": -2,
+   "z": 2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -25,
+   "y": -2,
+   "z": 3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -24,
+   "y": -2,
+   "z": -3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -24,
+   "y": -2,
+   "z": -2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -24,
+   "y": -2,
+   "z": -1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -24,
+   "y": -2,
+   "z": 0,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -24,
+   "y": -2,
+   "z": 1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -24,
+   "y": -2,
+   "z": 2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -24,
+   "y": -2,
+   "z": 3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -23,
+   "y": -2,
+   "z": -3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -23,
+   "y": -2,
+   "z": -2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -23,
+   "y": -2,
+   "z": -1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -23,
+   "y": -2,
+   "z": 0,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -23,
+   "y": -2,
+   "z": 1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -23,
+   "y": -2,
+   "z": 2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -23,
+   "y": -2,
+   "z": 3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -22,
+   "y": -2,
+   "z": -3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -22,
+   "y": -2,
+   "z": -2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -22,
+   "y": -2,
+   "z": -1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -22,
+   "y": -2,
+   "z": 0,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -22,
+   "y": -2,
+   "z": 1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -22,
+   "y": -2,
+   "z": 2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -22,
+   "y": -2,
+   "z": 3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -21,
+   "y": -2,
+   "z": -3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -21,
+   "y": -2,
+   "z": -2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -21,
+   "y": -2,
+   "z": -1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -21,
+   "y": -2,
+   "z": 0,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -21,
+   "y": -2,
+   "z": 1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -21,
+   "y": -2,
+   "z": 2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -21,
+   "y": -2,
+   "z": 3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -20,
+   "y": -2,
+   "z": -3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -20,
+   "y": -2,
+   "z": -2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -20,
+   "y": -2,
+   "z": -1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -20,
+   "y": -2,
+   "z": 0,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -20,
+   "y": -2,
+   "z": 1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -20,
+   "y": -2,
+   "z": 2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -20,
+   "y": -2,
+   "z": 3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -19,
+   "y": -2,
+   "z": -3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -19,
+   "y": -2,
+   "z": -2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -19,
+   "y": -2,
+   "z": -1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -19,
+   "y": -2,
+   "z": 0,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -19,
+   "y": -2,
+   "z": 1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -19,
+   "y": -2,
+   "z": 2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -19,
+   "y": -2,
+   "z": 3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -18,
+   "y": -2,
+   "z": -3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -18,
+   "y": -2,
+   "z": -2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -18,
+   "y": -2,
+   "z": -1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -18,
+   "y": -2,
+   "z": 0,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -18,
+   "y": -2,
+   "z": 1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -18,
+   "y": -2,
+   "z": 2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -18,
+   "y": -2,
+   "z": 3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -17,
+   "y": -2,
+   "z": -3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -17,
+   "y": -2,
+   "z": -2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -17,
+   "y": -2,
+   "z": -1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -17,
+   "y": -2,
+   "z": 0,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -17,
+   "y": -2,
+   "z": 1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -17,
+   "y": -2,
+   "z": 2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -17,
+   "y": -2,
+   "z": 3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -16,
+   "y": -2,
+   "z": -3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -16,
+   "y": -2,
+   "z": -2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -16,
+   "y": -2,
+   "z": -1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -16,
+   "y": -2,
+   "z": 0,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -16,
+   "y": -2,
+   "z": 1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -16,
+   "y": -2,
+   "z": 2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -16,
+   "y": -2,
+   "z": 3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -15,
+   "y": -2,
+   "z": -3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -15,
+   "y": -2,
+   "z": -2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -15,
+   "y": -2,
+   "z": -1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -15,
+   "y": -2,
+   "z": 0,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -15,
+   "y": -2,
+   "z": 1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -15,
+   "y": -2,
+   "z": 2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -15,
+   "y": -2,
+   "z": 3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -14,
+   "y": -2,
+   "z": -3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -14,
+   "y": -2,
+   "z": -2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -14,
+   "y": -2,
+   "z": -1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -14,
+   "y": -2,
+   "z": 0,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -14,
+   "y": -2,
+   "z": 1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -14,
+   "y": -2,
+   "z": 2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -14,
+   "y": -2,
+   "z": 3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -13,
+   "y": -2,
+   "z": -3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -13,
+   "y": -2,
+   "z": -2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -13,
+   "y": -2,
+   "z": -1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -13,
+   "y": -2,
+   "z": 0,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -13,
+   "y": -2,
+   "z": 1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -13,
+   "y": -2,
+   "z": 2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -13,
+   "y": -2,
+   "z": 3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -12,
+   "y": -2,
+   "z": -3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -12,
+   "y": -2,
+   "z": -2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -12,
+   "y": -2,
+   "z": -1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -12,
+   "y": -2,
+   "z": 0,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -12,
+   "y": -2,
+   "z": 1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -12,
+   "y": -2,
+   "z": 2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -12,
+   "y": -2,
+   "z": 3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -11,
+   "y": -2,
+   "z": -3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -11,
+   "y": -2,
+   "z": -2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -11,
+   "y": -2,
+   "z": -1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -11,
+   "y": -2,
+   "z": 0,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -11,
+   "y": -2,
+   "z": 1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -11,
+   "y": -2,
+   "z": 2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -11,
+   "y": -2,
+   "z": 3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -10,
+   "y": -2,
+   "z": -2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -10,
+   "y": -2,
+   "z": -1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -10,
+   "y": -2,
+   "z": 0,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -10,
+   "y": -2,
+   "z": 1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -10,
+   "y": -2,
+   "z": 2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -9,
+   "y": -2,
+   "z": -2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -9,
+   "y": -2,
+   "z": -1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -9,
+   "y": -2,
+   "z": 0,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -9,
+   "y": -2,
+   "z": 1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -9,
+   "y": -2,
+   "z": 2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -8,
+   "y": -2,
+   "z": -2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -8,
+   "y": -2,
+   "z": -1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -8,
+   "y": -2,
+   "z": 0,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -8,
+   "y": -2,
+   "z": 1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -8,
+   "y": -2,
+   "z": 2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -7,
+   "y": -2,
+   "z": -3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -7,
+   "y": -2,
+   "z": -2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -7,
+   "y": -2,
+   "z": -1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -7,
+   "y": -2,
+   "z": 0,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -7,
+   "y": -2,
+   "z": 1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -7,
+   "y": -2,
+   "z": 2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -7,
+   "y": -2,
+   "z": 3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -6,
+   "y": -2,
+   "z": -3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -6,
+   "y": -2,
+   "z": -2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -6,
+   "y": -2,
+   "z": -1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -6,
+   "y": -2,
+   "z": 0,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -6,
+   "y": -2,
+   "z": 1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -6,
+   "y": -2,
+   "z": 2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -6,
+   "y": -2,
+   "z": 3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -5,
+   "y": -2,
+   "z": -3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -5,
+   "y": -2,
+   "z": -2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -5,
+   "y": -2,
+   "z": -1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -5,
+   "y": -2,
+   "z": 0,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -5,
+   "y": -2,
+   "z": 1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -5,
+   "y": -2,
+   "z": 2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -5,
+   "y": -2,
+   "z": 3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -4,
+   "y": -2,
+   "z": -3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -4,
+   "y": -2,
+   "z": -2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -4,
+   "y": -2,
+   "z": -1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -4,
+   "y": -2,
+   "z": 0,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -4,
+   "y": -2,
+   "z": 1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -4,
+   "y": -2,
+   "z": 2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -4,
+   "y": -2,
+   "z": 3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -3,
+   "y": -2,
+   "z": -3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -3,
+   "y": -2,
+   "z": -2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -3,
+   "y": -2,
+   "z": -1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -3,
+   "y": -2,
+   "z": 0,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -3,
+   "y": -2,
+   "z": 1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -3,
+   "y": -2,
+   "z": 2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -3,
+   "y": -2,
+   "z": 3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -2,
+   "y": -2,
+   "z": -3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -2,
+   "y": -2,
+   "z": -2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -2,
+   "y": -2,
+   "z": -1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -2,
+   "y": -2,
+   "z": 0,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -2,
+   "y": -2,
+   "z": 1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -2,
+   "y": -2,
+   "z": 2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -2,
+   "y": -2,
+   "z": 3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -1,
+   "y": -2,
+   "z": -3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -1,
+   "y": -2,
+   "z": -2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -1,
+   "y": -2,
+   "z": -1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -1,
+   "y": -2,
+   "z": 0,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -1,
+   "y": -2,
+   "z": 1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -1,
+   "y": -2,
+   "z": 2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": -1,
+   "y": -2,
+   "z": 3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 0,
+   "y": -2,
+   "z": -3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 0,
+   "y": -2,
+   "z": -2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 0,
+   "y": -2,
+   "z": -1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 0,
+   "y": -2,
+   "z": 0,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 0,
+   "y": -2,
+   "z": 1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 0,
+   "y": -2,
+   "z": 2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 0,
+   "y": -2,
+   "z": 3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 1,
+   "y": -2,
+   "z": -3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 1,
+   "y": -2,
+   "z": -2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 1,
+   "y": -2,
+   "z": -1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 1,
+   "y": -2,
+   "z": 0,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 1,
+   "y": -2,
+   "z": 1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 1,
+   "y": -2,
+   "z": 2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 1,
+   "y": -2,
+   "z": 3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 2,
+   "y": -2,
+   "z": -3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 2,
+   "y": -2,
+   "z": -2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 2,
+   "y": -2,
+   "z": -1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 2,
+   "y": -2,
+   "z": 0,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 2,
+   "y": -2,
+   "z": 1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 2,
+   "y": -2,
+   "z": 2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 2,
+   "y": -2,
+   "z": 3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 3,
+   "y": -2,
+   "z": -3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 3,
+   "y": -2,
+   "z": -2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 3,
+   "y": -2,
+   "z": -1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 3,
+   "y": -2,
+   "z": 0,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 3,
+   "y": -2,
+   "z": 1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 3,
+   "y": -2,
+   "z": 2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 3,
+   "y": -2,
+   "z": 3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 4,
+   "y": -2,
+   "z": -3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 4,
+   "y": -2,
+   "z": -2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 4,
+   "y": -2,
+   "z": -1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 4,
+   "y": -2,
+   "z": 0,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 4,
+   "y": -2,
+   "z": 1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 4,
+   "y": -2,
+   "z": 2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 4,
+   "y": -2,
+   "z": 3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 5,
+   "y": -2,
+   "z": -3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 5,
+   "y": -2,
+   "z": -2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 5,
+   "y": -2,
+   "z": -1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 5,
+   "y": -2,
+   "z": 0,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 5,
+   "y": -2,
+   "z": 1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 5,
+   "y": -2,
+   "z": 2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 5,
+   "y": -2,
+   "z": 3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 6,
+   "y": -2,
+   "z": -3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 6,
+   "y": -2,
+   "z": -2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 6,
+   "y": -2,
+   "z": -1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 6,
+   "y": -2,
+   "z": 0,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 6,
+   "y": -2,
+   "z": 1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 6,
+   "y": -2,
+   "z": 2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 6,
+   "y": -2,
+   "z": 3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 7,
+   "y": -2,
+   "z": -3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 7,
+   "y": -2,
+   "z": -2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 7,
+   "y": -2,
+   "z": -1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 7,
+   "y": -2,
+   "z": 0,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 7,
+   "y": -2,
+   "z": 1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 7,
+   "y": -2,
+   "z": 2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 7,
+   "y": -2,
+   "z": 3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 8,
+   "y": -2,
+   "z": -2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 8,
+   "y": -2,
+   "z": -1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 8,
+   "y": -2,
+   "z": 0,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 8,
+   "y": -2,
+   "z": 1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 8,
+   "y": -2,
+   "z": 2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 9,
+   "y": -2,
+   "z": -2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 9,
+   "y": -2,
+   "z": -1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 9,
+   "y": -2,
+   "z": 0,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 9,
+   "y": -2,
+   "z": 1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 9,
+   "y": -2,
+   "z": 2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 10,
+   "y": -2,
+   "z": -2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 10,
+   "y": -2,
+   "z": -1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 10,
+   "y": -2,
+   "z": 0,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 10,
+   "y": -2,
+   "z": 1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 10,
+   "y": -2,
+   "z": 2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 11,
+   "y": -2,
+   "z": -3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 11,
+   "y": -2,
+   "z": -2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 11,
+   "y": -2,
+   "z": -1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 11,
+   "y": -2,
+   "z": 0,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 11,
+   "y": -2,
+   "z": 1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 11,
+   "y": -2,
+   "z": 2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 11,
+   "y": -2,
+   "z": 3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 12,
+   "y": -2,
+   "z": -3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 12,
+   "y": -2,
+   "z": -2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 12,
+   "y": -2,
+   "z": -1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 12,
+   "y": -2,
+   "z": 0,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 12,
+   "y": -2,
+   "z": 1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 12,
+   "y": -2,
+   "z": 2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 12,
+   "y": -2,
+   "z": 3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 13,
+   "y": -2,
+   "z": -3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 13,
+   "y": -2,
+   "z": -2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 13,
+   "y": -2,
+   "z": -1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 13,
+   "y": -2,
+   "z": 0,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 13,
+   "y": -2,
+   "z": 1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 13,
+   "y": -2,
+   "z": 2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 13,
+   "y": -2,
+   "z": 3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 14,
+   "y": -2,
+   "z": -3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 14,
+   "y": -2,
+   "z": -2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 14,
+   "y": -2,
+   "z": -1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 14,
+   "y": -2,
+   "z": 0,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 14,
+   "y": -2,
+   "z": 1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 14,
+   "y": -2,
+   "z": 2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 14,
+   "y": -2,
+   "z": 3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 15,
+   "y": -2,
+   "z": -3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 15,
+   "y": -2,
+   "z": -2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 15,
+   "y": -2,
+   "z": -1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 15,
+   "y": -2,
+   "z": 0,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 15,
+   "y": -2,
+   "z": 1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 15,
+   "y": -2,
+   "z": 2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 15,
+   "y": -2,
+   "z": 3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 16,
+   "y": -2,
+   "z": -3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 16,
+   "y": -2,
+   "z": -2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 16,
+   "y": -2,
+   "z": -1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 16,
+   "y": -2,
+   "z": 0,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 16,
+   "y": -2,
+   "z": 1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 16,
+   "y": -2,
+   "z": 2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 16,
+   "y": -2,
+   "z": 3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 17,
+   "y": -2,
+   "z": -3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 17,
+   "y": -2,
+   "z": -2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 17,
+   "y": -2,
+   "z": -1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 17,
+   "y": -2,
+   "z": 0,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 17,
+   "y": -2,
+   "z": 1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 17,
+   "y": -2,
+   "z": 2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 17,
+   "y": -2,
+   "z": 3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 18,
+   "y": -2,
+   "z": -3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 18,
+   "y": -2,
+   "z": -2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 18,
+   "y": -2,
+   "z": -1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 18,
+   "y": -2,
+   "z": 0,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 18,
+   "y": -2,
+   "z": 1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 18,
+   "y": -2,
+   "z": 2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 18,
+   "y": -2,
+   "z": 3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 19,
+   "y": -2,
+   "z": -3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 19,
+   "y": -2,
+   "z": -2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 19,
+   "y": -2,
+   "z": -1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 19,
+   "y": -2,
+   "z": 0,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 19,
+   "y": -2,
+   "z": 1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 19,
+   "y": -2,
+   "z": 2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 19,
+   "y": -2,
+   "z": 3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 20,
+   "y": -2,
+   "z": -4,
+   "name": "Metal_Iron_Pipe_Long",
+   "rotation": 7
+  },
+  {
+   "x": 20,
+   "y": -2,
+   "z": -3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 20,
+   "y": -2,
+   "z": -2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 20,
+   "y": -2,
+   "z": -1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 20,
+   "y": -2,
+   "z": 0,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 20,
+   "y": -2,
+   "z": 1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 20,
+   "y": -2,
+   "z": 2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 20,
+   "y": -2,
+   "z": 3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 20,
+   "y": -2,
+   "z": 4,
+   "name": "Metal_Iron_Pipe_Long",
+   "rotation": 7
+  },
+  {
+   "x": 21,
+   "y": -2,
+   "z": -4,
+   "name": "Metal_Iron_Pipe_Long",
+   "rotation": 7
+  },
+  {
+   "x": 21,
+   "y": -2,
+   "z": -3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 21,
+   "y": -2,
+   "z": -2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 21,
+   "y": -2,
+   "z": -1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 21,
+   "y": -2,
+   "z": 0,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 21,
+   "y": -2,
+   "z": 1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 21,
+   "y": -2,
+   "z": 2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 21,
+   "y": -2,
+   "z": 3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 21,
+   "y": -2,
+   "z": 4,
+   "name": "Metal_Iron_Pipe_Long",
+   "rotation": 7
+  },
+  {
+   "x": 22,
+   "y": -2,
+   "z": -4,
+   "name": "Metal_Iron_Pipe_Long",
+   "rotation": 7
+  },
+  {
+   "x": 22,
+   "y": -2,
+   "z": -3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 22,
+   "y": -2,
+   "z": -2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 22,
+   "y": -2,
+   "z": -1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 22,
+   "y": -2,
+   "z": 0,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 22,
+   "y": -2,
+   "z": 1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 22,
+   "y": -2,
+   "z": 2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 22,
+   "y": -2,
+   "z": 3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 22,
+   "y": -2,
+   "z": 4,
+   "name": "Metal_Iron_Pipe_Long",
+   "rotation": 7
+  },
+  {
+   "x": 23,
+   "y": -2,
+   "z": -4,
+   "name": "Metal_Iron_Pipe_Long",
+   "rotation": 7
+  },
+  {
+   "x": 23,
+   "y": -2,
+   "z": -3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 23,
+   "y": -2,
+   "z": -2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 23,
+   "y": -2,
+   "z": -1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 23,
+   "y": -2,
+   "z": 0,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 23,
+   "y": -2,
+   "z": 1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 23,
+   "y": -2,
+   "z": 2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 23,
+   "y": -2,
+   "z": 3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 23,
+   "y": -2,
+   "z": 4,
+   "name": "Metal_Iron_Pipe_Long",
+   "rotation": 7
+  },
+  {
+   "x": 24,
+   "y": -2,
+   "z": -4,
+   "name": "Metal_Iron_Pipe_Long",
+   "rotation": 7
+  },
+  {
+   "x": 24,
+   "y": -2,
+   "z": -3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 24,
+   "y": -2,
+   "z": -2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 24,
+   "y": -2,
+   "z": -1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 24,
+   "y": -2,
+   "z": 0,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 24,
+   "y": -2,
+   "z": 1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 24,
+   "y": -2,
+   "z": 2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 24,
+   "y": -2,
+   "z": 3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 24,
+   "y": -2,
+   "z": 4,
+   "name": "Metal_Iron_Pipe_Long",
+   "rotation": 7
+  },
+  {
+   "x": 25,
+   "y": -2,
+   "z": -4,
+   "name": "Metal_Iron_Pipe_Long",
+   "rotation": 7
+  },
+  {
+   "x": 25,
+   "y": -2,
+   "z": -3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 25,
+   "y": -2,
+   "z": -2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 25,
+   "y": -2,
+   "z": -1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 25,
+   "y": -2,
+   "z": 0,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 25,
+   "y": -2,
+   "z": 1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 25,
+   "y": -2,
+   "z": 2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 25,
+   "y": -2,
+   "z": 3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 25,
+   "y": -2,
+   "z": 4,
+   "name": "Metal_Iron_Pipe_Long",
+   "rotation": 7
+  },
+  {
+   "x": 26,
+   "y": -2,
+   "z": -4,
+   "name": "Metal_Iron_Pipe_Long",
+   "rotation": 7
+  },
+  {
+   "x": 26,
+   "y": -2,
+   "z": -3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 26,
+   "y": -2,
+   "z": -2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 26,
+   "y": -2,
+   "z": -1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 26,
+   "y": -2,
+   "z": 0,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 26,
+   "y": -2,
+   "z": 1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 26,
+   "y": -2,
+   "z": 2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 26,
+   "y": -2,
+   "z": 3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 26,
+   "y": -2,
+   "z": 4,
+   "name": "Metal_Iron_Pipe_Long",
+   "rotation": 7
+  },
+  {
+   "x": 27,
+   "y": -2,
+   "z": -4,
+   "name": "Metal_Iron_Pipe_Long",
+   "rotation": 7
+  },
+  {
+   "x": 27,
+   "y": -2,
+   "z": -3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 27,
+   "y": -2,
+   "z": -2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 27,
+   "y": -2,
+   "z": -1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 27,
+   "y": -2,
+   "z": 0,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 27,
+   "y": -2,
+   "z": 1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 27,
+   "y": -2,
+   "z": 2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 27,
+   "y": -2,
+   "z": 3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 27,
+   "y": -2,
+   "z": 4,
+   "name": "Metal_Iron_Pipe_Long",
+   "rotation": 7
+  },
+  {
+   "x": 28,
+   "y": -2,
+   "z": -4,
+   "name": "Metal_Iron_Pipe_Long",
+   "rotation": 7
+  },
+  {
+   "x": 28,
+   "y": -2,
+   "z": -3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 28,
+   "y": -2,
+   "z": -2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 28,
+   "y": -2,
+   "z": -1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 28,
+   "y": -2,
+   "z": 0,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 28,
+   "y": -2,
+   "z": 1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 28,
+   "y": -2,
+   "z": 2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 28,
+   "y": -2,
+   "z": 3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 28,
+   "y": -2,
+   "z": 4,
+   "name": "Metal_Iron_Pipe_Long",
+   "rotation": 7
+  },
+  {
+   "x": 29,
+   "y": -2,
+   "z": -4,
+   "name": "Metal_Iron_Pipe_Long",
+   "rotation": 7
+  },
+  {
+   "x": 29,
+   "y": -2,
+   "z": -3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 29,
+   "y": -2,
+   "z": -2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 29,
+   "y": -2,
+   "z": -1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 29,
+   "y": -2,
+   "z": 0,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 29,
+   "y": -2,
+   "z": 1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 29,
+   "y": -2,
+   "z": 2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 29,
+   "y": -2,
+   "z": 3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 29,
+   "y": -2,
+   "z": 4,
+   "name": "Metal_Iron_Pipe_Long",
+   "rotation": 7
+  },
+  {
+   "x": 30,
+   "y": -2,
+   "z": -3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 30,
+   "y": -2,
+   "z": -2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 30,
+   "y": -2,
+   "z": -1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 30,
+   "y": -2,
+   "z": 0,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 30,
+   "y": -2,
+   "z": 1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 30,
+   "y": -2,
+   "z": 2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 30,
+   "y": -2,
+   "z": 3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 31,
+   "y": -2,
+   "z": -3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 31,
+   "y": -2,
+   "z": -2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 31,
+   "y": -2,
+   "z": -1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 31,
+   "y": -2,
+   "z": 0,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 31,
+   "y": -2,
+   "z": 1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 31,
+   "y": -2,
+   "z": 2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 31,
+   "y": -2,
+   "z": 3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 32,
+   "y": -2,
+   "z": -3,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 32,
+   "y": -2,
+   "z": -2,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 32,
+   "y": -2,
+   "z": -1,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 32,
+   "y": -2,
+   "z": 0,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 32,
+   "y": -2,
+   "z": 1,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 32,
+   "y": -2,
+   "z": 2,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 32,
+   "y": -2,
+   "z": 3,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 33,
+   "y": -2,
+   "z": -2,
+   "name": "Metal_Orbis_Iron_Roof",
+   "rotation": 1
+  },
+  {
+   "x": 33,
+   "y": -2,
+   "z": -1,
+   "name": "Metal_Orbis_Iron_Roof",
+   "rotation": 1
+  },
+  {
+   "x": 33,
+   "y": -2,
+   "z": 0,
+   "name": "Metal_Orbis_Iron_Roof",
+   "rotation": 1
+  },
+  {
+   "x": 33,
+   "y": -2,
+   "z": 1,
+   "name": "Metal_Orbis_Iron_Roof",
+   "rotation": 1
+  },
+  {
+   "x": 33,
+   "y": -2,
+   "z": 2,
+   "name": "Metal_Orbis_Iron_Roof",
+   "rotation": 1
+  },
+  {
+   "x": -25,
+   "y": -1,
+   "z": -4,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": -25,
+   "y": -1,
+   "z": -3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": -25,
+   "y": -1,
+   "z": -2,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": -25,
+   "y": -1,
+   "z": -1,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": -25,
+   "y": -1,
+   "z": 0,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": -25,
+   "y": -1,
+   "z": 1,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": -25,
+   "y": -1,
+   "z": 2,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": -25,
+   "y": -1,
+   "z": 3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": -25,
+   "y": -1,
+   "z": 4,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": -24,
+   "y": -1,
+   "z": -4,
+   "name": "Wood_Redwood_Decorative"
+  },
+  {
+   "x": -24,
+   "y": -1,
+   "z": -3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": -24,
+   "y": -1,
+   "z": -2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -24,
+   "y": -1,
+   "z": -1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -24,
+   "y": -1,
+   "z": 0,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -24,
+   "y": -1,
+   "z": 1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -24,
+   "y": -1,
+   "z": 2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -24,
+   "y": -1,
+   "z": 3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": -24,
+   "y": -1,
+   "z": 4,
+   "name": "Wood_Redwood_Decorative"
+  },
+  {
+   "x": -23,
+   "y": -1,
+   "z": -4,
+   "name": "Wood_Redwood_Decorative"
+  },
+  {
+   "x": -23,
+   "y": -1,
+   "z": -3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": -23,
+   "y": -1,
+   "z": -2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -23,
+   "y": -1,
+   "z": -1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -23,
+   "y": -1,
+   "z": 0,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -23,
+   "y": -1,
+   "z": 1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -23,
+   "y": -1,
+   "z": 2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -23,
+   "y": -1,
+   "z": 3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": -23,
+   "y": -1,
+   "z": 4,
+   "name": "Wood_Redwood_Decorative"
+  },
+  {
+   "x": -22,
+   "y": -1,
+   "z": -4,
+   "name": "Wood_Redwood_Decorative"
+  },
+  {
+   "x": -22,
+   "y": -1,
+   "z": -3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": -22,
+   "y": -1,
+   "z": -2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -22,
+   "y": -1,
+   "z": -1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -22,
+   "y": -1,
+   "z": 0,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -22,
+   "y": -1,
+   "z": 1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -22,
+   "y": -1,
+   "z": 2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -22,
+   "y": -1,
+   "z": 3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": -22,
+   "y": -1,
+   "z": 4,
+   "name": "Wood_Redwood_Decorative"
+  },
+  {
+   "x": -21,
+   "y": -1,
+   "z": -4,
+   "name": "Wood_Redwood_Decorative"
+  },
+  {
+   "x": -21,
+   "y": -1,
+   "z": -3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": -21,
+   "y": -1,
+   "z": -2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -21,
+   "y": -1,
+   "z": -1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -21,
+   "y": -1,
+   "z": 0,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -21,
+   "y": -1,
+   "z": 1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -21,
+   "y": -1,
+   "z": 2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -21,
+   "y": -1,
+   "z": 3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": -21,
+   "y": -1,
+   "z": 4,
+   "name": "Wood_Redwood_Decorative"
+  },
+  {
+   "x": -20,
+   "y": -1,
+   "z": -4,
+   "name": "Wood_Redwood_Decorative"
+  },
+  {
+   "x": -20,
+   "y": -1,
+   "z": -3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": -20,
+   "y": -1,
+   "z": -2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -20,
+   "y": -1,
+   "z": -1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -20,
+   "y": -1,
+   "z": 0,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -20,
+   "y": -1,
+   "z": 1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -20,
+   "y": -1,
+   "z": 2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -20,
+   "y": -1,
+   "z": 3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": -20,
+   "y": -1,
+   "z": 4,
+   "name": "Wood_Redwood_Decorative"
+  },
+  {
+   "x": -19,
+   "y": -1,
+   "z": -4,
+   "name": "Wood_Redwood_Decorative"
+  },
+  {
+   "x": -19,
+   "y": -1,
+   "z": -3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": -19,
+   "y": -1,
+   "z": -2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -19,
+   "y": -1,
+   "z": -1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -19,
+   "y": -1,
+   "z": 0,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -19,
+   "y": -1,
+   "z": 1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -19,
+   "y": -1,
+   "z": 2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -19,
+   "y": -1,
+   "z": 3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": -19,
+   "y": -1,
+   "z": 4,
+   "name": "Wood_Redwood_Decorative"
+  },
+  {
+   "x": -18,
+   "y": -1,
+   "z": -4,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": -18,
+   "y": -1,
+   "z": -3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": -18,
+   "y": -1,
+   "z": -2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -18,
+   "y": -1,
+   "z": -1,
+   "name": "Wood_Deadwood_Planks"
+  },
+  {
+   "x": -18,
+   "y": -1,
+   "z": 0,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -18,
+   "y": -1,
+   "z": 1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -18,
+   "y": -1,
+   "z": 2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -18,
+   "y": -1,
+   "z": 3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": -18,
+   "y": -1,
+   "z": 4,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": -17,
+   "y": -1,
+   "z": -4,
+   "name": "Wood_Redwood_Decorative"
+  },
+  {
+   "x": -17,
+   "y": -1,
+   "z": -3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": -17,
+   "y": -1,
+   "z": -2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -17,
+   "y": -1,
+   "z": -1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -17,
+   "y": -1,
+   "z": 0,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -17,
+   "y": -1,
+   "z": 1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -17,
+   "y": -1,
+   "z": 2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -17,
+   "y": -1,
+   "z": 3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": -17,
+   "y": -1,
+   "z": 4,
+   "name": "Wood_Redwood_Decorative"
+  },
+  {
+   "x": -16,
+   "y": -1,
+   "z": -4,
+   "name": "Wood_Redwood_Decorative"
+  },
+  {
+   "x": -16,
+   "y": -1,
+   "z": -3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": -16,
+   "y": -1,
+   "z": -2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -16,
+   "y": -1,
+   "z": -1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -16,
+   "y": -1,
+   "z": 0,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -16,
+   "y": -1,
+   "z": 1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -16,
+   "y": -1,
+   "z": 2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -16,
+   "y": -1,
+   "z": 3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": -16,
+   "y": -1,
+   "z": 4,
+   "name": "Wood_Redwood_Decorative"
+  },
+  {
+   "x": -15,
+   "y": -1,
+   "z": -4,
+   "name": "Wood_Redwood_Decorative"
+  },
+  {
+   "x": -15,
+   "y": -1,
+   "z": -3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": -15,
+   "y": -1,
+   "z": -2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -15,
+   "y": -1,
+   "z": -1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -15,
+   "y": -1,
+   "z": 0,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -15,
+   "y": -1,
+   "z": 1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -15,
+   "y": -1,
+   "z": 2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -15,
+   "y": -1,
+   "z": 3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": -15,
+   "y": -1,
+   "z": 4,
+   "name": "Wood_Redwood_Decorative"
+  },
+  {
+   "x": -14,
+   "y": -1,
+   "z": -4,
+   "name": "Wood_Redwood_Decorative"
+  },
+  {
+   "x": -14,
+   "y": -1,
+   "z": -3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": -14,
+   "y": -1,
+   "z": -2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -14,
+   "y": -1,
+   "z": -1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -14,
+   "y": -1,
+   "z": 0,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -14,
+   "y": -1,
+   "z": 1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -14,
+   "y": -1,
+   "z": 2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -14,
+   "y": -1,
+   "z": 3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": -14,
+   "y": -1,
+   "z": 4,
+   "name": "Wood_Redwood_Decorative"
+  },
+  {
+   "x": -13,
+   "y": -1,
+   "z": -4,
+   "name": "Wood_Redwood_Decorative"
+  },
+  {
+   "x": -13,
+   "y": -1,
+   "z": -3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": -13,
+   "y": -1,
+   "z": -2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -13,
+   "y": -1,
+   "z": -1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -13,
+   "y": -1,
+   "z": 0,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -13,
+   "y": -1,
+   "z": 1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -13,
+   "y": -1,
+   "z": 2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -13,
+   "y": -1,
+   "z": 3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": -13,
+   "y": -1,
+   "z": 4,
+   "name": "Wood_Redwood_Decorative"
+  },
+  {
+   "x": -12,
+   "y": -1,
+   "z": -4,
+   "name": "Wood_Redwood_Decorative"
+  },
+  {
+   "x": -12,
+   "y": -1,
+   "z": -3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": -12,
+   "y": -1,
+   "z": -2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -12,
+   "y": -1,
+   "z": -1,
+   "name": "Wood_Deadwood_Planks"
+  },
+  {
+   "x": -12,
+   "y": -1,
+   "z": 0,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -12,
+   "y": -1,
+   "z": 1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -12,
+   "y": -1,
+   "z": 2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -12,
+   "y": -1,
+   "z": 3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": -12,
+   "y": -1,
+   "z": 4,
+   "name": "Wood_Redwood_Decorative"
+  },
+  {
+   "x": -11,
+   "y": -1,
+   "z": -4,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": -11,
+   "y": -1,
+   "z": -3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": -11,
+   "y": -1,
+   "z": -2,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": -11,
+   "y": -1,
+   "z": -1,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": -11,
+   "y": -1,
+   "z": 0,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": -11,
+   "y": -1,
+   "z": 1,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": -11,
+   "y": -1,
+   "z": 2,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": -11,
+   "y": -1,
+   "z": 3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": -11,
+   "y": -1,
+   "z": 4,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": -10,
+   "y": -1,
+   "z": -3,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": -10,
+   "y": -1,
+   "z": -2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -10,
+   "y": -1,
+   "z": -1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -10,
+   "y": -1,
+   "z": 0,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -10,
+   "y": -1,
+   "z": 1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -10,
+   "y": -1,
+   "z": 2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -10,
+   "y": -1,
+   "z": 3,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": -9,
+   "y": -1,
+   "z": -3,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": -9,
+   "y": -1,
+   "z": -2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -9,
+   "y": -1,
+   "z": -1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -9,
+   "y": -1,
+   "z": 0,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -9,
+   "y": -1,
+   "z": 1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -9,
+   "y": -1,
+   "z": 2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -9,
+   "y": -1,
+   "z": 3,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": -8,
+   "y": -1,
+   "z": -3,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": -8,
+   "y": -1,
+   "z": -2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -8,
+   "y": -1,
+   "z": -1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -8,
+   "y": -1,
+   "z": 0,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -8,
+   "y": -1,
+   "z": 1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -8,
+   "y": -1,
+   "z": 2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -8,
+   "y": -1,
+   "z": 3,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": -7,
+   "y": -1,
+   "z": -4,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": -7,
+   "y": -1,
+   "z": -3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": -7,
+   "y": -1,
+   "z": -2,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": -7,
+   "y": -1,
+   "z": -1,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": -7,
+   "y": -1,
+   "z": 0,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": -7,
+   "y": -1,
+   "z": 1,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": -7,
+   "y": -1,
+   "z": 2,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": -7,
+   "y": -1,
+   "z": 3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": -7,
+   "y": -1,
+   "z": 4,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": -6,
+   "y": -1,
+   "z": -4,
+   "name": "Wood_Redwood_Decorative"
+  },
+  {
+   "x": -6,
+   "y": -1,
+   "z": -3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": -6,
+   "y": -1,
+   "z": -2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -6,
+   "y": -1,
+   "z": -1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -6,
+   "y": -1,
+   "z": 0,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -6,
+   "y": -1,
+   "z": 1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -6,
+   "y": -1,
+   "z": 2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -6,
+   "y": -1,
+   "z": 3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": -6,
+   "y": -1,
+   "z": 4,
+   "name": "Wood_Redwood_Decorative"
+  },
+  {
+   "x": -5,
+   "y": -1,
+   "z": -4,
+   "name": "Wood_Redwood_Decorative"
+  },
+  {
+   "x": -5,
+   "y": -1,
+   "z": -3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": -5,
+   "y": -1,
+   "z": -2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -5,
+   "y": -1,
+   "z": -1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -5,
+   "y": -1,
+   "z": 0,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -5,
+   "y": -1,
+   "z": 1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -5,
+   "y": -1,
+   "z": 2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -5,
+   "y": -1,
+   "z": 3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": -5,
+   "y": -1,
+   "z": 4,
+   "name": "Wood_Redwood_Decorative"
+  },
+  {
+   "x": -4,
+   "y": -1,
+   "z": -4,
+   "name": "Wood_Redwood_Decorative"
+  },
+  {
+   "x": -4,
+   "y": -1,
+   "z": -3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": -4,
+   "y": -1,
+   "z": -2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -4,
+   "y": -1,
+   "z": -1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -4,
+   "y": -1,
+   "z": 0,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -4,
+   "y": -1,
+   "z": 1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -4,
+   "y": -1,
+   "z": 2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -4,
+   "y": -1,
+   "z": 3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": -4,
+   "y": -1,
+   "z": 4,
+   "name": "Wood_Redwood_Decorative"
+  },
+  {
+   "x": -3,
+   "y": -1,
+   "z": -4,
+   "name": "Wood_Redwood_Decorative"
+  },
+  {
+   "x": -3,
+   "y": -1,
+   "z": -3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": -3,
+   "y": -1,
+   "z": -2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -3,
+   "y": -1,
+   "z": -1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -3,
+   "y": -1,
+   "z": 0,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -3,
+   "y": -1,
+   "z": 1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -3,
+   "y": -1,
+   "z": 2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -3,
+   "y": -1,
+   "z": 3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": -3,
+   "y": -1,
+   "z": 4,
+   "name": "Wood_Redwood_Decorative"
+  },
+  {
+   "x": -2,
+   "y": -1,
+   "z": -4,
+   "name": "Wood_Redwood_Decorative"
+  },
+  {
+   "x": -2,
+   "y": -1,
+   "z": -3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": -2,
+   "y": -1,
+   "z": -2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -2,
+   "y": -1,
+   "z": -1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -2,
+   "y": -1,
+   "z": 0,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -2,
+   "y": -1,
+   "z": 1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -2,
+   "y": -1,
+   "z": 2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -2,
+   "y": -1,
+   "z": 3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": -2,
+   "y": -1,
+   "z": 4,
+   "name": "Wood_Redwood_Decorative"
+  },
+  {
+   "x": -1,
+   "y": -1,
+   "z": -4,
+   "name": "Wood_Redwood_Decorative"
+  },
+  {
+   "x": -1,
+   "y": -1,
+   "z": -3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": -1,
+   "y": -1,
+   "z": -2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -1,
+   "y": -1,
+   "z": -1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -1,
+   "y": -1,
+   "z": 0,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -1,
+   "y": -1,
+   "z": 1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -1,
+   "y": -1,
+   "z": 2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": -1,
+   "y": -1,
+   "z": 3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": -1,
+   "y": -1,
+   "z": 4,
+   "name": "Wood_Redwood_Decorative"
+  },
+  {
+   "x": 0,
+   "y": -1,
+   "z": -4,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 0,
+   "y": -1,
+   "z": -3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 0,
+   "y": -1,
+   "z": -2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 0,
+   "y": -1,
+   "z": -1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 0,
+   "y": -1,
+   "z": 0,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 0,
+   "y": -1,
+   "z": 1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 0,
+   "y": -1,
+   "z": 2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 0,
+   "y": -1,
+   "z": 3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 0,
+   "y": -1,
+   "z": 4,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 1,
+   "y": -1,
+   "z": -4,
+   "name": "Wood_Redwood_Decorative"
+  },
+  {
+   "x": 1,
+   "y": -1,
+   "z": -3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 1,
+   "y": -1,
+   "z": -2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 1,
+   "y": -1,
+   "z": -1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 1,
+   "y": -1,
+   "z": 0,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 1,
+   "y": -1,
+   "z": 1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 1,
+   "y": -1,
+   "z": 2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 1,
+   "y": -1,
+   "z": 3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 1,
+   "y": -1,
+   "z": 4,
+   "name": "Wood_Redwood_Decorative"
+  },
+  {
+   "x": 2,
+   "y": -1,
+   "z": -4,
+   "name": "Wood_Redwood_Decorative"
+  },
+  {
+   "x": 2,
+   "y": -1,
+   "z": -3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 2,
+   "y": -1,
+   "z": -2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 2,
+   "y": -1,
+   "z": -1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 2,
+   "y": -1,
+   "z": 0,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 2,
+   "y": -1,
+   "z": 1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 2,
+   "y": -1,
+   "z": 2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 2,
+   "y": -1,
+   "z": 3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 2,
+   "y": -1,
+   "z": 4,
+   "name": "Wood_Redwood_Decorative"
+  },
+  {
+   "x": 3,
+   "y": -1,
+   "z": -4,
+   "name": "Wood_Redwood_Decorative"
+  },
+  {
+   "x": 3,
+   "y": -1,
+   "z": -3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 3,
+   "y": -1,
+   "z": -2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 3,
+   "y": -1,
+   "z": -1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 3,
+   "y": -1,
+   "z": 0,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 3,
+   "y": -1,
+   "z": 1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 3,
+   "y": -1,
+   "z": 2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 3,
+   "y": -1,
+   "z": 3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 3,
+   "y": -1,
+   "z": 4,
+   "name": "Wood_Redwood_Decorative"
+  },
+  {
+   "x": 4,
+   "y": -1,
+   "z": -4,
+   "name": "Wood_Redwood_Decorative"
+  },
+  {
+   "x": 4,
+   "y": -1,
+   "z": -3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 4,
+   "y": -1,
+   "z": -2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 4,
+   "y": -1,
+   "z": -1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 4,
+   "y": -1,
+   "z": 0,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 4,
+   "y": -1,
+   "z": 1,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 4,
+   "y": -1,
+   "z": 2,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 4,
+   "y": -1,
+   "z": 3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 4,
+   "y": -1,
+   "z": 4,
+   "name": "Wood_Redwood_Decorative"
+  },
+  {
+   "x": 5,
+   "y": -1,
+   "z": -4,
+   "name": "Wood_Redwood_Decorative"
+  },
+  {
+   "x": 5,
+   "y": -1,
+   "z": -3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 5,
+   "y": -1,
+   "z": -2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 5,
+   "y": -1,
+   "z": -1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 5,
+   "y": -1,
+   "z": 0,
+   "name": "Wood_Deadwood_Planks"
+  },
+  {
+   "x": 5,
+   "y": -1,
+   "z": 1,
+   "name": "Wood_Deadwood_Planks"
+  },
+  {
+   "x": 5,
+   "y": -1,
+   "z": 2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 5,
+   "y": -1,
+   "z": 3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 5,
+   "y": -1,
+   "z": 4,
+   "name": "Wood_Redwood_Decorative"
+  },
+  {
+   "x": 6,
+   "y": -1,
+   "z": -4,
+   "name": "Wood_Redwood_Decorative"
+  },
+  {
+   "x": 6,
+   "y": -1,
+   "z": -3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 6,
+   "y": -1,
+   "z": -2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 6,
+   "y": -1,
+   "z": -1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 6,
+   "y": -1,
+   "z": 0,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 6,
+   "y": -1,
+   "z": 1,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 6,
+   "y": -1,
+   "z": 2,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 6,
+   "y": -1,
+   "z": 3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 6,
+   "y": -1,
+   "z": 4,
+   "name": "Wood_Redwood_Decorative"
+  },
+  {
+   "x": 7,
+   "y": -1,
+   "z": -4,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 7,
+   "y": -1,
+   "z": -3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 7,
+   "y": -1,
+   "z": -2,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 7,
+   "y": -1,
+   "z": -1,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 7,
+   "y": -1,
+   "z": 0,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 7,
+   "y": -1,
+   "z": 1,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 7,
+   "y": -1,
+   "z": 2,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 7,
+   "y": -1,
+   "z": 3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 7,
+   "y": -1,
+   "z": 4,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 8,
+   "y": -1,
+   "z": -3,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 8,
+   "y": -1,
+   "z": -2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 8,
+   "y": -1,
+   "z": -1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 8,
+   "y": -1,
+   "z": 0,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 8,
+   "y": -1,
+   "z": 1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 8,
+   "y": -1,
+   "z": 2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 8,
+   "y": -1,
+   "z": 3,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 9,
+   "y": -1,
+   "z": -3,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 9,
+   "y": -1,
+   "z": -2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 9,
+   "y": -1,
+   "z": -1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 9,
+   "y": -1,
+   "z": 0,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 9,
+   "y": -1,
+   "z": 1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 9,
+   "y": -1,
+   "z": 2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 9,
+   "y": -1,
+   "z": 3,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 10,
+   "y": -1,
+   "z": -3,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 10,
+   "y": -1,
+   "z": -2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 10,
+   "y": -1,
+   "z": -1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 10,
+   "y": -1,
+   "z": 0,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 10,
+   "y": -1,
+   "z": 1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 10,
+   "y": -1,
+   "z": 2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 10,
+   "y": -1,
+   "z": 3,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 11,
+   "y": -1,
+   "z": -4,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 11,
+   "y": -1,
+   "z": -3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 11,
+   "y": -1,
+   "z": -2,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 11,
+   "y": -1,
+   "z": -1,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 11,
+   "y": -1,
+   "z": 0,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 11,
+   "y": -1,
+   "z": 1,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 11,
+   "y": -1,
+   "z": 2,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 11,
+   "y": -1,
+   "z": 3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 11,
+   "y": -1,
+   "z": 4,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 12,
+   "y": -1,
+   "z": -4,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 12,
+   "y": -1,
+   "z": -3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 12,
+   "y": -1,
+   "z": -2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 12,
+   "y": -1,
+   "z": -1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 12,
+   "y": -1,
+   "z": 0,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 12,
+   "y": -1,
+   "z": 1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 12,
+   "y": -1,
+   "z": 2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 12,
+   "y": -1,
+   "z": 3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 12,
+   "y": -1,
+   "z": 4,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 13,
+   "y": -1,
+   "z": -4,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 13,
+   "y": -1,
+   "z": -3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 13,
+   "y": -1,
+   "z": -2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 13,
+   "y": -1,
+   "z": -1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 13,
+   "y": -1,
+   "z": 0,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 13,
+   "y": -1,
+   "z": 1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 13,
+   "y": -1,
+   "z": 2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 13,
+   "y": -1,
+   "z": 3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 13,
+   "y": -1,
+   "z": 4,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 14,
+   "y": -1,
+   "z": -4,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 14,
+   "y": -1,
+   "z": -3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 14,
+   "y": -1,
+   "z": -2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 14,
+   "y": -1,
+   "z": -1,
+   "name": "Wood_Deadwood_Planks"
+  },
+  {
+   "x": 14,
+   "y": -1,
+   "z": 0,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 14,
+   "y": -1,
+   "z": 1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 14,
+   "y": -1,
+   "z": 2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 14,
+   "y": -1,
+   "z": 3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 14,
+   "y": -1,
+   "z": 4,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 15,
+   "y": -1,
+   "z": -4,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 15,
+   "y": -1,
+   "z": -3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 15,
+   "y": -1,
+   "z": -2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 15,
+   "y": -1,
+   "z": -1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 15,
+   "y": -1,
+   "z": 0,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 15,
+   "y": -1,
+   "z": 1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 15,
+   "y": -1,
+   "z": 2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 15,
+   "y": -1,
+   "z": 3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 15,
+   "y": -1,
+   "z": 4,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 16,
+   "y": -1,
+   "z": -4,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 16,
+   "y": -1,
+   "z": -3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 16,
+   "y": -1,
+   "z": -2,
+   "name": "Wood_Deadwood_Planks"
+  },
+  {
+   "x": 16,
+   "y": -1,
+   "z": -1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 16,
+   "y": -1,
+   "z": 0,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 16,
+   "y": -1,
+   "z": 1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 16,
+   "y": -1,
+   "z": 2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 16,
+   "y": -1,
+   "z": 3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 16,
+   "y": -1,
+   "z": 4,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 17,
+   "y": -1,
+   "z": -4,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 17,
+   "y": -1,
+   "z": -3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 17,
+   "y": -1,
+   "z": -2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 17,
+   "y": -1,
+   "z": -1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 17,
+   "y": -1,
+   "z": 0,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 17,
+   "y": -1,
+   "z": 1,
+   "name": "Wood_Deadwood_Planks"
+  },
+  {
+   "x": 17,
+   "y": -1,
+   "z": 2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 17,
+   "y": -1,
+   "z": 3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 17,
+   "y": -1,
+   "z": 4,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 18,
+   "y": -1,
+   "z": -4,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 18,
+   "y": -1,
+   "z": -3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 18,
+   "y": -1,
+   "z": -2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 18,
+   "y": -1,
+   "z": -1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 18,
+   "y": -1,
+   "z": 0,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 18,
+   "y": -1,
+   "z": 1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 18,
+   "y": -1,
+   "z": 2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 18,
+   "y": -1,
+   "z": 3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 18,
+   "y": -1,
+   "z": 4,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 19,
+   "y": -1,
+   "z": -4,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 19,
+   "y": -1,
+   "z": -3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 19,
+   "y": -1,
+   "z": -2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 19,
+   "y": -1,
+   "z": -1,
+   "name": "Wood_Deadwood_Planks"
+  },
+  {
+   "x": 19,
+   "y": -1,
+   "z": 0,
+   "name": "Wood_Deadwood_Planks"
+  },
+  {
+   "x": 19,
+   "y": -1,
+   "z": 1,
+   "name": "Wood_Deadwood_Planks"
+  },
+  {
+   "x": 19,
+   "y": -1,
+   "z": 2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 19,
+   "y": -1,
+   "z": 3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 19,
+   "y": -1,
+   "z": 4,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 20,
+   "y": -1,
+   "z": -4,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 20,
+   "y": -1,
+   "z": -3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 20,
+   "y": -1,
+   "z": -2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 20,
+   "y": -1,
+   "z": -1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 20,
+   "y": -1,
+   "z": 0,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 20,
+   "y": -1,
+   "z": 1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 20,
+   "y": -1,
+   "z": 2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 20,
+   "y": -1,
+   "z": 3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 20,
+   "y": -1,
+   "z": 4,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 21,
+   "y": -1,
+   "z": -4,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 21,
+   "y": -1,
+   "z": -3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 21,
+   "y": -1,
+   "z": -2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 21,
+   "y": -1,
+   "z": -1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 21,
+   "y": -1,
+   "z": 0,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 21,
+   "y": -1,
+   "z": 1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 21,
+   "y": -1,
+   "z": 2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 21,
+   "y": -1,
+   "z": 3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 21,
+   "y": -1,
+   "z": 4,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 22,
+   "y": -1,
+   "z": -4,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 22,
+   "y": -1,
+   "z": -3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 22,
+   "y": -1,
+   "z": -2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 22,
+   "y": -1,
+   "z": -1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 22,
+   "y": -1,
+   "z": 0,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 22,
+   "y": -1,
+   "z": 1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 22,
+   "y": -1,
+   "z": 2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 22,
+   "y": -1,
+   "z": 3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 22,
+   "y": -1,
+   "z": 4,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 23,
+   "y": -1,
+   "z": -4,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 23,
+   "y": -1,
+   "z": -3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 23,
+   "y": -1,
+   "z": -2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 23,
+   "y": -1,
+   "z": -1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 23,
+   "y": -1,
+   "z": 0,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 23,
+   "y": -1,
+   "z": 1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 23,
+   "y": -1,
+   "z": 2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 23,
+   "y": -1,
+   "z": 3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 23,
+   "y": -1,
+   "z": 4,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 24,
+   "y": -1,
+   "z": -4,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 24,
+   "y": -1,
+   "z": -3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 24,
+   "y": -1,
+   "z": -2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 24,
+   "y": -1,
+   "z": -1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 24,
+   "y": -1,
+   "z": 0,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 24,
+   "y": -1,
+   "z": 1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 24,
+   "y": -1,
+   "z": 2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 24,
+   "y": -1,
+   "z": 3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 24,
+   "y": -1,
+   "z": 4,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 25,
+   "y": -1,
+   "z": -4,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 25,
+   "y": -1,
+   "z": -3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 25,
+   "y": -1,
+   "z": -2,
+   "name": "Wood_Deadwood_Planks"
+  },
+  {
+   "x": 25,
+   "y": -1,
+   "z": -1,
+   "name": "Wood_Deadwood_Planks"
+  },
+  {
+   "x": 25,
+   "y": -1,
+   "z": 0,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 25,
+   "y": -1,
+   "z": 1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 25,
+   "y": -1,
+   "z": 2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 25,
+   "y": -1,
+   "z": 3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 25,
+   "y": -1,
+   "z": 4,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 26,
+   "y": -1,
+   "z": -4,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 26,
+   "y": -1,
+   "z": -3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 26,
+   "y": -1,
+   "z": -2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 26,
+   "y": -1,
+   "z": -1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 26,
+   "y": -1,
+   "z": 0,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 26,
+   "y": -1,
+   "z": 1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 26,
+   "y": -1,
+   "z": 2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 26,
+   "y": -1,
+   "z": 3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 26,
+   "y": -1,
+   "z": 4,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 27,
+   "y": -1,
+   "z": -4,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 27,
+   "y": -1,
+   "z": -3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 27,
+   "y": -1,
+   "z": -2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 27,
+   "y": -1,
+   "z": -1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 27,
+   "y": -1,
+   "z": 0,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 27,
+   "y": -1,
+   "z": 1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 27,
+   "y": -1,
+   "z": 2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 27,
+   "y": -1,
+   "z": 3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 27,
+   "y": -1,
+   "z": 4,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 28,
+   "y": -1,
+   "z": -4,
+   "name": "Metal_Bronze_Pipe_Large_Mouthpiece",
+   "rotation": 7
+  },
+  {
+   "x": 28,
+   "y": -1,
+   "z": -3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 28,
+   "y": -1,
+   "z": -2,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 28,
+   "y": -1,
+   "z": -1,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 28,
+   "y": -1,
+   "z": 0,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 28,
+   "y": -1,
+   "z": 1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 28,
+   "y": -1,
+   "z": 2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 28,
+   "y": -1,
+   "z": 3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 28,
+   "y": -1,
+   "z": 4,
+   "name": "Metal_Bronze_Pipe_Large_Mouthpiece",
+   "rotation": 7
+  },
+  {
+   "x": 29,
+   "y": -1,
+   "z": -4,
+   "name": "Metal_Copper_Pipe_Large",
+   "rotation": 7
+  },
+  {
+   "x": 29,
+   "y": -1,
+   "z": -3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 29,
+   "y": -1,
+   "z": -2,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 29,
+   "y": -1,
+   "z": -1,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 29,
+   "y": -1,
+   "z": 0,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 29,
+   "y": -1,
+   "z": 1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 29,
+   "y": -1,
+   "z": 2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 29,
+   "y": -1,
+   "z": 3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 29,
+   "y": -1,
+   "z": 4,
+   "name": "Metal_Copper_Pipe_Large",
+   "rotation": 7
+  },
+  {
+   "x": 30,
+   "y": -1,
+   "z": -4,
+   "name": "Metal_Copper_Pipe_Large",
+   "rotation": 7
+  },
+  {
+   "x": 30,
+   "y": -1,
+   "z": -3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 30,
+   "y": -1,
+   "z": -2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 30,
+   "y": -1,
+   "z": -1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 30,
+   "y": -1,
+   "z": 0,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 30,
+   "y": -1,
+   "z": 1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 30,
+   "y": -1,
+   "z": 2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 30,
+   "y": -1,
+   "z": 3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 30,
+   "y": -1,
+   "z": 4,
+   "name": "Metal_Copper_Pipe_Large",
+   "rotation": 7
+  },
+  {
+   "x": 31,
+   "y": -1,
+   "z": -4,
+   "name": "Metal_Copper_Pipe_Large",
+   "rotation": 7
+  },
+  {
+   "x": 31,
+   "y": -1,
+   "z": -3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 31,
+   "y": -1,
+   "z": -2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 31,
+   "y": -1,
+   "z": -1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 31,
+   "y": -1,
+   "z": 0,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 31,
+   "y": -1,
+   "z": 1,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 31,
+   "y": -1,
+   "z": 2,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 31,
+   "y": -1,
+   "z": 3,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 31,
+   "y": -1,
+   "z": 4,
+   "name": "Metal_Copper_Pipe_Large",
+   "rotation": 7
+  },
+  {
+   "x": 32,
+   "y": -1,
+   "z": -4,
+   "name": "Metal_Bronze_Pipe_Large_Mouthpiece",
+   "rotation": 5
+  },
+  {
+   "x": 32,
+   "y": -1,
+   "z": -3,
+   "name": "Wood_Redwood_Planks"
+  },
+  {
+   "x": 32,
+   "y": -1,
+   "z": -2,
+   "name": "Wood_Redwood_Planks"
+  },
+  {
+   "x": 32,
+   "y": -1,
+   "z": -1,
+   "name": "Wood_Redwood_Planks"
+  },
+  {
+   "x": 32,
+   "y": -1,
+   "z": 0,
+   "name": "Wood_Redwood_Planks"
+  },
+  {
+   "x": 32,
+   "y": -1,
+   "z": 1,
+   "name": "Wood_Redwood_Planks"
+  },
+  {
+   "x": 32,
+   "y": -1,
+   "z": 2,
+   "name": "Wood_Redwood_Planks"
+  },
+  {
+   "x": 32,
+   "y": -1,
+   "z": 3,
+   "name": "Wood_Redwood_Planks"
+  },
+  {
+   "x": 32,
+   "y": -1,
+   "z": 4,
+   "name": "Metal_Bronze_Pipe_Large_Mouthpiece",
+   "rotation": 5
+  },
+  {
+   "x": 33,
+   "y": -1,
+   "z": -3,
+   "name": "Metal_Bronze_Pipe_Large_Mouthpiece",
+   "rotation": 5
+  },
+  {
+   "x": 33,
+   "y": -1,
+   "z": 3,
+   "name": "Metal_Bronze_Pipe_Large_Mouthpiece",
+   "rotation": 5
+  },
+  {
+   "x": -25,
+   "y": 0,
+   "z": -4,
+   "name": "Metal_Orbis_Iron",
+   "rotation": 2
+  },
+  {
+   "x": -25,
+   "y": 0,
+   "z": -3,
+   "name": "Wood_Beech_Branch_Long",
+   "rotation": 6
+  },
+  {
+   "x": -25,
+   "y": 0,
+   "z": -2,
+   "name": "Wood_Beech_Branch_Long",
+   "rotation": 6
+  },
+  {
+   "x": -25,
+   "y": 0,
+   "z": -1,
+   "name": "Wood_Beech_Branch_Long",
+   "rotation": 6
+  },
+  {
+   "x": -25,
+   "y": 0,
+   "z": 1,
+   "name": "Wood_Beech_Branch_Long",
+   "rotation": 6
+  },
+  {
+   "x": -25,
+   "y": 0,
+   "z": 2,
+   "name": "Wood_Beech_Branch_Long",
+   "rotation": 6
+  },
+  {
+   "x": -25,
+   "y": 0,
+   "z": 3,
+   "name": "Wood_Beech_Branch_Long",
+   "rotation": 6
+  },
+  {
+   "x": -25,
+   "y": 0,
+   "z": 4,
+   "name": "Metal_Orbis_Iron",
+   "rotation": 2
+  },
+  {
+   "x": -24,
+   "y": 0,
+   "z": -4,
+   "name": "Wood_Beech_Branch_Long",
+   "rotation": 7
+  },
+  {
+   "x": -24,
+   "y": 0,
+   "z": -3,
+   "name": "Furniture_Village_Crate"
+  },
+  {
+   "x": -24,
+   "y": 0,
+   "z": -2,
+   "name": "Furniture_Village_Crate"
+  },
+  {
+   "x": -24,
+   "y": 0,
+   "z": -1,
+   "name": "Furniture_Village_Crate"
+  },
+  {
+   "x": -24,
+   "y": 0,
+   "z": 4,
+   "name": "Wood_Beech_Branch_Long",
+   "rotation": 7
+  },
+  {
+   "x": -23,
+   "y": 0,
+   "z": -4,
+   "name": "Wood_Beech_Branch_Long",
+   "rotation": 7
+  },
+  {
+   "x": -23,
+   "y": 0,
+   "z": -3,
+   "name": "Furniture_Village_Crate"
+  },
+  {
+   "x": -23,
+   "y": 0,
+   "z": -2,
+   "name": "Furniture_Village_Crate"
+  },
+  {
+   "x": -23,
+   "y": 0,
+   "z": -1,
+   "name": "Furniture_Ancient_Crate"
+  },
+  {
+   "x": -23,
+   "y": 0,
+   "z": 4,
+   "name": "Wood_Beech_Branch_Long",
+   "rotation": 7
+  },
+  {
+   "x": -22,
+   "y": 0,
+   "z": -4,
+   "name": "Wood_Beech_Branch_Long",
+   "rotation": 7
+  },
+  {
+   "x": -22,
+   "y": 0,
+   "z": -3,
+   "name": "Furniture_Village_Crate"
+  },
+  {
+   "x": -22,
+   "y": 0,
+   "z": -2,
+   "name": "Furniture_Village_Crate"
+  },
+  {
+   "x": -22,
+   "y": 0,
+   "z": -1,
+   "name": "Furniture_Village_Crate"
+  },
+  {
+   "x": -22,
+   "y": 0,
+   "z": 4,
+   "name": "Wood_Beech_Branch_Long",
+   "rotation": 7
+  },
+  {
+   "x": -21,
+   "y": 0,
+   "z": -4,
+   "name": "Wood_Beech_Branch_Long",
+   "rotation": 7
+  },
+  {
+   "x": -21,
+   "y": 0,
+   "z": -3,
+   "name": "Furniture_Tavern_Barrel"
+  },
+  {
+   "x": -21,
+   "y": 0,
+   "z": -2,
+   "name": "Furniture_Tavern_Barrel"
+  },
+  {
+   "x": -21,
+   "y": 0,
+   "z": -1,
+   "name": "Furniture_Ancient_Sack"
+  },
+  {
+   "x": -21,
+   "y": 0,
+   "z": 4,
+   "name": "Wood_Beech_Branch_Long",
+   "rotation": 7
+  },
+  {
+   "x": -20,
+   "y": 0,
+   "z": -4,
+   "name": "Wood_Beech_Branch_Long",
+   "rotation": 7
+  },
+  {
+   "x": -20,
+   "y": 0,
+   "z": 4,
+   "name": "Wood_Beech_Branch_Long",
+   "rotation": 7
+  },
+  {
+   "x": -19,
+   "y": 0,
+   "z": -4,
+   "name": "Wood_Beech_Branch_Long",
+   "rotation": 7
+  },
+  {
+   "x": -19,
+   "y": 0,
+   "z": 4,
+   "name": "Wood_Beech_Branch_Long",
+   "rotation": 7
+  },
+  {
+   "x": -17,
+   "y": 0,
+   "z": -4,
+   "name": "Wood_Beech_Branch_Long",
+   "rotation": 7
+  },
+  {
+   "x": -17,
+   "y": 0,
+   "z": 4,
+   "name": "Wood_Beech_Branch_Long",
+   "rotation": 7
+  },
+  {
+   "x": -16,
+   "y": 0,
+   "z": -4,
+   "name": "Wood_Beech_Branch_Long",
+   "rotation": 7
+  },
+  {
+   "x": -16,
+   "y": 0,
+   "z": 1,
+   "name": "Wood_Beech_Trunk",
+   "rotation": 7
+  },
+  {
+   "x": -16,
+   "y": 0,
+   "z": 2,
+   "name": "Wood_Beech_Trunk",
+   "rotation": 7
+  },
+  {
+   "x": -16,
+   "y": 0,
+   "z": 3,
+   "name": "Wood_Beech_Trunk",
+   "rotation": 7
+  },
+  {
+   "x": -16,
+   "y": 0,
+   "z": 4,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": -15,
+   "y": 0,
+   "z": -4,
+   "name": "Wood_Beech_Branch_Long",
+   "rotation": 7
+  },
+  {
+   "x": -15,
+   "y": 0,
+   "z": 1,
+   "name": "Wood_Beech_Trunk",
+   "rotation": 7
+  },
+  {
+   "x": -15,
+   "y": 0,
+   "z": 2,
+   "name": "Wood_Beech_Trunk",
+   "rotation": 7
+  },
+  {
+   "x": -15,
+   "y": 0,
+   "z": 3,
+   "name": "Wood_Beech_Trunk",
+   "rotation": 7
+  },
+  {
+   "x": -15,
+   "y": 0,
+   "z": 4,
+   "name": "Wood_Beech_Branch_Long",
+   "rotation": 7
+  },
+  {
+   "x": -14,
+   "y": 0,
+   "z": -4,
+   "name": "Wood_Beech_Branch_Long",
+   "rotation": 7
+  },
+  {
+   "x": -14,
+   "y": 0,
+   "z": 1,
+   "name": "Wood_Beech_Trunk",
+   "rotation": 7
+  },
+  {
+   "x": -14,
+   "y": 0,
+   "z": 2,
+   "name": "Wood_Beech_Trunk",
+   "rotation": 7
+  },
+  {
+   "x": -14,
+   "y": 0,
+   "z": 3,
+   "name": "Wood_Beech_Trunk",
+   "rotation": 7
+  },
+  {
+   "x": -14,
+   "y": 0,
+   "z": 4,
+   "name": "Wood_Beech_Branch_Long",
+   "rotation": 7
+  },
+  {
+   "x": -13,
+   "y": 0,
+   "z": -4,
+   "name": "Wood_Beech_Branch_Long",
+   "rotation": 7
+  },
+  {
+   "x": -13,
+   "y": 0,
+   "z": 1,
+   "name": "Wood_Beech_Trunk",
+   "rotation": 7
+  },
+  {
+   "x": -13,
+   "y": 0,
+   "z": 2,
+   "name": "Wood_Beech_Trunk",
+   "rotation": 7
+  },
+  {
+   "x": -13,
+   "y": 0,
+   "z": 3,
+   "name": "Wood_Beech_Trunk",
+   "rotation": 7
+  },
+  {
+   "x": -13,
+   "y": 0,
+   "z": 4,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": -12,
+   "y": 0,
+   "z": -4,
+   "name": "Wood_Beech_Branch_Long",
+   "rotation": 7
+  },
+  {
+   "x": -12,
+   "y": 0,
+   "z": 4,
+   "name": "Wood_Beech_Branch_Long",
+   "rotation": 7
+  },
+  {
+   "x": -11,
+   "y": 0,
+   "z": -4,
+   "name": "Metal_Orbis_Iron",
+   "rotation": 2
+  },
+  {
+   "x": -11,
+   "y": 0,
+   "z": -3,
+   "name": "Metal_Iron_Roof_Flat",
+   "rotation": 1
+  },
+  {
+   "x": -11,
+   "y": 0,
+   "z": -2,
+   "name": "Metal_Iron_Roof_Flat",
+   "rotation": 1
+  },
+  {
+   "x": -11,
+   "y": 0,
+   "z": 2,
+   "name": "Metal_Iron_Roof_Flat",
+   "rotation": 2
+  },
+  {
+   "x": -11,
+   "y": 0,
+   "z": 3,
+   "name": "Metal_Iron_Roof_Flat",
+   "rotation": 2
+  },
+  {
+   "x": -11,
+   "y": 0,
+   "z": 4,
+   "name": "Metal_Orbis_Iron",
+   "rotation": 2
+  },
+  {
+   "x": -10,
+   "y": 0,
+   "z": -3,
+   "name": "Metal_Orbis_Iron_Smooth_Half"
+  },
+  {
+   "x": -10,
+   "y": 0,
+   "z": 3,
+   "name": "Metal_Orbis_Iron_Smooth_Half"
+  },
+  {
+   "x": -9,
+   "y": 0,
+   "z": -3,
+   "name": "Metal_Orbis_Iron_Smooth_Half"
+  },
+  {
+   "x": -9,
+   "y": 0,
+   "z": 3,
+   "name": "Metal_Orbis_Iron_Smooth_Half"
+  },
+  {
+   "x": -8,
+   "y": 0,
+   "z": -3,
+   "name": "Metal_Orbis_Iron_Smooth_Half"
+  },
+  {
+   "x": -8,
+   "y": 0,
+   "z": 3,
+   "name": "Metal_Orbis_Iron_Smooth_Half"
+  },
+  {
+   "x": -7,
+   "y": 0,
+   "z": -4,
+   "name": "Metal_Orbis_Iron",
+   "rotation": 2
+  },
+  {
+   "x": -7,
+   "y": 0,
+   "z": -3,
+   "name": "Metal_Iron_Roof_Flat",
+   "rotation": 1
+  },
+  {
+   "x": -7,
+   "y": 0,
+   "z": -2,
+   "name": "Metal_Iron_Roof_Flat",
+   "rotation": 1
+  },
+  {
+   "x": -7,
+   "y": 0,
+   "z": 2,
+   "name": "Metal_Iron_Roof_Flat",
+   "rotation": 2
+  },
+  {
+   "x": -7,
+   "y": 0,
+   "z": 3,
+   "name": "Metal_Iron_Roof_Flat",
+   "rotation": 2
+  },
+  {
+   "x": -7,
+   "y": 0,
+   "z": 4,
+   "name": "Metal_Orbis_Iron",
+   "rotation": 2
+  },
+  {
+   "x": -6,
+   "y": 0,
+   "z": -4,
+   "name": "Wood_Beech_Branch_Long",
+   "rotation": 7
+  },
+  {
+   "x": -6,
+   "y": 0,
+   "z": 4,
+   "name": "Wood_Beech_Branch_Long",
+   "rotation": 7
+  },
+  {
+   "x": -5,
+   "y": 0,
+   "z": -4,
+   "name": "Wood_Beech_Branch_Long",
+   "rotation": 7
+  },
+  {
+   "x": -5,
+   "y": 0,
+   "z": 4,
+   "name": "Wood_Beech_Branch_Long",
+   "rotation": 7
+  },
+  {
+   "x": -4,
+   "y": 0,
+   "z": -4,
+   "name": "Wood_Beech_Branch_Long",
+   "rotation": 7
+  },
+  {
+   "x": -4,
+   "y": 0,
+   "z": 4,
+   "name": "Wood_Beech_Branch_Long",
+   "rotation": 7
+  },
+  {
+   "x": -3,
+   "y": 0,
+   "z": -4,
+   "name": "Wood_Beech_Branch_Long",
+   "rotation": 7
+  },
+  {
+   "x": -3,
+   "y": 0,
+   "z": 4,
+   "name": "Wood_Beech_Branch_Long",
+   "rotation": 7
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": -4,
+   "name": "Wood_Beech_Branch_Long",
+   "rotation": 7
+  },
+  {
+   "x": -2,
+   "y": 0,
+   "z": 4,
+   "name": "Wood_Beech_Branch_Long",
+   "rotation": 7
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": -4,
+   "name": "Wood_Beech_Branch_Long",
+   "rotation": 7
+  },
+  {
+   "x": -1,
+   "y": 0,
+   "z": 4,
+   "name": "Wood_Beech_Branch_Long",
+   "rotation": 7
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": -4,
+   "name": "Metal_Orbis_Iron",
+   "rotation": 2
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": 4,
+   "name": "Metal_Orbis_Iron",
+   "rotation": 2
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": -4,
+   "name": "Wood_Beech_Branch_Long",
+   "rotation": 7
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": 4,
+   "name": "Wood_Beech_Branch_Long",
+   "rotation": 7
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": -4,
+   "name": "Wood_Beech_Branch_Long",
+   "rotation": 7
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": 4,
+   "name": "Wood_Beech_Branch_Long",
+   "rotation": 7
+  },
+  {
+   "x": 4,
+   "y": 0,
+   "z": -4,
+   "name": "Wood_Beech_Branch_Long",
+   "rotation": 7
+  },
+  {
+   "x": 4,
+   "y": 0,
+   "z": 4,
+   "name": "Wood_Beech_Branch_Long",
+   "rotation": 7
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "z": -4,
+   "name": "Wood_Beech_Branch_Long",
+   "rotation": 7
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "z": 4,
+   "name": "Wood_Beech_Branch_Long",
+   "rotation": 7
+  },
+  {
+   "x": 6,
+   "y": 0,
+   "z": -4,
+   "name": "Wood_Beech_Branch_Long",
+   "rotation": 7
+  },
+  {
+   "x": 6,
+   "y": 0,
+   "z": 4,
+   "name": "Wood_Beech_Branch_Long",
+   "rotation": 7
+  },
+  {
+   "x": 7,
+   "y": 0,
+   "z": -4,
+   "name": "Metal_Orbis_Iron",
+   "rotation": 2
+  },
+  {
+   "x": 7,
+   "y": 0,
+   "z": 4,
+   "name": "Metal_Orbis_Iron",
+   "rotation": 2
+  },
+  {
+   "x": 8,
+   "y": 0,
+   "z": -3,
+   "name": "Metal_Orbis_Iron_Smooth_Half"
+  },
+  {
+   "x": 8,
+   "y": 0,
+   "z": 3,
+   "name": "Metal_Orbis_Iron_Smooth_Half"
+  },
+  {
+   "x": 9,
+   "y": 0,
+   "z": -3,
+   "name": "Metal_Orbis_Iron_Smooth_Half"
+  },
+  {
+   "x": 9,
+   "y": 0,
+   "z": 3,
+   "name": "Metal_Orbis_Iron_Smooth_Half"
+  },
+  {
+   "x": 10,
+   "y": 0,
+   "z": -3,
+   "name": "Metal_Orbis_Iron_Smooth_Half"
+  },
+  {
+   "x": 10,
+   "y": 0,
+   "z": 3,
+   "name": "Metal_Orbis_Iron_Smooth_Half"
+  },
+  {
+   "x": 11,
+   "y": 0,
+   "z": -4,
+   "name": "Wood_Hardwood_Decorative",
+   "rotation": 2
+  },
+  {
+   "x": 11,
+   "y": 0,
+   "z": -3,
+   "name": "Wood_Redwood_Planks"
+  },
+  {
+   "x": 11,
+   "y": 0,
+   "z": 3,
+   "name": "Wood_Redwood_Planks"
+  },
+  {
+   "x": 11,
+   "y": 0,
+   "z": 4,
+   "name": "Wood_Hardwood_Decorative"
+  },
+  {
+   "x": 12,
+   "y": 0,
+   "z": -4,
+   "name": "Wood_Redwood_Planks",
+   "rotation": 2
+  },
+  {
+   "x": 12,
+   "y": 0,
+   "z": -3,
+   "name": "Furniture_Ancient_Crate"
+  },
+  {
+   "x": 12,
+   "y": 0,
+   "z": 4,
+   "name": "Wood_Redwood_Planks"
+  },
+  {
+   "x": 13,
+   "y": 0,
+   "z": -4,
+   "name": "Wood_Redwood_Planks",
+   "rotation": 2
+  },
+  {
+   "x": 13,
+   "y": 0,
+   "z": -3,
+   "name": "Furniture_Ancient_Crate"
+  },
+  {
+   "x": 13,
+   "y": 0,
+   "z": 4,
+   "name": "Wood_Redwood_Planks"
+  },
+  {
+   "x": 14,
+   "y": 0,
+   "z": -4,
+   "name": "Wood_Redwood_Planks",
+   "rotation": 2
+  },
+  {
+   "x": 14,
+   "y": 0,
+   "z": -3,
+   "name": "Furniture_Village_Crate"
+  },
+  {
+   "x": 14,
+   "y": 0,
+   "z": 4,
+   "name": "Wood_Redwood_Planks"
+  },
+  {
+   "x": 15,
+   "y": 0,
+   "z": -4,
+   "name": "Wood_Redwood_Planks",
+   "rotation": 2
+  },
+  {
+   "x": 15,
+   "y": 0,
+   "z": -3,
+   "name": "Wood_Darkwood_Stairs",
+   "rotation": 9
+  },
+  {
+   "x": 15,
+   "y": 0,
+   "z": 4,
+   "name": "Wood_Redwood_Planks"
+  },
+  {
+   "x": 16,
+   "y": 0,
+   "z": -4,
+   "name": "Wood_Redwood_Planks",
+   "rotation": 2
+  },
+  {
+   "x": 16,
+   "y": 0,
+   "z": -3,
+   "name": "Wood_Darkwood_Stairs",
+   "rotation": 1
+  },
+  {
+   "x": 16,
+   "y": 0,
+   "z": 3,
+   "name": "HS_Tren_Palanca"
+  },
+  {
+   "x": 16,
+   "y": 0,
+   "z": 4,
+   "name": "Wood_Redwood_Planks"
+  },
+  {
+   "x": 17,
+   "y": 0,
+   "z": -4,
+   "name": "Wood_Redwood_Planks",
+   "rotation": 2
+  },
+  {
+   "x": 17,
+   "y": 0,
+   "z": -1,
+   "name": "Metal_Bronze_Ornate"
+  },
+  {
+   "x": 17,
+   "y": 0,
+   "z": 0,
+   "name": "Metal_Bronze_Ornate"
+  },
+  {
+   "x": 17,
+   "y": 0,
+   "z": 1,
+   "name": "Metal_Bronze_Ornate"
+  },
+  {
+   "x": 17,
+   "y": 0,
+   "z": 4,
+   "name": "Wood_Redwood_Planks"
+  },
+  {
+   "x": 18,
+   "y": 0,
+   "z": -4,
+   "name": "Wood_Hardwood_Decorative",
+   "rotation": 2
+  },
+  {
+   "x": 18,
+   "y": 0,
+   "z": -3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 18,
+   "y": 0,
+   "z": -2,
+   "name": "Metal_Bronze_Roof",
+   "rotation": 8
+  },
+  {
+   "x": 18,
+   "y": 0,
+   "z": -1,
+   "name": "Metal_Bronze_Smooth"
+  },
+  {
+   "x": 18,
+   "y": 0,
+   "z": 0,
+   "name": "Metal_Bronze_Smooth"
+  },
+  {
+   "x": 18,
+   "y": 0,
+   "z": 1,
+   "name": "Metal_Bronze_Smooth"
+  },
+  {
+   "x": 18,
+   "y": 0,
+   "z": 2,
+   "name": "Metal_Bronze_Roof",
+   "rotation": 10
+  },
+  {
+   "x": 18,
+   "y": 0,
+   "z": 3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 18,
+   "y": 0,
+   "z": 4,
+   "name": "Wood_Hardwood_Decorative"
+  },
+  {
+   "x": 19,
+   "y": 0,
+   "z": -4,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 19,
+   "y": 0,
+   "z": -2,
+   "name": "Metal_Iron_Roof",
+   "rotation": 8
+  },
+  {
+   "x": 19,
+   "y": 0,
+   "z": -1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 19,
+   "y": 0,
+   "z": 0,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 19,
+   "y": 0,
+   "z": 1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 19,
+   "y": 0,
+   "z": 2,
+   "name": "Metal_Iron_Roof",
+   "rotation": 10
+  },
+  {
+   "x": 19,
+   "y": 0,
+   "z": 4,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 20,
+   "y": 0,
+   "z": -4,
+   "name": "Metal_Bronze_Fence"
+  },
+  {
+   "x": 20,
+   "y": 0,
+   "z": -2,
+   "name": "Metal_Iron_Roof",
+   "rotation": 8
+  },
+  {
+   "x": 20,
+   "y": 0,
+   "z": -1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 20,
+   "y": 0,
+   "z": 0,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 20,
+   "y": 0,
+   "z": 1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 20,
+   "y": 0,
+   "z": 2,
+   "name": "Metal_Iron_Roof",
+   "rotation": 10
+  },
+  {
+   "x": 20,
+   "y": 0,
+   "z": 4,
+   "name": "Metal_Bronze_Fence"
+  },
+  {
+   "x": 21,
+   "y": 0,
+   "z": -4,
+   "name": "Metal_Bronze_Fence"
+  },
+  {
+   "x": 21,
+   "y": 0,
+   "z": -2,
+   "name": "Metal_Iron_Roof",
+   "rotation": 8
+  },
+  {
+   "x": 21,
+   "y": 0,
+   "z": -1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 21,
+   "y": 0,
+   "z": 0,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 21,
+   "y": 0,
+   "z": 1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 21,
+   "y": 0,
+   "z": 2,
+   "name": "Metal_Iron_Roof",
+   "rotation": 10
+  },
+  {
+   "x": 21,
+   "y": 0,
+   "z": 4,
+   "name": "Metal_Bronze_Fence"
+  },
+  {
+   "x": 22,
+   "y": 0,
+   "z": -4,
+   "name": "Metal_Bronze_Fence"
+  },
+  {
+   "x": 22,
+   "y": 0,
+   "z": -2,
+   "name": "Metal_Bronze_Roof",
+   "rotation": 8
+  },
+  {
+   "x": 22,
+   "y": 0,
+   "z": -1,
+   "name": "Metal_Bronze_Smooth"
+  },
+  {
+   "x": 22,
+   "y": 0,
+   "z": 0,
+   "name": "Metal_Bronze_Smooth"
+  },
+  {
+   "x": 22,
+   "y": 0,
+   "z": 1,
+   "name": "Metal_Bronze_Smooth"
+  },
+  {
+   "x": 22,
+   "y": 0,
+   "z": 2,
+   "name": "Metal_Bronze_Roof",
+   "rotation": 10
+  },
+  {
+   "x": 22,
+   "y": 0,
+   "z": 4,
+   "name": "Metal_Bronze_Fence"
+  },
+  {
+   "x": 23,
+   "y": 0,
+   "z": -4,
+   "name": "Metal_Bronze_Fence"
+  },
+  {
+   "x": 23,
+   "y": 0,
+   "z": -2,
+   "name": "Metal_Iron_Roof",
+   "rotation": 8
+  },
+  {
+   "x": 23,
+   "y": 0,
+   "z": -1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 23,
+   "y": 0,
+   "z": 0,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 23,
+   "y": 0,
+   "z": 1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 23,
+   "y": 0,
+   "z": 2,
+   "name": "Metal_Iron_Roof",
+   "rotation": 10
+  },
+  {
+   "x": 23,
+   "y": 0,
+   "z": 4,
+   "name": "Metal_Bronze_Fence"
+  },
+  {
+   "x": 24,
+   "y": 0,
+   "z": -4,
+   "name": "Metal_Bronze_Fence"
+  },
+  {
+   "x": 24,
+   "y": 0,
+   "z": -2,
+   "name": "Metal_Iron_Roof",
+   "rotation": 8
+  },
+  {
+   "x": 24,
+   "y": 0,
+   "z": -1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 24,
+   "y": 0,
+   "z": 0,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 24,
+   "y": 0,
+   "z": 1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 24,
+   "y": 0,
+   "z": 2,
+   "name": "Metal_Iron_Roof",
+   "rotation": 10
+  },
+  {
+   "x": 24,
+   "y": 0,
+   "z": 4,
+   "name": "Metal_Bronze_Fence"
+  },
+  {
+   "x": 25,
+   "y": 0,
+   "z": -4,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 25,
+   "y": 0,
+   "z": -2,
+   "name": "Metal_Iron_Roof",
+   "rotation": 8
+  },
+  {
+   "x": 25,
+   "y": 0,
+   "z": -1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 25,
+   "y": 0,
+   "z": 0,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 25,
+   "y": 0,
+   "z": 1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 25,
+   "y": 0,
+   "z": 2,
+   "name": "Metal_Iron_Roof",
+   "rotation": 10
+  },
+  {
+   "x": 25,
+   "y": 0,
+   "z": 4,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 26,
+   "y": 0,
+   "z": -4,
+   "name": "Metal_Bronze_Fence"
+  },
+  {
+   "x": 26,
+   "y": 0,
+   "z": -2,
+   "name": "Metal_Bronze_Roof",
+   "rotation": 8
+  },
+  {
+   "x": 26,
+   "y": 0,
+   "z": -1,
+   "name": "Metal_Bronze_Smooth"
+  },
+  {
+   "x": 26,
+   "y": 0,
+   "z": 0,
+   "name": "Metal_Bronze_Smooth"
+  },
+  {
+   "x": 26,
+   "y": 0,
+   "z": 1,
+   "name": "Metal_Bronze_Smooth"
+  },
+  {
+   "x": 26,
+   "y": 0,
+   "z": 2,
+   "name": "Metal_Bronze_Roof",
+   "rotation": 10
+  },
+  {
+   "x": 26,
+   "y": 0,
+   "z": 4,
+   "name": "Metal_Bronze_Fence"
+  },
+  {
+   "x": 27,
+   "y": 0,
+   "z": -4,
+   "name": "Metal_Bronze_Fence"
+  },
+  {
+   "x": 27,
+   "y": 0,
+   "z": -2,
+   "name": "Metal_Orbis_Iron_Roof",
+   "rotation": 8
+  },
+  {
+   "x": 27,
+   "y": 0,
+   "z": -1,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 27,
+   "y": 0,
+   "z": 0,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 27,
+   "y": 0,
+   "z": 1,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 27,
+   "y": 0,
+   "z": 2,
+   "name": "Metal_Orbis_Iron_Roof",
+   "rotation": 10
+  },
+  {
+   "x": 27,
+   "y": 0,
+   "z": 4,
+   "name": "Metal_Bronze_Fence"
+  },
+  {
+   "x": 28,
+   "y": 0,
+   "z": -4,
+   "name": "Metal_Bronze_Fence"
+  },
+  {
+   "x": 28,
+   "y": 0,
+   "z": -2,
+   "name": "Metal_Orbis_Iron_Roof",
+   "rotation": 8
+  },
+  {
+   "x": 28,
+   "y": 0,
+   "z": -1,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 28,
+   "y": 0,
+   "z": 0,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 28,
+   "y": 0,
+   "z": 1,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 28,
+   "y": 0,
+   "z": 2,
+   "name": "Metal_Orbis_Iron_Roof",
+   "rotation": 10
+  },
+  {
+   "x": 28,
+   "y": 0,
+   "z": 4,
+   "name": "Metal_Bronze_Fence"
+  },
+  {
+   "x": 29,
+   "y": 0,
+   "z": -4,
+   "name": "Metal_Bronze_Fence"
+  },
+  {
+   "x": 29,
+   "y": 0,
+   "z": -2,
+   "name": "Metal_Orbis_Iron_Roof",
+   "rotation": 8
+  },
+  {
+   "x": 29,
+   "y": 0,
+   "z": -1,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 29,
+   "y": 0,
+   "z": 0,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 29,
+   "y": 0,
+   "z": 1,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 29,
+   "y": 0,
+   "z": 2,
+   "name": "Metal_Orbis_Iron_Roof",
+   "rotation": 10
+  },
+  {
+   "x": 29,
+   "y": 0,
+   "z": 4,
+   "name": "Metal_Bronze_Fence"
+  },
+  {
+   "x": 30,
+   "y": 0,
+   "z": -4,
+   "name": "Metal_Bronze_Fence"
+  },
+  {
+   "x": 30,
+   "y": 0,
+   "z": -2,
+   "name": "Metal_Orbis_Iron_Roof",
+   "rotation": 8
+  },
+  {
+   "x": 30,
+   "y": 0,
+   "z": -1,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 30,
+   "y": 0,
+   "z": 0,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 30,
+   "y": 0,
+   "z": 1,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 30,
+   "y": 0,
+   "z": 2,
+   "name": "Metal_Orbis_Iron_Roof",
+   "rotation": 10
+  },
+  {
+   "x": 30,
+   "y": 0,
+   "z": 4,
+   "name": "Metal_Bronze_Fence"
+  },
+  {
+   "x": 31,
+   "y": 0,
+   "z": -4,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 31,
+   "y": 0,
+   "z": -2,
+   "name": "Metal_Bronze_Roof",
+   "rotation": 8
+  },
+  {
+   "x": 31,
+   "y": 0,
+   "z": -1,
+   "name": "Metal_Bronze_Smooth"
+  },
+  {
+   "x": 31,
+   "y": 0,
+   "z": 0,
+   "name": "Metal_Bronze_Smooth"
+  },
+  {
+   "x": 31,
+   "y": 0,
+   "z": 1,
+   "name": "Metal_Bronze_Smooth"
+  },
+  {
+   "x": 31,
+   "y": 0,
+   "z": 2,
+   "name": "Metal_Bronze_Roof",
+   "rotation": 10
+  },
+  {
+   "x": 31,
+   "y": 0,
+   "z": 4,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": -25,
+   "y": 1,
+   "z": -4,
+   "name": "Deco_Lantern",
+   "rotation": 2
+  },
+  {
+   "x": -25,
+   "y": 1,
+   "z": 4,
+   "name": "Deco_Lantern",
+   "rotation": 2
+  },
+  {
+   "x": -24,
+   "y": 1,
+   "z": -3,
+   "name": "Furniture_Ancient_Crate"
+  },
+  {
+   "x": -24,
+   "y": 1,
+   "z": -2,
+   "name": "Furniture_Ancient_Crate"
+  },
+  {
+   "x": -24,
+   "y": 1,
+   "z": -1,
+   "name": "Cloth_Roof_Hide"
+  },
+  {
+   "x": -23,
+   "y": 1,
+   "z": -3,
+   "name": "Furniture_Ancient_Crate"
+  },
+  {
+   "x": -23,
+   "y": 1,
+   "z": -2,
+   "name": "Furniture_Village_Crate"
+  },
+  {
+   "x": -23,
+   "y": 1,
+   "z": -1,
+   "name": "Cloth_Roof_Hide"
+  },
+  {
+   "x": -22,
+   "y": 1,
+   "z": -3,
+   "name": "Furniture_Ancient_Crate"
+  },
+  {
+   "x": -22,
+   "y": 1,
+   "z": -2,
+   "name": "Furniture_Ancient_Crate"
+  },
+  {
+   "x": -22,
+   "y": 1,
+   "z": -1,
+   "name": "Cloth_Roof_Hide"
+  },
+  {
+   "x": -21,
+   "y": 1,
+   "z": -3,
+   "name": "Furniture_Tavern_Barrel"
+  },
+  {
+   "x": -16,
+   "y": 1,
+   "z": 2,
+   "name": "Wood_Beech_Trunk",
+   "rotation": 7
+  },
+  {
+   "x": -16,
+   "y": 1,
+   "z": 3,
+   "name": "Wood_Beech_Trunk",
+   "rotation": 7
+  },
+  {
+   "x": -16,
+   "y": 1,
+   "z": 4,
+   "name": "Wood_Beech_Branch_Long"
+  },
+  {
+   "x": -15,
+   "y": 1,
+   "z": 2,
+   "name": "Wood_Beech_Trunk",
+   "rotation": 7
+  },
+  {
+   "x": -15,
+   "y": 1,
+   "z": 3,
+   "name": "Wood_Beech_Trunk",
+   "rotation": 7
+  },
+  {
+   "x": -14,
+   "y": 1,
+   "z": 2,
+   "name": "Wood_Beech_Trunk",
+   "rotation": 7
+  },
+  {
+   "x": -14,
+   "y": 1,
+   "z": 3,
+   "name": "Wood_Beech_Trunk",
+   "rotation": 7
+  },
+  {
+   "x": -13,
+   "y": 1,
+   "z": 2,
+   "name": "Wood_Beech_Trunk",
+   "rotation": 7
+  },
+  {
+   "x": -13,
+   "y": 1,
+   "z": 3,
+   "name": "Wood_Beech_Trunk",
+   "rotation": 7
+  },
+  {
+   "x": -13,
+   "y": 1,
+   "z": 4,
+   "name": "Wood_Beech_Branch_Long"
+  },
+  {
+   "x": -11,
+   "y": 1,
+   "z": -4,
+   "name": "Deco_Lantern",
+   "rotation": 2
+  },
+  {
+   "x": -11,
+   "y": 1,
+   "z": 4,
+   "name": "Deco_Lantern",
+   "rotation": 2
+  },
+  {
+   "x": -7,
+   "y": 1,
+   "z": -4,
+   "name": "Wood_Beech_Branch_Long",
+   "rotation": 2
+  },
+  {
+   "x": -7,
+   "y": 1,
+   "z": 4,
+   "name": "Wood_Beech_Branch_Long",
+   "rotation": 2
+  },
+  {
+   "x": 0,
+   "y": 1,
+   "z": -4,
+   "name": "Wood_Beech_Branch_Long",
+   "rotation": 2
+  },
+  {
+   "x": 0,
+   "y": 1,
+   "z": 4,
+   "name": "Wood_Beech_Branch_Long",
+   "rotation": 2
+  },
+  {
+   "x": 7,
+   "y": 1,
+   "z": -4,
+   "name": "Wood_Beech_Branch_Long",
+   "rotation": 2
+  },
+  {
+   "x": 7,
+   "y": 1,
+   "z": 4,
+   "name": "Wood_Beech_Branch_Long",
+   "rotation": 2
+  },
+  {
+   "x": 11,
+   "y": 1,
+   "z": -4,
+   "name": "Wood_Hardwood_Decorative",
+   "rotation": 2
+  },
+  {
+   "x": 11,
+   "y": 1,
+   "z": -3,
+   "name": "Wood_Redwood_Planks"
+  },
+  {
+   "x": 11,
+   "y": 1,
+   "z": 3,
+   "name": "Wood_Redwood_Planks"
+  },
+  {
+   "x": 11,
+   "y": 1,
+   "z": 4,
+   "name": "Wood_Hardwood_Decorative"
+  },
+  {
+   "x": 12,
+   "y": 1,
+   "z": -4,
+   "name": "Wood_Redwood_Decorative"
+  },
+  {
+   "x": 12,
+   "y": 1,
+   "z": -3,
+   "name": "Furniture_Tavern_Barrel"
+  },
+  {
+   "x": 12,
+   "y": 1,
+   "z": 4,
+   "name": "Wood_Redwood_Decorative"
+  },
+  {
+   "x": 13,
+   "y": 1,
+   "z": -4,
+   "name": "Wood_Redwood_Decorative"
+  },
+  {
+   "x": 13,
+   "y": 1,
+   "z": -3,
+   "name": "Furniture_Tavern_Barrel"
+  },
+  {
+   "x": 13,
+   "y": 1,
+   "z": 4,
+   "name": "Wood_Redwood_Decorative"
+  },
+  {
+   "x": 14,
+   "y": 1,
+   "z": -4,
+   "name": "Wood_Redwood_Decorative"
+  },
+  {
+   "x": 14,
+   "y": 1,
+   "z": -3,
+   "name": "Wood_Darkwood_Stairs",
+   "rotation": 9
+  },
+  {
+   "x": 14,
+   "y": 1,
+   "z": 4,
+   "name": "Wood_Redwood_Decorative"
+  },
+  {
+   "x": 15,
+   "y": 1,
+   "z": -4,
+   "name": "Wood_Redwood_Decorative"
+  },
+  {
+   "x": 15,
+   "y": 1,
+   "z": -3,
+   "name": "Wood_Darkwood_Stairs",
+   "rotation": 1
+  },
+  {
+   "x": 15,
+   "y": 1,
+   "z": 4,
+   "name": "Wood_Redwood_Decorative"
+  },
+  {
+   "x": 16,
+   "y": 1,
+   "z": -4,
+   "name": "Wood_Redwood_Decorative"
+  },
+  {
+   "x": 16,
+   "y": 1,
+   "z": 4,
+   "name": "Wood_Redwood_Decorative"
+  },
+  {
+   "x": 17,
+   "y": 1,
+   "z": -4,
+   "name": "Wood_Redwood_Decorative"
+  },
+  {
+   "x": 17,
+   "y": 1,
+   "z": -1,
+   "name": "Metal_Bronze_Ornate"
+  },
+  {
+   "x": 17,
+   "y": 1,
+   "z": 0,
+   "name": "Metal_Bronze_Ornate"
+  },
+  {
+   "x": 17,
+   "y": 1,
+   "z": 1,
+   "name": "Metal_Bronze_Ornate"
+  },
+  {
+   "x": 17,
+   "y": 1,
+   "z": 4,
+   "name": "Wood_Redwood_Decorative"
+  },
+  {
+   "x": 18,
+   "y": 1,
+   "z": -4,
+   "name": "Wood_Hardwood_Decorative",
+   "rotation": 2
+  },
+  {
+   "x": 18,
+   "y": 1,
+   "z": -3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 18,
+   "y": 1,
+   "z": -2,
+   "name": "Metal_Bronze_Smooth"
+  },
+  {
+   "x": 18,
+   "y": 1,
+   "z": -1,
+   "name": "Metal_Bronze_Smooth"
+  },
+  {
+   "x": 18,
+   "y": 1,
+   "z": 0,
+   "name": "Metal_Bronze_Smooth"
+  },
+  {
+   "x": 18,
+   "y": 1,
+   "z": 1,
+   "name": "Metal_Bronze_Smooth"
+  },
+  {
+   "x": 18,
+   "y": 1,
+   "z": 2,
+   "name": "Metal_Bronze_Smooth"
+  },
+  {
+   "x": 18,
+   "y": 1,
+   "z": 3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 18,
+   "y": 1,
+   "z": 4,
+   "name": "Wood_Hardwood_Decorative"
+  },
+  {
+   "x": 19,
+   "y": 1,
+   "z": -2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 19,
+   "y": 1,
+   "z": -1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 19,
+   "y": 1,
+   "z": 0,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 19,
+   "y": 1,
+   "z": 1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 19,
+   "y": 1,
+   "z": 2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 20,
+   "y": 1,
+   "z": -2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 20,
+   "y": 1,
+   "z": -1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 20,
+   "y": 1,
+   "z": 0,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 20,
+   "y": 1,
+   "z": 1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 20,
+   "y": 1,
+   "z": 2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 21,
+   "y": 1,
+   "z": -2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 21,
+   "y": 1,
+   "z": -1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 21,
+   "y": 1,
+   "z": 0,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 21,
+   "y": 1,
+   "z": 1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 21,
+   "y": 1,
+   "z": 2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 22,
+   "y": 1,
+   "z": -2,
+   "name": "Metal_Bronze_Smooth"
+  },
+  {
+   "x": 22,
+   "y": 1,
+   "z": -1,
+   "name": "Metal_Bronze_Smooth"
+  },
+  {
+   "x": 22,
+   "y": 1,
+   "z": 0,
+   "name": "Metal_Bronze_Smooth"
+  },
+  {
+   "x": 22,
+   "y": 1,
+   "z": 1,
+   "name": "Metal_Bronze_Smooth"
+  },
+  {
+   "x": 22,
+   "y": 1,
+   "z": 2,
+   "name": "Metal_Bronze_Smooth"
+  },
+  {
+   "x": 23,
+   "y": 1,
+   "z": -2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 23,
+   "y": 1,
+   "z": -1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 23,
+   "y": 1,
+   "z": 0,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 23,
+   "y": 1,
+   "z": 1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 23,
+   "y": 1,
+   "z": 2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 24,
+   "y": 1,
+   "z": -2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 24,
+   "y": 1,
+   "z": -1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 24,
+   "y": 1,
+   "z": 0,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 24,
+   "y": 1,
+   "z": 1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 24,
+   "y": 1,
+   "z": 2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 25,
+   "y": 1,
+   "z": -2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 25,
+   "y": 1,
+   "z": -1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 25,
+   "y": 1,
+   "z": 0,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 25,
+   "y": 1,
+   "z": 1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 25,
+   "y": 1,
+   "z": 2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 26,
+   "y": 1,
+   "z": -2,
+   "name": "Metal_Bronze_Smooth"
+  },
+  {
+   "x": 26,
+   "y": 1,
+   "z": -1,
+   "name": "Metal_Bronze_Smooth"
+  },
+  {
+   "x": 26,
+   "y": 1,
+   "z": 0,
+   "name": "Metal_Bronze_Smooth"
+  },
+  {
+   "x": 26,
+   "y": 1,
+   "z": 1,
+   "name": "Metal_Bronze_Smooth"
+  },
+  {
+   "x": 26,
+   "y": 1,
+   "z": 2,
+   "name": "Metal_Bronze_Smooth"
+  },
+  {
+   "x": 27,
+   "y": 1,
+   "z": -2,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 27,
+   "y": 1,
+   "z": -1,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 27,
+   "y": 1,
+   "z": 0,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 27,
+   "y": 1,
+   "z": 1,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 27,
+   "y": 1,
+   "z": 2,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 28,
+   "y": 1,
+   "z": -2,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 28,
+   "y": 1,
+   "z": -1,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 28,
+   "y": 1,
+   "z": 0,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 28,
+   "y": 1,
+   "z": 1,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 28,
+   "y": 1,
+   "z": 2,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 29,
+   "y": 1,
+   "z": -2,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 29,
+   "y": 1,
+   "z": -1,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 29,
+   "y": 1,
+   "z": 0,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 29,
+   "y": 1,
+   "z": 1,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 29,
+   "y": 1,
+   "z": 2,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 30,
+   "y": 1,
+   "z": -2,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 30,
+   "y": 1,
+   "z": -1,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 30,
+   "y": 1,
+   "z": 0,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 30,
+   "y": 1,
+   "z": 1,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 30,
+   "y": 1,
+   "z": 2,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 31,
+   "y": 1,
+   "z": -2,
+   "name": "Metal_Bronze_Smooth"
+  },
+  {
+   "x": 31,
+   "y": 1,
+   "z": -1,
+   "name": "Metal_Iron_Smooth"
+  },
+  {
+   "x": 31,
+   "y": 1,
+   "z": 0,
+   "name": "Metal_Iron_Smooth"
+  },
+  {
+   "x": 31,
+   "y": 1,
+   "z": 1,
+   "name": "Metal_Iron_Smooth"
+  },
+  {
+   "x": 31,
+   "y": 1,
+   "z": 2,
+   "name": "Metal_Bronze_Smooth"
+  },
+  {
+   "x": -24,
+   "y": 2,
+   "z": -3,
+   "name": "Cloth_Roof_Hide_Flat"
+  },
+  {
+   "x": -24,
+   "y": 2,
+   "z": -2,
+   "name": "Cloth_Roof_Hide_Flat"
+  },
+  {
+   "x": -23,
+   "y": 2,
+   "z": -3,
+   "name": "Cloth_Roof_Hide_Flat"
+  },
+  {
+   "x": -23,
+   "y": 2,
+   "z": -2,
+   "name": "Cloth_Roof_Hide_Flat"
+  },
+  {
+   "x": -22,
+   "y": 2,
+   "z": -3,
+   "name": "Cloth_Roof_Hide_Flat"
+  },
+  {
+   "x": -22,
+   "y": 2,
+   "z": -2,
+   "name": "Cloth_Roof_Hide_Flat"
+  },
+  {
+   "x": -16,
+   "y": 2,
+   "z": 3,
+   "name": "Wood_Beech_Trunk",
+   "rotation": 7
+  },
+  {
+   "x": -16,
+   "y": 2,
+   "z": 4,
+   "name": "Wood_Beech_Branch_Long"
+  },
+  {
+   "x": -15,
+   "y": 2,
+   "z": 3,
+   "name": "Wood_Beech_Trunk",
+   "rotation": 7
+  },
+  {
+   "x": -14,
+   "y": 2,
+   "z": 3,
+   "name": "Wood_Beech_Trunk",
+   "rotation": 7
+  },
+  {
+   "x": -13,
+   "y": 2,
+   "z": 3,
+   "name": "Wood_Beech_Trunk",
+   "rotation": 7
+  },
+  {
+   "x": -13,
+   "y": 2,
+   "z": 4,
+   "name": "Wood_Beech_Branch_Long"
+  },
+  {
+   "x": -7,
+   "y": 2,
+   "z": -4,
+   "name": "Wood_Beech_Branch_Long",
+   "rotation": 2
+  },
+  {
+   "x": -7,
+   "y": 2,
+   "z": 4,
+   "name": "Wood_Beech_Branch_Long",
+   "rotation": 2
+  },
+  {
+   "x": 0,
+   "y": 2,
+   "z": -4,
+   "name": "Wood_Beech_Branch_Long",
+   "rotation": 2
+  },
+  {
+   "x": 0,
+   "y": 2,
+   "z": 4,
+   "name": "Wood_Beech_Branch_Long",
+   "rotation": 2
+  },
+  {
+   "x": 7,
+   "y": 2,
+   "z": -4,
+   "name": "Wood_Beech_Branch_Long",
+   "rotation": 2
+  },
+  {
+   "x": 7,
+   "y": 2,
+   "z": 4,
+   "name": "Wood_Beech_Branch_Long",
+   "rotation": 2
+  },
+  {
+   "x": 11,
+   "y": 2,
+   "z": -4,
+   "name": "Wood_Hardwood_Decorative",
+   "rotation": 2
+  },
+  {
+   "x": 11,
+   "y": 2,
+   "z": -3,
+   "name": "Wood_Redwood_Planks"
+  },
+  {
+   "x": 11,
+   "y": 2,
+   "z": 3,
+   "name": "Wood_Redwood_Planks"
+  },
+  {
+   "x": 11,
+   "y": 2,
+   "z": 4,
+   "name": "Wood_Hardwood_Decorative"
+  },
+  {
+   "x": 12,
+   "y": 2,
+   "z": -4,
+   "name": "Wood_Redwood_Planks",
+   "rotation": 2
+  },
+  {
+   "x": 12,
+   "y": 2,
+   "z": 4,
+   "name": "Wood_Redwood_Planks"
+  },
+  {
+   "x": 13,
+   "y": 2,
+   "z": -4,
+   "name": "Furniture_Village_Window",
+   "rotation": 2
+  },
+  {
+   "x": 13,
+   "y": 2,
+   "z": -3,
+   "name": "Wood_Darkwood_Stairs",
+   "rotation": 9
+  },
+  {
+   "x": 13,
+   "y": 2,
+   "z": 4,
+   "name": "Furniture_Village_Window"
+  },
+  {
+   "x": 14,
+   "y": 2,
+   "z": -4,
+   "name": "Furniture_Village_Window",
+   "rotation": 2
+  },
+  {
+   "x": 14,
+   "y": 2,
+   "z": -3,
+   "name": "Wood_Darkwood_Stairs",
+   "rotation": 1
+  },
+  {
+   "x": 14,
+   "y": 2,
+   "z": 4,
+   "name": "Furniture_Village_Window"
+  },
+  {
+   "x": 15,
+   "y": 2,
+   "z": -4,
+   "name": "Furniture_Village_Window",
+   "rotation": 2
+  },
+  {
+   "x": 15,
+   "y": 2,
+   "z": 4,
+   "name": "Furniture_Village_Window"
+  },
+  {
+   "x": 16,
+   "y": 2,
+   "z": -4,
+   "name": "Furniture_Village_Window",
+   "rotation": 2
+  },
+  {
+   "x": 16,
+   "y": 2,
+   "z": 4,
+   "name": "Furniture_Village_Window"
+  },
+  {
+   "x": 17,
+   "y": 2,
+   "z": -4,
+   "name": "Wood_Redwood_Planks",
+   "rotation": 2
+  },
+  {
+   "x": 17,
+   "y": 2,
+   "z": 4,
+   "name": "Wood_Redwood_Planks"
+  },
+  {
+   "x": 18,
+   "y": 2,
+   "z": -4,
+   "name": "Wood_Hardwood_Decorative",
+   "rotation": 2
+  },
+  {
+   "x": 18,
+   "y": 2,
+   "z": -3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 18,
+   "y": 2,
+   "z": -2,
+   "name": "Metal_Bronze_Smooth"
+  },
+  {
+   "x": 18,
+   "y": 2,
+   "z": -1,
+   "name": "Metal_Bronze_Smooth"
+  },
+  {
+   "x": 18,
+   "y": 2,
+   "z": 0,
+   "name": "Metal_Bronze_Smooth"
+  },
+  {
+   "x": 18,
+   "y": 2,
+   "z": 1,
+   "name": "Metal_Bronze_Smooth"
+  },
+  {
+   "x": 18,
+   "y": 2,
+   "z": 2,
+   "name": "Metal_Bronze_Smooth"
+  },
+  {
+   "x": 18,
+   "y": 2,
+   "z": 3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 18,
+   "y": 2,
+   "z": 4,
+   "name": "Wood_Hardwood_Decorative"
+  },
+  {
+   "x": 19,
+   "y": 2,
+   "z": -2,
+   "name": "Metal_Iron_Ornate"
+  },
+  {
+   "x": 19,
+   "y": 2,
+   "z": -1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 19,
+   "y": 2,
+   "z": 0,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 19,
+   "y": 2,
+   "z": 1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 19,
+   "y": 2,
+   "z": 2,
+   "name": "Metal_Iron_Ornate"
+  },
+  {
+   "x": 20,
+   "y": 2,
+   "z": -2,
+   "name": "Metal_Iron_Ornate"
+  },
+  {
+   "x": 20,
+   "y": 2,
+   "z": -1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 20,
+   "y": 2,
+   "z": 0,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 20,
+   "y": 2,
+   "z": 1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 20,
+   "y": 2,
+   "z": 2,
+   "name": "Metal_Iron_Ornate"
+  },
+  {
+   "x": 21,
+   "y": 2,
+   "z": -2,
+   "name": "Metal_Iron_Ornate"
+  },
+  {
+   "x": 21,
+   "y": 2,
+   "z": -1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 21,
+   "y": 2,
+   "z": 0,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 21,
+   "y": 2,
+   "z": 1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 21,
+   "y": 2,
+   "z": 2,
+   "name": "Metal_Iron_Ornate"
+  },
+  {
+   "x": 22,
+   "y": 2,
+   "z": -2,
+   "name": "Metal_Bronze_Smooth"
+  },
+  {
+   "x": 22,
+   "y": 2,
+   "z": -1,
+   "name": "Metal_Bronze_Smooth"
+  },
+  {
+   "x": 22,
+   "y": 2,
+   "z": 0,
+   "name": "Metal_Bronze_Smooth"
+  },
+  {
+   "x": 22,
+   "y": 2,
+   "z": 1,
+   "name": "Metal_Bronze_Smooth"
+  },
+  {
+   "x": 22,
+   "y": 2,
+   "z": 2,
+   "name": "Metal_Bronze_Smooth"
+  },
+  {
+   "x": 23,
+   "y": 2,
+   "z": -2,
+   "name": "Metal_Iron_Ornate"
+  },
+  {
+   "x": 23,
+   "y": 2,
+   "z": -1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 23,
+   "y": 2,
+   "z": 0,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 23,
+   "y": 2,
+   "z": 1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 23,
+   "y": 2,
+   "z": 2,
+   "name": "Metal_Iron_Ornate"
+  },
+  {
+   "x": 24,
+   "y": 2,
+   "z": -2,
+   "name": "Metal_Iron_Ornate"
+  },
+  {
+   "x": 24,
+   "y": 2,
+   "z": -1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 24,
+   "y": 2,
+   "z": 0,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 24,
+   "y": 2,
+   "z": 1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 24,
+   "y": 2,
+   "z": 2,
+   "name": "Metal_Iron_Ornate"
+  },
+  {
+   "x": 25,
+   "y": 2,
+   "z": -2,
+   "name": "Metal_Iron_Ornate"
+  },
+  {
+   "x": 25,
+   "y": 2,
+   "z": -1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 25,
+   "y": 2,
+   "z": 0,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 25,
+   "y": 2,
+   "z": 1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 25,
+   "y": 2,
+   "z": 2,
+   "name": "Metal_Iron_Ornate"
+  },
+  {
+   "x": 26,
+   "y": 2,
+   "z": -2,
+   "name": "Metal_Bronze_Smooth"
+  },
+  {
+   "x": 26,
+   "y": 2,
+   "z": -1,
+   "name": "Metal_Bronze_Smooth"
+  },
+  {
+   "x": 26,
+   "y": 2,
+   "z": 0,
+   "name": "Metal_Bronze_Smooth"
+  },
+  {
+   "x": 26,
+   "y": 2,
+   "z": 1,
+   "name": "Metal_Bronze_Smooth"
+  },
+  {
+   "x": 26,
+   "y": 2,
+   "z": 2,
+   "name": "Metal_Bronze_Smooth"
+  },
+  {
+   "x": 27,
+   "y": 2,
+   "z": -2,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 27,
+   "y": 2,
+   "z": -1,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 27,
+   "y": 2,
+   "z": 0,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 27,
+   "y": 2,
+   "z": 1,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 27,
+   "y": 2,
+   "z": 2,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 28,
+   "y": 2,
+   "z": -2,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 28,
+   "y": 2,
+   "z": -1,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 28,
+   "y": 2,
+   "z": 0,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 28,
+   "y": 2,
+   "z": 1,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 28,
+   "y": 2,
+   "z": 2,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 29,
+   "y": 2,
+   "z": -2,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 29,
+   "y": 2,
+   "z": -1,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 29,
+   "y": 2,
+   "z": 0,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 29,
+   "y": 2,
+   "z": 1,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 29,
+   "y": 2,
+   "z": 2,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 30,
+   "y": 2,
+   "z": -2,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 30,
+   "y": 2,
+   "z": -1,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 30,
+   "y": 2,
+   "z": 0,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 30,
+   "y": 2,
+   "z": 1,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 30,
+   "y": 2,
+   "z": 2,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 31,
+   "y": 2,
+   "z": -2,
+   "name": "Metal_Bronze_Smooth"
+  },
+  {
+   "x": 31,
+   "y": 2,
+   "z": -1,
+   "name": "Metal_Iron_Smooth"
+  },
+  {
+   "x": 31,
+   "y": 2,
+   "z": 0,
+   "name": "Metal_Bronze_Ornate"
+  },
+  {
+   "x": 31,
+   "y": 2,
+   "z": 1,
+   "name": "Metal_Iron_Smooth"
+  },
+  {
+   "x": 31,
+   "y": 2,
+   "z": 2,
+   "name": "Metal_Bronze_Smooth"
+  },
+  {
+   "x": -7,
+   "y": 3,
+   "z": -4,
+   "name": "Wood_Beech_Branch_Long",
+   "rotation": 2
+  },
+  {
+   "x": -7,
+   "y": 3,
+   "z": 4,
+   "name": "Wood_Beech_Branch_Long",
+   "rotation": 2
+  },
+  {
+   "x": 0,
+   "y": 3,
+   "z": -4,
+   "name": "Wood_Beech_Branch_Long",
+   "rotation": 2
+  },
+  {
+   "x": 0,
+   "y": 3,
+   "z": 4,
+   "name": "Wood_Beech_Branch_Long",
+   "rotation": 2
+  },
+  {
+   "x": 7,
+   "y": 3,
+   "z": -4,
+   "name": "Wood_Beech_Branch_Long",
+   "rotation": 2
+  },
+  {
+   "x": 7,
+   "y": 3,
+   "z": 4,
+   "name": "Wood_Beech_Branch_Long",
+   "rotation": 2
+  },
+  {
+   "x": 11,
+   "y": 3,
+   "z": -4,
+   "name": "Wood_Hardwood_Decorative",
+   "rotation": 2
+  },
+  {
+   "x": 11,
+   "y": 3,
+   "z": -3,
+   "name": "Wood_Redwood_Planks"
+  },
+  {
+   "x": 11,
+   "y": 3,
+   "z": 3,
+   "name": "Wood_Redwood_Planks"
+  },
+  {
+   "x": 11,
+   "y": 3,
+   "z": 4,
+   "name": "Wood_Hardwood_Decorative"
+  },
+  {
+   "x": 12,
+   "y": 3,
+   "z": -4,
+   "name": "Wood_Hardwood_Planks",
+   "rotation": 2
+  },
+  {
+   "x": 12,
+   "y": 3,
+   "z": -3,
+   "name": "Wood_Darkwood_Stairs",
+   "rotation": 9
+  },
+  {
+   "x": 12,
+   "y": 3,
+   "z": 4,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 13,
+   "y": 3,
+   "z": -4,
+   "name": "Wood_Hardwood_Planks",
+   "rotation": 2
+  },
+  {
+   "x": 13,
+   "y": 3,
+   "z": -3,
+   "name": "Wood_Darkwood_Stairs",
+   "rotation": 1
+  },
+  {
+   "x": 13,
+   "y": 3,
+   "z": 4,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 14,
+   "y": 3,
+   "z": -4,
+   "name": "Wood_Hardwood_Planks",
+   "rotation": 2
+  },
+  {
+   "x": 14,
+   "y": 3,
+   "z": 4,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 15,
+   "y": 3,
+   "z": -4,
+   "name": "Wood_Hardwood_Planks",
+   "rotation": 2
+  },
+  {
+   "x": 15,
+   "y": 3,
+   "z": 4,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 16,
+   "y": 3,
+   "z": -4,
+   "name": "Wood_Hardwood_Planks",
+   "rotation": 2
+  },
+  {
+   "x": 16,
+   "y": 3,
+   "z": 4,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 17,
+   "y": 3,
+   "z": -4,
+   "name": "Wood_Hardwood_Planks",
+   "rotation": 2
+  },
+  {
+   "x": 17,
+   "y": 3,
+   "z": 4,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 18,
+   "y": 3,
+   "z": -4,
+   "name": "Wood_Hardwood_Decorative",
+   "rotation": 2
+  },
+  {
+   "x": 18,
+   "y": 3,
+   "z": -3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 18,
+   "y": 3,
+   "z": -2,
+   "name": "Metal_Bronze_Smooth"
+  },
+  {
+   "x": 18,
+   "y": 3,
+   "z": -1,
+   "name": "Metal_Bronze_Smooth"
+  },
+  {
+   "x": 18,
+   "y": 3,
+   "z": 0,
+   "name": "Metal_Bronze_Smooth"
+  },
+  {
+   "x": 18,
+   "y": 3,
+   "z": 1,
+   "name": "Metal_Bronze_Smooth"
+  },
+  {
+   "x": 18,
+   "y": 3,
+   "z": 2,
+   "name": "Metal_Bronze_Smooth"
+  },
+  {
+   "x": 18,
+   "y": 3,
+   "z": 3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 18,
+   "y": 3,
+   "z": 4,
+   "name": "Wood_Hardwood_Decorative"
+  },
+  {
+   "x": 19,
+   "y": 3,
+   "z": -2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 19,
+   "y": 3,
+   "z": -1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 19,
+   "y": 3,
+   "z": 0,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 19,
+   "y": 3,
+   "z": 1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 19,
+   "y": 3,
+   "z": 2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 20,
+   "y": 3,
+   "z": -2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 20,
+   "y": 3,
+   "z": -1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 20,
+   "y": 3,
+   "z": 0,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 20,
+   "y": 3,
+   "z": 1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 20,
+   "y": 3,
+   "z": 2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 21,
+   "y": 3,
+   "z": -2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 21,
+   "y": 3,
+   "z": -1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 21,
+   "y": 3,
+   "z": 0,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 21,
+   "y": 3,
+   "z": 1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 21,
+   "y": 3,
+   "z": 2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 22,
+   "y": 3,
+   "z": -2,
+   "name": "Metal_Bronze_Smooth"
+  },
+  {
+   "x": 22,
+   "y": 3,
+   "z": -1,
+   "name": "Metal_Bronze_Smooth"
+  },
+  {
+   "x": 22,
+   "y": 3,
+   "z": 0,
+   "name": "Metal_Bronze_Smooth"
+  },
+  {
+   "x": 22,
+   "y": 3,
+   "z": 1,
+   "name": "Metal_Bronze_Smooth"
+  },
+  {
+   "x": 22,
+   "y": 3,
+   "z": 2,
+   "name": "Metal_Bronze_Smooth"
+  },
+  {
+   "x": 23,
+   "y": 3,
+   "z": -2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 23,
+   "y": 3,
+   "z": -1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 23,
+   "y": 3,
+   "z": 0,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 23,
+   "y": 3,
+   "z": 1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 23,
+   "y": 3,
+   "z": 2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 24,
+   "y": 3,
+   "z": -2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 24,
+   "y": 3,
+   "z": -1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 24,
+   "y": 3,
+   "z": 0,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 24,
+   "y": 3,
+   "z": 1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 24,
+   "y": 3,
+   "z": 2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 25,
+   "y": 3,
+   "z": -2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 25,
+   "y": 3,
+   "z": -1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 25,
+   "y": 3,
+   "z": 0,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 25,
+   "y": 3,
+   "z": 1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 25,
+   "y": 3,
+   "z": 2,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 26,
+   "y": 3,
+   "z": -2,
+   "name": "Metal_Bronze_Smooth"
+  },
+  {
+   "x": 26,
+   "y": 3,
+   "z": -1,
+   "name": "Metal_Bronze_Smooth"
+  },
+  {
+   "x": 26,
+   "y": 3,
+   "z": 0,
+   "name": "Metal_Bronze_Smooth"
+  },
+  {
+   "x": 26,
+   "y": 3,
+   "z": 1,
+   "name": "Metal_Bronze_Smooth"
+  },
+  {
+   "x": 26,
+   "y": 3,
+   "z": 2,
+   "name": "Metal_Bronze_Smooth"
+  },
+  {
+   "x": 27,
+   "y": 3,
+   "z": -2,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 27,
+   "y": 3,
+   "z": -1,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 27,
+   "y": 3,
+   "z": 0,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 27,
+   "y": 3,
+   "z": 1,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 27,
+   "y": 3,
+   "z": 2,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 28,
+   "y": 3,
+   "z": -2,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 28,
+   "y": 3,
+   "z": -1,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 28,
+   "y": 3,
+   "z": 0,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 28,
+   "y": 3,
+   "z": 1,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 28,
+   "y": 3,
+   "z": 2,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 29,
+   "y": 3,
+   "z": -2,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 29,
+   "y": 3,
+   "z": -1,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 29,
+   "y": 3,
+   "z": 0,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 29,
+   "y": 3,
+   "z": 1,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 29,
+   "y": 3,
+   "z": 2,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 30,
+   "y": 3,
+   "z": -2,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 30,
+   "y": 3,
+   "z": -1,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 30,
+   "y": 3,
+   "z": 0,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 30,
+   "y": 3,
+   "z": 1,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 30,
+   "y": 3,
+   "z": 2,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 31,
+   "y": 3,
+   "z": -2,
+   "name": "Metal_Bronze_Smooth"
+  },
+  {
+   "x": 31,
+   "y": 3,
+   "z": -1,
+   "name": "Metal_Iron_Smooth"
+  },
+  {
+   "x": 31,
+   "y": 3,
+   "z": 0,
+   "name": "Metal_Iron_Smooth"
+  },
+  {
+   "x": 31,
+   "y": 3,
+   "z": 1,
+   "name": "Metal_Iron_Smooth"
+  },
+  {
+   "x": 31,
+   "y": 3,
+   "z": 2,
+   "name": "Metal_Bronze_Smooth"
+  },
+  {
+   "x": -7,
+   "y": 4,
+   "z": -5,
+   "name": "Cloth_Block_Wool_Red_Half",
+   "rotation": 10
+  },
+  {
+   "x": -7,
+   "y": 4,
+   "z": -4,
+   "name": "Wood_Beech_Branch_Long",
+   "rotation": 2
+  },
+  {
+   "x": -7,
+   "y": 4,
+   "z": 4,
+   "name": "Wood_Beech_Branch_Long",
+   "rotation": 2
+  },
+  {
+   "x": -7,
+   "y": 4,
+   "z": 5,
+   "name": "Cloth_Block_Wool_Red_Half",
+   "rotation": 10
+  },
+  {
+   "x": -6,
+   "y": 4,
+   "z": -5,
+   "name": "Cloth_Block_Wool_Red_Half",
+   "rotation": 10
+  },
+  {
+   "x": -6,
+   "y": 4,
+   "z": 5,
+   "name": "Cloth_Block_Wool_Red_Half",
+   "rotation": 10
+  },
+  {
+   "x": -4,
+   "y": 4,
+   "z": 0,
+   "name": "Deco_Lantern_Ceiling"
+  },
+  {
+   "x": -3,
+   "y": 4,
+   "z": -5,
+   "name": "Cloth_Block_Wool_Red_Half",
+   "rotation": 10
+  },
+  {
+   "x": -3,
+   "y": 4,
+   "z": 5,
+   "name": "Cloth_Block_Wool_Red_Half",
+   "rotation": 10
+  },
+  {
+   "x": -2,
+   "y": 4,
+   "z": -5,
+   "name": "Cloth_Block_Wool_Red_Half",
+   "rotation": 10
+  },
+  {
+   "x": -2,
+   "y": 4,
+   "z": 5,
+   "name": "Cloth_Block_Wool_Red_Half",
+   "rotation": 10
+  },
+  {
+   "x": 0,
+   "y": 4,
+   "z": -4,
+   "name": "Wood_Beech_Branch_Long",
+   "rotation": 2
+  },
+  {
+   "x": 0,
+   "y": 4,
+   "z": 4,
+   "name": "Wood_Beech_Branch_Long",
+   "rotation": 2
+  },
+  {
+   "x": 1,
+   "y": 4,
+   "z": -5,
+   "name": "Cloth_Block_Wool_Red_Half",
+   "rotation": 10
+  },
+  {
+   "x": 1,
+   "y": 4,
+   "z": 5,
+   "name": "Cloth_Block_Wool_Red_Half",
+   "rotation": 10
+  },
+  {
+   "x": 2,
+   "y": 4,
+   "z": -5,
+   "name": "Cloth_Block_Wool_Red_Half",
+   "rotation": 10
+  },
+  {
+   "x": 2,
+   "y": 4,
+   "z": 5,
+   "name": "Cloth_Block_Wool_Red_Half",
+   "rotation": 10
+  },
+  {
+   "x": 4,
+   "y": 4,
+   "z": 0,
+   "name": "Deco_Lantern_Ceiling"
+  },
+  {
+   "x": 5,
+   "y": 4,
+   "z": -5,
+   "name": "Cloth_Block_Wool_Red_Half",
+   "rotation": 10
+  },
+  {
+   "x": 5,
+   "y": 4,
+   "z": 5,
+   "name": "Cloth_Block_Wool_Red_Half",
+   "rotation": 10
+  },
+  {
+   "x": 6,
+   "y": 4,
+   "z": -5,
+   "name": "Cloth_Block_Wool_Red_Half",
+   "rotation": 10
+  },
+  {
+   "x": 6,
+   "y": 4,
+   "z": 5,
+   "name": "Cloth_Block_Wool_Red_Half",
+   "rotation": 10
+  },
+  {
+   "x": 7,
+   "y": 4,
+   "z": -4,
+   "name": "Wood_Beech_Branch_Long",
+   "rotation": 2
+  },
+  {
+   "x": 7,
+   "y": 4,
+   "z": 4,
+   "name": "Wood_Beech_Branch_Long",
+   "rotation": 2
+  },
+  {
+   "x": 10,
+   "y": 4,
+   "z": -5,
+   "name": "Metal_Bronze_Smooth_Half",
+   "rotation": 8
+  },
+  {
+   "x": 10,
+   "y": 4,
+   "z": 5,
+   "name": "Metal_Bronze_Smooth_Half",
+   "rotation": 8
+  },
+  {
+   "x": 11,
+   "y": 4,
+   "z": -5,
+   "name": "Metal_Orbis_Iron_Half",
+   "rotation": 8
+  },
+  {
+   "x": 11,
+   "y": 4,
+   "z": -4,
+   "name": "Wood_Hardwood_Decorative",
+   "rotation": 2
+  },
+  {
+   "x": 11,
+   "y": 4,
+   "z": -3,
+   "name": "Wood_Hardwood_Decorative"
+  },
+  {
+   "x": 11,
+   "y": 4,
+   "z": -2,
+   "name": "Wood_Hardwood_Decorative"
+  },
+  {
+   "x": 11,
+   "y": 4,
+   "z": -1,
+   "name": "Wood_Hardwood_Decorative"
+  },
+  {
+   "x": 11,
+   "y": 4,
+   "z": 0,
+   "name": "Wood_Hardwood_Decorative"
+  },
+  {
+   "x": 11,
+   "y": 4,
+   "z": 1,
+   "name": "Wood_Hardwood_Decorative"
+  },
+  {
+   "x": 11,
+   "y": 4,
+   "z": 2,
+   "name": "Wood_Hardwood_Decorative"
+  },
+  {
+   "x": 11,
+   "y": 4,
+   "z": 3,
+   "name": "Wood_Hardwood_Decorative"
+  },
+  {
+   "x": 11,
+   "y": 4,
+   "z": 4,
+   "name": "Wood_Hardwood_Decorative"
+  },
+  {
+   "x": 11,
+   "y": 4,
+   "z": 5,
+   "name": "Metal_Orbis_Iron_Half",
+   "rotation": 8
+  },
+  {
+   "x": 12,
+   "y": 4,
+   "z": -5,
+   "name": "Metal_Orbis_Iron_Half",
+   "rotation": 8
+  },
+  {
+   "x": 12,
+   "y": 4,
+   "z": -4,
+   "name": "Wood_Hardwood_Decorative",
+   "rotation": 2
+  },
+  {
+   "x": 12,
+   "y": 4,
+   "z": -3,
+   "name": "Wood_Darkwood_Stairs",
+   "rotation": 1
+  },
+  {
+   "x": 12,
+   "y": 4,
+   "z": -2,
+   "name": "Wood_Darkwood_Stairs",
+   "rotation": 10
+  },
+  {
+   "x": 12,
+   "y": 4,
+   "z": 4,
+   "name": "Wood_Hardwood_Decorative"
+  },
+  {
+   "x": 12,
+   "y": 4,
+   "z": 5,
+   "name": "Metal_Orbis_Iron_Half",
+   "rotation": 8
+  },
+  {
+   "x": 13,
+   "y": 4,
+   "z": -5,
+   "name": "Metal_Orbis_Iron_Half",
+   "rotation": 8
+  },
+  {
+   "x": 13,
+   "y": 4,
+   "z": -4,
+   "name": "Wood_Hardwood_Decorative",
+   "rotation": 2
+  },
+  {
+   "x": 13,
+   "y": 4,
+   "z": 4,
+   "name": "Wood_Hardwood_Decorative"
+  },
+  {
+   "x": 13,
+   "y": 4,
+   "z": 5,
+   "name": "Metal_Orbis_Iron_Half",
+   "rotation": 8
+  },
+  {
+   "x": 14,
+   "y": 4,
+   "z": -5,
+   "name": "Metal_Orbis_Iron_Half",
+   "rotation": 8
+  },
+  {
+   "x": 14,
+   "y": 4,
+   "z": -4,
+   "name": "Wood_Hardwood_Decorative",
+   "rotation": 2
+  },
+  {
+   "x": 14,
+   "y": 4,
+   "z": 4,
+   "name": "Wood_Hardwood_Decorative"
+  },
+  {
+   "x": 14,
+   "y": 4,
+   "z": 5,
+   "name": "Metal_Orbis_Iron_Half",
+   "rotation": 8
+  },
+  {
+   "x": 15,
+   "y": 4,
+   "z": -5,
+   "name": "Metal_Orbis_Iron_Half",
+   "rotation": 8
+  },
+  {
+   "x": 15,
+   "y": 4,
+   "z": -4,
+   "name": "Wood_Hardwood_Decorative",
+   "rotation": 2
+  },
+  {
+   "x": 15,
+   "y": 4,
+   "z": 4,
+   "name": "Wood_Hardwood_Decorative"
+  },
+  {
+   "x": 15,
+   "y": 4,
+   "z": 5,
+   "name": "Metal_Orbis_Iron_Half",
+   "rotation": 8
+  },
+  {
+   "x": 16,
+   "y": 4,
+   "z": -5,
+   "name": "Metal_Orbis_Iron_Half",
+   "rotation": 8
+  },
+  {
+   "x": 16,
+   "y": 4,
+   "z": -4,
+   "name": "Wood_Hardwood_Decorative",
+   "rotation": 2
+  },
+  {
+   "x": 16,
+   "y": 4,
+   "z": 4,
+   "name": "Wood_Hardwood_Decorative"
+  },
+  {
+   "x": 16,
+   "y": 4,
+   "z": 5,
+   "name": "Metal_Orbis_Iron_Half",
+   "rotation": 8
+  },
+  {
+   "x": 17,
+   "y": 4,
+   "z": -5,
+   "name": "Metal_Orbis_Iron_Half",
+   "rotation": 8
+  },
+  {
+   "x": 17,
+   "y": 4,
+   "z": -4,
+   "name": "Wood_Hardwood_Decorative",
+   "rotation": 2
+  },
+  {
+   "x": 17,
+   "y": 4,
+   "z": 4,
+   "name": "Wood_Hardwood_Decorative"
+  },
+  {
+   "x": 17,
+   "y": 4,
+   "z": 5,
+   "name": "Metal_Orbis_Iron_Half",
+   "rotation": 8
+  },
+  {
+   "x": 18,
+   "y": 4,
+   "z": -5,
+   "name": "Metal_Orbis_Iron_Half",
+   "rotation": 8
+  },
+  {
+   "x": 18,
+   "y": 4,
+   "z": -4,
+   "name": "Wood_Hardwood_Decorative",
+   "rotation": 2
+  },
+  {
+   "x": 18,
+   "y": 4,
+   "z": -3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 18,
+   "y": 4,
+   "z": -2,
+   "name": "Metal_Bronze_Roof",
+   "rotation": 2
+  },
+  {
+   "x": 18,
+   "y": 4,
+   "z": -1,
+   "name": "Metal_Bronze_Smooth"
+  },
+  {
+   "x": 18,
+   "y": 4,
+   "z": 0,
+   "name": "Metal_Bronze_Smooth"
+  },
+  {
+   "x": 18,
+   "y": 4,
+   "z": 1,
+   "name": "Metal_Bronze_Smooth"
+  },
+  {
+   "x": 18,
+   "y": 4,
+   "z": 2,
+   "name": "Metal_Bronze_Roof"
+  },
+  {
+   "x": 18,
+   "y": 4,
+   "z": 3,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 18,
+   "y": 4,
+   "z": 4,
+   "name": "Wood_Hardwood_Decorative"
+  },
+  {
+   "x": 18,
+   "y": 4,
+   "z": 5,
+   "name": "Metal_Orbis_Iron_Half",
+   "rotation": 8
+  },
+  {
+   "x": 19,
+   "y": 4,
+   "z": -5,
+   "name": "Metal_Bronze_Smooth_Half",
+   "rotation": 8
+  },
+  {
+   "x": 19,
+   "y": 4,
+   "z": -2,
+   "name": "Metal_Iron_Roof",
+   "rotation": 2
+  },
+  {
+   "x": 19,
+   "y": 4,
+   "z": -1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 19,
+   "y": 4,
+   "z": 0,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 19,
+   "y": 4,
+   "z": 1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 19,
+   "y": 4,
+   "z": 2,
+   "name": "Metal_Iron_Roof"
+  },
+  {
+   "x": 19,
+   "y": 4,
+   "z": 5,
+   "name": "Metal_Bronze_Smooth_Half",
+   "rotation": 8
+  },
+  {
+   "x": 20,
+   "y": 4,
+   "z": -2,
+   "name": "Metal_Iron_Roof",
+   "rotation": 2
+  },
+  {
+   "x": 20,
+   "y": 4,
+   "z": -1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 20,
+   "y": 4,
+   "z": 0,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 20,
+   "y": 4,
+   "z": 1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 20,
+   "y": 4,
+   "z": 2,
+   "name": "Metal_Iron_Roof"
+  },
+  {
+   "x": 21,
+   "y": 4,
+   "z": -2,
+   "name": "Metal_Iron_Roof",
+   "rotation": 2
+  },
+  {
+   "x": 21,
+   "y": 4,
+   "z": -1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 21,
+   "y": 4,
+   "z": 0,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 21,
+   "y": 4,
+   "z": 1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 21,
+   "y": 4,
+   "z": 2,
+   "name": "Metal_Iron_Roof"
+  },
+  {
+   "x": 22,
+   "y": 4,
+   "z": -2,
+   "name": "Metal_Bronze_Roof",
+   "rotation": 2
+  },
+  {
+   "x": 22,
+   "y": 4,
+   "z": -1,
+   "name": "Metal_Bronze_Smooth"
+  },
+  {
+   "x": 22,
+   "y": 4,
+   "z": 0,
+   "name": "Metal_Bronze_Smooth"
+  },
+  {
+   "x": 22,
+   "y": 4,
+   "z": 1,
+   "name": "Metal_Bronze_Smooth"
+  },
+  {
+   "x": 22,
+   "y": 4,
+   "z": 2,
+   "name": "Metal_Bronze_Roof"
+  },
+  {
+   "x": 23,
+   "y": 4,
+   "z": -2,
+   "name": "Metal_Iron_Roof",
+   "rotation": 2
+  },
+  {
+   "x": 23,
+   "y": 4,
+   "z": -1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 23,
+   "y": 4,
+   "z": 0,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 23,
+   "y": 4,
+   "z": 1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 23,
+   "y": 4,
+   "z": 2,
+   "name": "Metal_Iron_Roof"
+  },
+  {
+   "x": 24,
+   "y": 4,
+   "z": -2,
+   "name": "Metal_Iron_Roof",
+   "rotation": 2
+  },
+  {
+   "x": 24,
+   "y": 4,
+   "z": -1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 24,
+   "y": 4,
+   "z": 0,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 24,
+   "y": 4,
+   "z": 1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 24,
+   "y": 4,
+   "z": 2,
+   "name": "Metal_Iron_Roof"
+  },
+  {
+   "x": 25,
+   "y": 4,
+   "z": -2,
+   "name": "Metal_Iron_Roof",
+   "rotation": 2
+  },
+  {
+   "x": 25,
+   "y": 4,
+   "z": -1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 25,
+   "y": 4,
+   "z": 0,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 25,
+   "y": 4,
+   "z": 1,
+   "name": "Metal_Iron"
+  },
+  {
+   "x": 25,
+   "y": 4,
+   "z": 2,
+   "name": "Metal_Iron_Roof"
+  },
+  {
+   "x": 26,
+   "y": 4,
+   "z": -2,
+   "name": "Metal_Bronze_Roof",
+   "rotation": 2
+  },
+  {
+   "x": 26,
+   "y": 4,
+   "z": -1,
+   "name": "Metal_Bronze_Smooth"
+  },
+  {
+   "x": 26,
+   "y": 4,
+   "z": 0,
+   "name": "Metal_Bronze_Smooth"
+  },
+  {
+   "x": 26,
+   "y": 4,
+   "z": 1,
+   "name": "Metal_Bronze_Smooth"
+  },
+  {
+   "x": 26,
+   "y": 4,
+   "z": 2,
+   "name": "Metal_Bronze_Roof"
+  },
+  {
+   "x": 27,
+   "y": 4,
+   "z": -2,
+   "name": "Metal_Orbis_Iron_Roof",
+   "rotation": 2
+  },
+  {
+   "x": 27,
+   "y": 4,
+   "z": -1,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 27,
+   "y": 4,
+   "z": 0,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 27,
+   "y": 4,
+   "z": 1,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 27,
+   "y": 4,
+   "z": 2,
+   "name": "Metal_Orbis_Iron_Roof"
+  },
+  {
+   "x": 28,
+   "y": 4,
+   "z": -2,
+   "name": "Metal_Orbis_Iron_Roof",
+   "rotation": 2
+  },
+  {
+   "x": 28,
+   "y": 4,
+   "z": -1,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 28,
+   "y": 4,
+   "z": 0,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 28,
+   "y": 4,
+   "z": 1,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 28,
+   "y": 4,
+   "z": 2,
+   "name": "Metal_Orbis_Iron_Roof"
+  },
+  {
+   "x": 29,
+   "y": 4,
+   "z": -2,
+   "name": "Metal_Orbis_Iron_Roof",
+   "rotation": 2
+  },
+  {
+   "x": 29,
+   "y": 4,
+   "z": -1,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 29,
+   "y": 4,
+   "z": 0,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 29,
+   "y": 4,
+   "z": 1,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 29,
+   "y": 4,
+   "z": 2,
+   "name": "Metal_Orbis_Iron_Roof"
+  },
+  {
+   "x": 30,
+   "y": 4,
+   "z": -2,
+   "name": "Metal_Orbis_Iron_Roof",
+   "rotation": 2
+  },
+  {
+   "x": 30,
+   "y": 4,
+   "z": -1,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 30,
+   "y": 4,
+   "z": 0,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 30,
+   "y": 4,
+   "z": 1,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 30,
+   "y": 4,
+   "z": 2,
+   "name": "Metal_Orbis_Iron_Roof"
+  },
+  {
+   "x": 31,
+   "y": 4,
+   "z": -2,
+   "name": "Metal_Bronze_Roof",
+   "rotation": 2
+  },
+  {
+   "x": 31,
+   "y": 4,
+   "z": -1,
+   "name": "Metal_Bronze_Smooth"
+  },
+  {
+   "x": 31,
+   "y": 4,
+   "z": 0,
+   "name": "Metal_Bronze_Smooth"
+  },
+  {
+   "x": 31,
+   "y": 4,
+   "z": 1,
+   "name": "Metal_Bronze_Smooth"
+  },
+  {
+   "x": 31,
+   "y": 4,
+   "z": 2,
+   "name": "Metal_Bronze_Roof"
+  },
+  {
+   "x": -7,
+   "y": 5,
+   "z": -5,
+   "name": "Cloth_Block_Wool_Red_Half",
+   "rotation": 2
+  },
+  {
+   "x": -7,
+   "y": 5,
+   "z": -4,
+   "name": "Cloth_Block_Wool_Red_Half",
+   "rotation": 2
+  },
+  {
+   "x": -7,
+   "y": 5,
+   "z": -3,
+   "name": "Cloth_Block_Wool_Red",
+   "rotation": 2
+  },
+  {
+   "x": -7,
+   "y": 5,
+   "z": -2,
+   "name": "Cloth_Block_Wool_Red",
+   "rotation": 2
+  },
+  {
+   "x": -7,
+   "y": 5,
+   "z": -1,
+   "name": "Cloth_Block_Wool_Red",
+   "rotation": 2
+  },
+  {
+   "x": -7,
+   "y": 5,
+   "z": 0,
+   "name": "Cloth_Block_Wool_Red",
+   "rotation": 2
+  },
+  {
+   "x": -7,
+   "y": 5,
+   "z": 1,
+   "name": "Cloth_Block_Wool_Red",
+   "rotation": 2
+  },
+  {
+   "x": -7,
+   "y": 5,
+   "z": 2,
+   "name": "Cloth_Block_Wool_Red",
+   "rotation": 2
+  },
+  {
+   "x": -7,
+   "y": 5,
+   "z": 3,
+   "name": "Cloth_Block_Wool_Red",
+   "rotation": 2
+  },
+  {
+   "x": -7,
+   "y": 5,
+   "z": 4,
+   "name": "Cloth_Block_Wool_Red_Half",
+   "rotation": 2
+  },
+  {
+   "x": -7,
+   "y": 5,
+   "z": 5,
+   "name": "Cloth_Block_Wool_Red_Half",
+   "rotation": 2
+  },
+  {
+   "x": -6,
+   "y": 5,
+   "z": -5,
+   "name": "Cloth_Block_Wool_Red_Half",
+   "rotation": 2
+  },
+  {
+   "x": -6,
+   "y": 5,
+   "z": -4,
+   "name": "Cloth_Block_Wool_Red_Half",
+   "rotation": 2
+  },
+  {
+   "x": -6,
+   "y": 5,
+   "z": -3,
+   "name": "Cloth_Block_Wool_Red",
+   "rotation": 2
+  },
+  {
+   "x": -6,
+   "y": 5,
+   "z": -2,
+   "name": "Cloth_Block_Wool_Red",
+   "rotation": 2
+  },
+  {
+   "x": -6,
+   "y": 5,
+   "z": -1,
+   "name": "Cloth_Block_Wool_Red",
+   "rotation": 2
+  },
+  {
+   "x": -6,
+   "y": 5,
+   "z": 0,
+   "name": "Cloth_Block_Wool_Red",
+   "rotation": 2
+  },
+  {
+   "x": -6,
+   "y": 5,
+   "z": 1,
+   "name": "Cloth_Block_Wool_Red",
+   "rotation": 2
+  },
+  {
+   "x": -6,
+   "y": 5,
+   "z": 2,
+   "name": "Cloth_Block_Wool_Red",
+   "rotation": 2
+  },
+  {
+   "x": -6,
+   "y": 5,
+   "z": 3,
+   "name": "Cloth_Block_Wool_Red",
+   "rotation": 2
+  },
+  {
+   "x": -6,
+   "y": 5,
+   "z": 4,
+   "name": "Cloth_Block_Wool_Red_Half",
+   "rotation": 2
+  },
+  {
+   "x": -6,
+   "y": 5,
+   "z": 5,
+   "name": "Cloth_Block_Wool_Red_Half",
+   "rotation": 2
+  },
+  {
+   "x": -5,
+   "y": 5,
+   "z": -5,
+   "name": "Cloth_Block_Wool_White_Half",
+   "rotation": 2
+  },
+  {
+   "x": -5,
+   "y": 5,
+   "z": -4,
+   "name": "Cloth_Block_Wool_White_Half",
+   "rotation": 2
+  },
+  {
+   "x": -5,
+   "y": 5,
+   "z": -3,
+   "name": "Cloth_Block_Wool_White",
+   "rotation": 2
+  },
+  {
+   "x": -5,
+   "y": 5,
+   "z": -2,
+   "name": "Cloth_Block_Wool_White",
+   "rotation": 2
+  },
+  {
+   "x": -5,
+   "y": 5,
+   "z": -1,
+   "name": "Cloth_Block_Wool_White",
+   "rotation": 2
+  },
+  {
+   "x": -5,
+   "y": 5,
+   "z": 0,
+   "name": "Cloth_Block_Wool_White",
+   "rotation": 2
+  },
+  {
+   "x": -5,
+   "y": 5,
+   "z": 1,
+   "name": "Cloth_Block_Wool_White",
+   "rotation": 2
+  },
+  {
+   "x": -5,
+   "y": 5,
+   "z": 2,
+   "name": "Cloth_Block_Wool_White",
+   "rotation": 2
+  },
+  {
+   "x": -5,
+   "y": 5,
+   "z": 3,
+   "name": "Cloth_Block_Wool_White",
+   "rotation": 2
+  },
+  {
+   "x": -5,
+   "y": 5,
+   "z": 4,
+   "name": "Cloth_Block_Wool_White_Half",
+   "rotation": 2
+  },
+  {
+   "x": -5,
+   "y": 5,
+   "z": 5,
+   "name": "Cloth_Block_Wool_White_Half",
+   "rotation": 2
+  },
+  {
+   "x": -4,
+   "y": 5,
+   "z": -5,
+   "name": "Cloth_Block_Wool_White_Half",
+   "rotation": 2
+  },
+  {
+   "x": -4,
+   "y": 5,
+   "z": -4,
+   "name": "Cloth_Block_Wool_White_Half",
+   "rotation": 2
+  },
+  {
+   "x": -4,
+   "y": 5,
+   "z": -3,
+   "name": "Cloth_Block_Wool_White",
+   "rotation": 2
+  },
+  {
+   "x": -4,
+   "y": 5,
+   "z": -2,
+   "name": "Cloth_Block_Wool_White",
+   "rotation": 2
+  },
+  {
+   "x": -4,
+   "y": 5,
+   "z": -1,
+   "name": "Cloth_Block_Wool_White",
+   "rotation": 2
+  },
+  {
+   "x": -4,
+   "y": 5,
+   "z": 0,
+   "name": "Cloth_Block_Wool_White",
+   "rotation": 2
+  },
+  {
+   "x": -4,
+   "y": 5,
+   "z": 1,
+   "name": "Cloth_Block_Wool_White",
+   "rotation": 2
+  },
+  {
+   "x": -4,
+   "y": 5,
+   "z": 2,
+   "name": "Cloth_Block_Wool_White",
+   "rotation": 2
+  },
+  {
+   "x": -4,
+   "y": 5,
+   "z": 3,
+   "name": "Cloth_Block_Wool_White",
+   "rotation": 2
+  },
+  {
+   "x": -4,
+   "y": 5,
+   "z": 4,
+   "name": "Cloth_Block_Wool_White_Half",
+   "rotation": 2
+  },
+  {
+   "x": -4,
+   "y": 5,
+   "z": 5,
+   "name": "Cloth_Block_Wool_White_Half",
+   "rotation": 2
+  },
+  {
+   "x": -3,
+   "y": 5,
+   "z": -5,
+   "name": "Cloth_Block_Wool_Red_Half",
+   "rotation": 2
+  },
+  {
+   "x": -3,
+   "y": 5,
+   "z": -4,
+   "name": "Cloth_Block_Wool_Red_Half",
+   "rotation": 2
+  },
+  {
+   "x": -3,
+   "y": 5,
+   "z": -3,
+   "name": "Cloth_Block_Wool_Red",
+   "rotation": 2
+  },
+  {
+   "x": -3,
+   "y": 5,
+   "z": -2,
+   "name": "Cloth_Block_Wool_Red",
+   "rotation": 2
+  },
+  {
+   "x": -3,
+   "y": 5,
+   "z": -1,
+   "name": "Cloth_Block_Wool_Red",
+   "rotation": 2
+  },
+  {
+   "x": -3,
+   "y": 5,
+   "z": 0,
+   "name": "Cloth_Block_Wool_Red",
+   "rotation": 2
+  },
+  {
+   "x": -3,
+   "y": 5,
+   "z": 1,
+   "name": "Cloth_Block_Wool_Red",
+   "rotation": 2
+  },
+  {
+   "x": -3,
+   "y": 5,
+   "z": 2,
+   "name": "Cloth_Block_Wool_Red",
+   "rotation": 2
+  },
+  {
+   "x": -3,
+   "y": 5,
+   "z": 3,
+   "name": "Cloth_Block_Wool_Red",
+   "rotation": 2
+  },
+  {
+   "x": -3,
+   "y": 5,
+   "z": 4,
+   "name": "Cloth_Block_Wool_Red_Half",
+   "rotation": 2
+  },
+  {
+   "x": -3,
+   "y": 5,
+   "z": 5,
+   "name": "Cloth_Block_Wool_Red_Half",
+   "rotation": 2
+  },
+  {
+   "x": -2,
+   "y": 5,
+   "z": -5,
+   "name": "Cloth_Block_Wool_Red_Half",
+   "rotation": 2
+  },
+  {
+   "x": -2,
+   "y": 5,
+   "z": -4,
+   "name": "Cloth_Block_Wool_Red_Half",
+   "rotation": 2
+  },
+  {
+   "x": -2,
+   "y": 5,
+   "z": -3,
+   "name": "Cloth_Block_Wool_Red",
+   "rotation": 2
+  },
+  {
+   "x": -2,
+   "y": 5,
+   "z": -2,
+   "name": "Cloth_Block_Wool_Red",
+   "rotation": 2
+  },
+  {
+   "x": -2,
+   "y": 5,
+   "z": -1,
+   "name": "Cloth_Block_Wool_Red",
+   "rotation": 2
+  },
+  {
+   "x": -2,
+   "y": 5,
+   "z": 0,
+   "name": "Cloth_Block_Wool_Red",
+   "rotation": 2
+  },
+  {
+   "x": -2,
+   "y": 5,
+   "z": 1,
+   "name": "Cloth_Block_Wool_Red",
+   "rotation": 2
+  },
+  {
+   "x": -2,
+   "y": 5,
+   "z": 2,
+   "name": "Cloth_Block_Wool_Red",
+   "rotation": 2
+  },
+  {
+   "x": -2,
+   "y": 5,
+   "z": 3,
+   "name": "Cloth_Block_Wool_Red",
+   "rotation": 2
+  },
+  {
+   "x": -2,
+   "y": 5,
+   "z": 4,
+   "name": "Cloth_Block_Wool_Red_Half",
+   "rotation": 2
+  },
+  {
+   "x": -2,
+   "y": 5,
+   "z": 5,
+   "name": "Cloth_Block_Wool_Red_Half",
+   "rotation": 2
+  },
+  {
+   "x": -1,
+   "y": 5,
+   "z": -5,
+   "name": "Cloth_Block_Wool_White_Half",
+   "rotation": 2
+  },
+  {
+   "x": -1,
+   "y": 5,
+   "z": -4,
+   "name": "Cloth_Block_Wool_White_Half",
+   "rotation": 2
+  },
+  {
+   "x": -1,
+   "y": 5,
+   "z": -3,
+   "name": "Cloth_Block_Wool_White",
+   "rotation": 2
+  },
+  {
+   "x": -1,
+   "y": 5,
+   "z": -2,
+   "name": "Cloth_Block_Wool_White",
+   "rotation": 2
+  },
+  {
+   "x": -1,
+   "y": 5,
+   "z": -1,
+   "name": "Cloth_Block_Wool_White",
+   "rotation": 2
+  },
+  {
+   "x": -1,
+   "y": 5,
+   "z": 0,
+   "name": "Cloth_Block_Wool_White",
+   "rotation": 2
+  },
+  {
+   "x": -1,
+   "y": 5,
+   "z": 1,
+   "name": "Cloth_Block_Wool_White",
+   "rotation": 2
+  },
+  {
+   "x": -1,
+   "y": 5,
+   "z": 2,
+   "name": "Cloth_Block_Wool_White",
+   "rotation": 2
+  },
+  {
+   "x": -1,
+   "y": 5,
+   "z": 3,
+   "name": "Cloth_Block_Wool_White",
+   "rotation": 2
+  },
+  {
+   "x": -1,
+   "y": 5,
+   "z": 4,
+   "name": "Cloth_Block_Wool_White_Half",
+   "rotation": 2
+  },
+  {
+   "x": -1,
+   "y": 5,
+   "z": 5,
+   "name": "Cloth_Block_Wool_White_Half",
+   "rotation": 2
+  },
+  {
+   "x": 0,
+   "y": 5,
+   "z": -5,
+   "name": "Cloth_Block_Wool_White_Half",
+   "rotation": 2
+  },
+  {
+   "x": 0,
+   "y": 5,
+   "z": -4,
+   "name": "Cloth_Block_Wool_White_Half",
+   "rotation": 2
+  },
+  {
+   "x": 0,
+   "y": 5,
+   "z": -3,
+   "name": "Cloth_Block_Wool_White",
+   "rotation": 2
+  },
+  {
+   "x": 0,
+   "y": 5,
+   "z": -2,
+   "name": "Cloth_Block_Wool_White",
+   "rotation": 2
+  },
+  {
+   "x": 0,
+   "y": 5,
+   "z": -1,
+   "name": "Cloth_Block_Wool_White",
+   "rotation": 2
+  },
+  {
+   "x": 0,
+   "y": 5,
+   "z": 0,
+   "name": "Cloth_Block_Wool_White",
+   "rotation": 2
+  },
+  {
+   "x": 0,
+   "y": 5,
+   "z": 1,
+   "name": "Cloth_Block_Wool_White",
+   "rotation": 2
+  },
+  {
+   "x": 0,
+   "y": 5,
+   "z": 2,
+   "name": "Cloth_Block_Wool_White",
+   "rotation": 2
+  },
+  {
+   "x": 0,
+   "y": 5,
+   "z": 3,
+   "name": "Cloth_Block_Wool_White",
+   "rotation": 2
+  },
+  {
+   "x": 0,
+   "y": 5,
+   "z": 4,
+   "name": "Cloth_Block_Wool_White_Half",
+   "rotation": 2
+  },
+  {
+   "x": 0,
+   "y": 5,
+   "z": 5,
+   "name": "Cloth_Block_Wool_White_Half",
+   "rotation": 2
+  },
+  {
+   "x": 1,
+   "y": 5,
+   "z": -5,
+   "name": "Cloth_Block_Wool_Red_Half",
+   "rotation": 2
+  },
+  {
+   "x": 1,
+   "y": 5,
+   "z": -4,
+   "name": "Cloth_Block_Wool_Red_Half",
+   "rotation": 2
+  },
+  {
+   "x": 1,
+   "y": 5,
+   "z": -3,
+   "name": "Cloth_Block_Wool_Red",
+   "rotation": 2
+  },
+  {
+   "x": 1,
+   "y": 5,
+   "z": -2,
+   "name": "Cloth_Block_Wool_Red",
+   "rotation": 2
+  },
+  {
+   "x": 1,
+   "y": 5,
+   "z": -1,
+   "name": "Cloth_Block_Wool_Red",
+   "rotation": 2
+  },
+  {
+   "x": 1,
+   "y": 5,
+   "z": 0,
+   "name": "Cloth_Block_Wool_Red",
+   "rotation": 2
+  },
+  {
+   "x": 1,
+   "y": 5,
+   "z": 1,
+   "name": "Cloth_Block_Wool_Red",
+   "rotation": 2
+  },
+  {
+   "x": 1,
+   "y": 5,
+   "z": 2,
+   "name": "Cloth_Block_Wool_Red",
+   "rotation": 2
+  },
+  {
+   "x": 1,
+   "y": 5,
+   "z": 3,
+   "name": "Cloth_Block_Wool_Red",
+   "rotation": 2
+  },
+  {
+   "x": 1,
+   "y": 5,
+   "z": 4,
+   "name": "Cloth_Block_Wool_Red_Half",
+   "rotation": 2
+  },
+  {
+   "x": 1,
+   "y": 5,
+   "z": 5,
+   "name": "Cloth_Block_Wool_Red_Half",
+   "rotation": 2
+  },
+  {
+   "x": 2,
+   "y": 5,
+   "z": -5,
+   "name": "Cloth_Block_Wool_Red_Half",
+   "rotation": 2
+  },
+  {
+   "x": 2,
+   "y": 5,
+   "z": -4,
+   "name": "Cloth_Block_Wool_Red_Half",
+   "rotation": 2
+  },
+  {
+   "x": 2,
+   "y": 5,
+   "z": -3,
+   "name": "Cloth_Block_Wool_Red",
+   "rotation": 2
+  },
+  {
+   "x": 2,
+   "y": 5,
+   "z": -2,
+   "name": "Cloth_Block_Wool_Red",
+   "rotation": 2
+  },
+  {
+   "x": 2,
+   "y": 5,
+   "z": -1,
+   "name": "Cloth_Block_Wool_Red",
+   "rotation": 2
+  },
+  {
+   "x": 2,
+   "y": 5,
+   "z": 0,
+   "name": "Cloth_Block_Wool_Red",
+   "rotation": 2
+  },
+  {
+   "x": 2,
+   "y": 5,
+   "z": 1,
+   "name": "Cloth_Block_Wool_Red",
+   "rotation": 2
+  },
+  {
+   "x": 2,
+   "y": 5,
+   "z": 2,
+   "name": "Cloth_Block_Wool_Red",
+   "rotation": 2
+  },
+  {
+   "x": 2,
+   "y": 5,
+   "z": 3,
+   "name": "Cloth_Block_Wool_Red",
+   "rotation": 2
+  },
+  {
+   "x": 2,
+   "y": 5,
+   "z": 4,
+   "name": "Cloth_Block_Wool_Red_Half",
+   "rotation": 2
+  },
+  {
+   "x": 2,
+   "y": 5,
+   "z": 5,
+   "name": "Cloth_Block_Wool_Red_Half",
+   "rotation": 2
+  },
+  {
+   "x": 3,
+   "y": 5,
+   "z": -5,
+   "name": "Cloth_Block_Wool_White_Half",
+   "rotation": 2
+  },
+  {
+   "x": 3,
+   "y": 5,
+   "z": -4,
+   "name": "Cloth_Block_Wool_White_Half",
+   "rotation": 2
+  },
+  {
+   "x": 3,
+   "y": 5,
+   "z": -3,
+   "name": "Cloth_Block_Wool_White",
+   "rotation": 2
+  },
+  {
+   "x": 3,
+   "y": 5,
+   "z": -2,
+   "name": "Cloth_Block_Wool_White",
+   "rotation": 2
+  },
+  {
+   "x": 3,
+   "y": 5,
+   "z": -1,
+   "name": "Cloth_Block_Wool_White",
+   "rotation": 2
+  },
+  {
+   "x": 3,
+   "y": 5,
+   "z": 0,
+   "name": "Cloth_Block_Wool_White",
+   "rotation": 2
+  },
+  {
+   "x": 3,
+   "y": 5,
+   "z": 1,
+   "name": "Cloth_Block_Wool_White",
+   "rotation": 2
+  },
+  {
+   "x": 3,
+   "y": 5,
+   "z": 2,
+   "name": "Cloth_Block_Wool_White",
+   "rotation": 2
+  },
+  {
+   "x": 3,
+   "y": 5,
+   "z": 3,
+   "name": "Cloth_Block_Wool_White",
+   "rotation": 2
+  },
+  {
+   "x": 3,
+   "y": 5,
+   "z": 4,
+   "name": "Cloth_Block_Wool_White_Half",
+   "rotation": 2
+  },
+  {
+   "x": 3,
+   "y": 5,
+   "z": 5,
+   "name": "Cloth_Block_Wool_White_Half",
+   "rotation": 2
+  },
+  {
+   "x": 4,
+   "y": 5,
+   "z": -5,
+   "name": "Cloth_Block_Wool_White_Half",
+   "rotation": 2
+  },
+  {
+   "x": 4,
+   "y": 5,
+   "z": -4,
+   "name": "Cloth_Block_Wool_White_Half",
+   "rotation": 2
+  },
+  {
+   "x": 4,
+   "y": 5,
+   "z": -3,
+   "name": "Cloth_Block_Wool_White",
+   "rotation": 2
+  },
+  {
+   "x": 4,
+   "y": 5,
+   "z": -2,
+   "name": "Cloth_Block_Wool_White",
+   "rotation": 2
+  },
+  {
+   "x": 4,
+   "y": 5,
+   "z": -1,
+   "name": "Cloth_Block_Wool_White",
+   "rotation": 2
+  },
+  {
+   "x": 4,
+   "y": 5,
+   "z": 0,
+   "name": "Cloth_Block_Wool_White",
+   "rotation": 2
+  },
+  {
+   "x": 4,
+   "y": 5,
+   "z": 1,
+   "name": "Cloth_Block_Wool_White",
+   "rotation": 2
+  },
+  {
+   "x": 4,
+   "y": 5,
+   "z": 2,
+   "name": "Cloth_Block_Wool_White",
+   "rotation": 2
+  },
+  {
+   "x": 4,
+   "y": 5,
+   "z": 3,
+   "name": "Cloth_Block_Wool_White",
+   "rotation": 2
+  },
+  {
+   "x": 4,
+   "y": 5,
+   "z": 4,
+   "name": "Cloth_Block_Wool_White_Half",
+   "rotation": 2
+  },
+  {
+   "x": 4,
+   "y": 5,
+   "z": 5,
+   "name": "Cloth_Block_Wool_White_Half",
+   "rotation": 2
+  },
+  {
+   "x": 5,
+   "y": 5,
+   "z": -5,
+   "name": "Cloth_Block_Wool_Red_Half",
+   "rotation": 2
+  },
+  {
+   "x": 5,
+   "y": 5,
+   "z": -4,
+   "name": "Cloth_Block_Wool_Red_Half",
+   "rotation": 2
+  },
+  {
+   "x": 5,
+   "y": 5,
+   "z": -3,
+   "name": "Cloth_Block_Wool_Red",
+   "rotation": 2
+  },
+  {
+   "x": 5,
+   "y": 5,
+   "z": -2,
+   "name": "Cloth_Block_Wool_Red",
+   "rotation": 2
+  },
+  {
+   "x": 5,
+   "y": 5,
+   "z": -1,
+   "name": "Cloth_Block_Wool_Red",
+   "rotation": 2
+  },
+  {
+   "x": 5,
+   "y": 5,
+   "z": 0,
+   "name": "Cloth_Block_Wool_Red",
+   "rotation": 2
+  },
+  {
+   "x": 5,
+   "y": 5,
+   "z": 1,
+   "name": "Cloth_Block_Wool_Red",
+   "rotation": 2
+  },
+  {
+   "x": 5,
+   "y": 5,
+   "z": 2,
+   "name": "Cloth_Block_Wool_Red",
+   "rotation": 2
+  },
+  {
+   "x": 5,
+   "y": 5,
+   "z": 3,
+   "name": "Cloth_Block_Wool_Red",
+   "rotation": 2
+  },
+  {
+   "x": 5,
+   "y": 5,
+   "z": 4,
+   "name": "Cloth_Block_Wool_Red_Half",
+   "rotation": 2
+  },
+  {
+   "x": 5,
+   "y": 5,
+   "z": 5,
+   "name": "Cloth_Block_Wool_Red_Half",
+   "rotation": 2
+  },
+  {
+   "x": 6,
+   "y": 5,
+   "z": -5,
+   "name": "Cloth_Block_Wool_Red_Half",
+   "rotation": 2
+  },
+  {
+   "x": 6,
+   "y": 5,
+   "z": -4,
+   "name": "Cloth_Block_Wool_Red_Half",
+   "rotation": 2
+  },
+  {
+   "x": 6,
+   "y": 5,
+   "z": -3,
+   "name": "Cloth_Block_Wool_Red",
+   "rotation": 2
+  },
+  {
+   "x": 6,
+   "y": 5,
+   "z": -2,
+   "name": "Cloth_Block_Wool_Red",
+   "rotation": 2
+  },
+  {
+   "x": 6,
+   "y": 5,
+   "z": -1,
+   "name": "Cloth_Block_Wool_Red",
+   "rotation": 2
+  },
+  {
+   "x": 6,
+   "y": 5,
+   "z": 0,
+   "name": "Cloth_Block_Wool_Red",
+   "rotation": 2
+  },
+  {
+   "x": 6,
+   "y": 5,
+   "z": 1,
+   "name": "Cloth_Block_Wool_Red",
+   "rotation": 2
+  },
+  {
+   "x": 6,
+   "y": 5,
+   "z": 2,
+   "name": "Cloth_Block_Wool_Red",
+   "rotation": 2
+  },
+  {
+   "x": 6,
+   "y": 5,
+   "z": 3,
+   "name": "Cloth_Block_Wool_Red",
+   "rotation": 2
+  },
+  {
+   "x": 6,
+   "y": 5,
+   "z": 4,
+   "name": "Cloth_Block_Wool_Red_Half",
+   "rotation": 2
+  },
+  {
+   "x": 6,
+   "y": 5,
+   "z": 5,
+   "name": "Cloth_Block_Wool_Red_Half",
+   "rotation": 2
+  },
+  {
+   "x": 7,
+   "y": 5,
+   "z": -5,
+   "name": "Cloth_Block_Wool_White_Half",
+   "rotation": 2
+  },
+  {
+   "x": 7,
+   "y": 5,
+   "z": -4,
+   "name": "Cloth_Block_Wool_White_Half",
+   "rotation": 2
+  },
+  {
+   "x": 7,
+   "y": 5,
+   "z": -3,
+   "name": "Cloth_Block_Wool_White",
+   "rotation": 2
+  },
+  {
+   "x": 7,
+   "y": 5,
+   "z": -2,
+   "name": "Cloth_Block_Wool_White",
+   "rotation": 2
+  },
+  {
+   "x": 7,
+   "y": 5,
+   "z": -1,
+   "name": "Cloth_Block_Wool_White",
+   "rotation": 2
+  },
+  {
+   "x": 7,
+   "y": 5,
+   "z": 0,
+   "name": "Cloth_Block_Wool_White",
+   "rotation": 2
+  },
+  {
+   "x": 7,
+   "y": 5,
+   "z": 1,
+   "name": "Cloth_Block_Wool_White",
+   "rotation": 2
+  },
+  {
+   "x": 7,
+   "y": 5,
+   "z": 2,
+   "name": "Cloth_Block_Wool_White",
+   "rotation": 2
+  },
+  {
+   "x": 7,
+   "y": 5,
+   "z": 3,
+   "name": "Cloth_Block_Wool_White",
+   "rotation": 2
+  },
+  {
+   "x": 7,
+   "y": 5,
+   "z": 4,
+   "name": "Cloth_Block_Wool_White_Half",
+   "rotation": 2
+  },
+  {
+   "x": 7,
+   "y": 5,
+   "z": 5,
+   "name": "Cloth_Block_Wool_White_Half",
+   "rotation": 2
+  },
+  {
+   "x": 10,
+   "y": 5,
+   "z": -4,
+   "name": "Metal_Bronze_Smooth_Half"
+  },
+  {
+   "x": 10,
+   "y": 5,
+   "z": -3,
+   "name": "Metal_Bronze_Smooth"
+  },
+  {
+   "x": 10,
+   "y": 5,
+   "z": -2,
+   "name": "Wood_Hardwood_Planks_Half",
+   "rotation": 8
+  },
+  {
+   "x": 10,
+   "y": 5,
+   "z": 2,
+   "name": "Wood_Hardwood_Planks_Half",
+   "rotation": 8
+  },
+  {
+   "x": 10,
+   "y": 5,
+   "z": 3,
+   "name": "Metal_Bronze_Smooth"
+  },
+  {
+   "x": 10,
+   "y": 5,
+   "z": 4,
+   "name": "Metal_Bronze_Smooth_Half"
+  },
+  {
+   "x": 11,
+   "y": 5,
+   "z": -4,
+   "name": "Metal_Orbis_Iron_Half"
+  },
+  {
+   "x": 11,
+   "y": 5,
+   "z": -3,
+   "name": "Wood_Redwood_Planks"
+  },
+  {
+   "x": 11,
+   "y": 5,
+   "z": -2,
+   "name": "Wood_Hardwood_Planks_Half",
+   "rotation": 8
+  },
+  {
+   "x": 11,
+   "y": 5,
+   "z": 2,
+   "name": "Wood_Hardwood_Planks_Half",
+   "rotation": 8
+  },
+  {
+   "x": 11,
+   "y": 5,
+   "z": 3,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 11,
+   "y": 5,
+   "z": 4,
+   "name": "Metal_Orbis_Iron_Half"
+  },
+  {
+   "x": 12,
+   "y": 5,
+   "z": -4,
+   "name": "Wood_Redwood_Planks",
+   "rotation": 2
+  },
+  {
+   "x": 12,
+   "y": 5,
+   "z": -2,
+   "name": "Wood_Darkwood_Stairs",
+   "rotation": 2
+  },
+  {
+   "x": 12,
+   "y": 5,
+   "z": -1,
+   "name": "Wood_Darkwood_Stairs",
+   "rotation": 10
+  },
+  {
+   "x": 12,
+   "y": 5,
+   "z": 2,
+   "name": "Wood_Hardwood_Planks_Half",
+   "rotation": 8
+  },
+  {
+   "x": 12,
+   "y": 5,
+   "z": 3,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 12,
+   "y": 5,
+   "z": 4,
+   "name": "Metal_Orbis_Iron_Half"
+  },
+  {
+   "x": 13,
+   "y": 5,
+   "z": -4,
+   "name": "Furniture_Village_Window",
+   "rotation": 2
+  },
+  {
+   "x": 13,
+   "y": 5,
+   "z": -2,
+   "name": "Wood_Hardwood_Planks_Half",
+   "rotation": 8
+  },
+  {
+   "x": 13,
+   "y": 5,
+   "z": 2,
+   "name": "Wood_Hardwood_Planks_Half",
+   "rotation": 8
+  },
+  {
+   "x": 13,
+   "y": 5,
+   "z": 3,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 13,
+   "y": 5,
+   "z": 4,
+   "name": "Metal_Orbis_Iron_Half"
+  },
+  {
+   "x": 14,
+   "y": 5,
+   "z": -4,
+   "name": "Wood_Redwood_Planks",
+   "rotation": 2
+  },
+  {
+   "x": 14,
+   "y": 5,
+   "z": -2,
+   "name": "Wood_Hardwood_Planks_Half",
+   "rotation": 8
+  },
+  {
+   "x": 14,
+   "y": 5,
+   "z": 2,
+   "name": "Wood_Hardwood_Planks_Half",
+   "rotation": 8
+  },
+  {
+   "x": 14,
+   "y": 5,
+   "z": 3,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 14,
+   "y": 5,
+   "z": 4,
+   "name": "Metal_Orbis_Iron_Half"
+  },
+  {
+   "x": 15,
+   "y": 5,
+   "z": -4,
+   "name": "Metal_Orbis_Iron_Half"
+  },
+  {
+   "x": 15,
+   "y": 5,
+   "z": -3,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 15,
+   "y": 5,
+   "z": -2,
+   "name": "Wood_Hardwood_Planks_Half",
+   "rotation": 8
+  },
+  {
+   "x": 15,
+   "y": 5,
+   "z": 0,
+   "name": "Deco_Lantern_Ceiling"
+  },
+  {
+   "x": 15,
+   "y": 5,
+   "z": 2,
+   "name": "Wood_Hardwood_Planks_Half",
+   "rotation": 8
+  },
+  {
+   "x": 15,
+   "y": 5,
+   "z": 3,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 15,
+   "y": 5,
+   "z": 4,
+   "name": "Metal_Orbis_Iron_Half"
+  },
+  {
+   "x": 16,
+   "y": 5,
+   "z": -4,
+   "name": "Metal_Orbis_Iron_Half"
+  },
+  {
+   "x": 16,
+   "y": 5,
+   "z": -3,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 16,
+   "y": 5,
+   "z": -2,
+   "name": "Wood_Hardwood_Planks_Half",
+   "rotation": 8
+  },
+  {
+   "x": 16,
+   "y": 5,
+   "z": 2,
+   "name": "Wood_Hardwood_Planks_Half",
+   "rotation": 8
+  },
+  {
+   "x": 16,
+   "y": 5,
+   "z": 3,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 16,
+   "y": 5,
+   "z": 4,
+   "name": "Metal_Orbis_Iron_Half"
+  },
+  {
+   "x": 17,
+   "y": 5,
+   "z": -4,
+   "name": "Metal_Orbis_Iron_Half"
+  },
+  {
+   "x": 17,
+   "y": 5,
+   "z": -3,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 17,
+   "y": 5,
+   "z": -2,
+   "name": "Wood_Hardwood_Planks_Half",
+   "rotation": 8
+  },
+  {
+   "x": 17,
+   "y": 5,
+   "z": 2,
+   "name": "Wood_Hardwood_Planks_Half",
+   "rotation": 8
+  },
+  {
+   "x": 17,
+   "y": 5,
+   "z": 3,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 17,
+   "y": 5,
+   "z": 4,
+   "name": "Metal_Orbis_Iron_Half"
+  },
+  {
+   "x": 18,
+   "y": 5,
+   "z": -4,
+   "name": "Metal_Orbis_Iron_Half"
+  },
+  {
+   "x": 18,
+   "y": 5,
+   "z": -3,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 18,
+   "y": 5,
+   "z": -2,
+   "name": "Wood_Hardwood_Planks_Half",
+   "rotation": 8
+  },
+  {
+   "x": 18,
+   "y": 5,
+   "z": -1,
+   "name": "Wood_Hardwood_Decorative"
+  },
+  {
+   "x": 18,
+   "y": 5,
+   "z": 0,
+   "name": "Wood_Hardwood_Decorative"
+  },
+  {
+   "x": 18,
+   "y": 5,
+   "z": 1,
+   "name": "Wood_Hardwood_Decorative"
+  },
+  {
+   "x": 18,
+   "y": 5,
+   "z": 2,
+   "name": "Wood_Hardwood_Planks_Half",
+   "rotation": 8
+  },
+  {
+   "x": 18,
+   "y": 5,
+   "z": 3,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 18,
+   "y": 5,
+   "z": 4,
+   "name": "Metal_Orbis_Iron_Half"
+  },
+  {
+   "x": 19,
+   "y": 5,
+   "z": -4,
+   "name": "Metal_Bronze_Smooth_Half"
+  },
+  {
+   "x": 19,
+   "y": 5,
+   "z": -3,
+   "name": "Metal_Bronze_Smooth"
+  },
+  {
+   "x": 19,
+   "y": 5,
+   "z": -2,
+   "name": "Wood_Hardwood_Planks_Half",
+   "rotation": 8
+  },
+  {
+   "x": 19,
+   "y": 5,
+   "z": 2,
+   "name": "Wood_Hardwood_Planks_Half",
+   "rotation": 8
+  },
+  {
+   "x": 19,
+   "y": 5,
+   "z": 3,
+   "name": "Metal_Bronze_Smooth"
+  },
+  {
+   "x": 19,
+   "y": 5,
+   "z": 4,
+   "name": "Metal_Bronze_Smooth_Half"
+  },
+  {
+   "x": 21,
+   "y": 5,
+   "z": 0,
+   "name": "Metal_Bronze_Pipe_Chimney"
+  },
+  {
+   "x": 24,
+   "y": 5,
+   "z": 0,
+   "name": "Metal_Copper_Pipe_Chimney"
+  },
+  {
+   "x": 27,
+   "y": 5,
+   "z": 0,
+   "name": "Metal_Iron_Pipe_Large_Mouthpiece"
+  },
+  {
+   "x": 30,
+   "y": 5,
+   "z": 0,
+   "name": "Metal_Bronze_Smooth"
+  },
+  {
+   "x": -7,
+   "y": 6,
+   "z": -1,
+   "name": "Cloth_Block_Wool_Red_Half",
+   "rotation": 2
+  },
+  {
+   "x": -7,
+   "y": 6,
+   "z": 0,
+   "name": "Cloth_Block_Wool_Red_Half",
+   "rotation": 2
+  },
+  {
+   "x": -7,
+   "y": 6,
+   "z": 1,
+   "name": "Cloth_Block_Wool_Red_Half",
+   "rotation": 2
+  },
+  {
+   "x": -6,
+   "y": 6,
+   "z": -1,
+   "name": "Cloth_Block_Wool_Red_Half",
+   "rotation": 2
+  },
+  {
+   "x": -6,
+   "y": 6,
+   "z": 0,
+   "name": "Cloth_Block_Wool_Red_Half",
+   "rotation": 2
+  },
+  {
+   "x": -6,
+   "y": 6,
+   "z": 1,
+   "name": "Cloth_Block_Wool_Red_Half",
+   "rotation": 2
+  },
+  {
+   "x": -5,
+   "y": 6,
+   "z": -1,
+   "name": "Cloth_Block_Wool_White_Half",
+   "rotation": 2
+  },
+  {
+   "x": -5,
+   "y": 6,
+   "z": 0,
+   "name": "Cloth_Block_Wool_White_Half",
+   "rotation": 2
+  },
+  {
+   "x": -5,
+   "y": 6,
+   "z": 1,
+   "name": "Cloth_Block_Wool_White_Half",
+   "rotation": 2
+  },
+  {
+   "x": -4,
+   "y": 6,
+   "z": -1,
+   "name": "Cloth_Block_Wool_White_Half",
+   "rotation": 2
+  },
+  {
+   "x": -4,
+   "y": 6,
+   "z": 0,
+   "name": "Cloth_Block_Wool_White_Half",
+   "rotation": 2
+  },
+  {
+   "x": -4,
+   "y": 6,
+   "z": 1,
+   "name": "Cloth_Block_Wool_White_Half",
+   "rotation": 2
+  },
+  {
+   "x": -3,
+   "y": 6,
+   "z": -1,
+   "name": "Cloth_Block_Wool_Red_Half",
+   "rotation": 2
+  },
+  {
+   "x": -3,
+   "y": 6,
+   "z": 0,
+   "name": "Cloth_Block_Wool_Red_Half",
+   "rotation": 2
+  },
+  {
+   "x": -3,
+   "y": 6,
+   "z": 1,
+   "name": "Cloth_Block_Wool_Red_Half",
+   "rotation": 2
+  },
+  {
+   "x": -2,
+   "y": 6,
+   "z": -1,
+   "name": "Cloth_Block_Wool_Red_Half",
+   "rotation": 2
+  },
+  {
+   "x": -2,
+   "y": 6,
+   "z": 0,
+   "name": "Cloth_Block_Wool_Red_Half",
+   "rotation": 2
+  },
+  {
+   "x": -2,
+   "y": 6,
+   "z": 1,
+   "name": "Cloth_Block_Wool_Red_Half",
+   "rotation": 2
+  },
+  {
+   "x": -1,
+   "y": 6,
+   "z": -1,
+   "name": "Cloth_Block_Wool_White_Half",
+   "rotation": 2
+  },
+  {
+   "x": -1,
+   "y": 6,
+   "z": 0,
+   "name": "Cloth_Block_Wool_White_Half",
+   "rotation": 2
+  },
+  {
+   "x": -1,
+   "y": 6,
+   "z": 1,
+   "name": "Cloth_Block_Wool_White_Half",
+   "rotation": 2
+  },
+  {
+   "x": 0,
+   "y": 6,
+   "z": -1,
+   "name": "Cloth_Block_Wool_White_Half",
+   "rotation": 2
+  },
+  {
+   "x": 0,
+   "y": 6,
+   "z": 0,
+   "name": "Cloth_Block_Wool_White_Half",
+   "rotation": 2
+  },
+  {
+   "x": 0,
+   "y": 6,
+   "z": 1,
+   "name": "Cloth_Block_Wool_White_Half",
+   "rotation": 2
+  },
+  {
+   "x": 1,
+   "y": 6,
+   "z": -1,
+   "name": "Cloth_Block_Wool_Red_Half",
+   "rotation": 2
+  },
+  {
+   "x": 1,
+   "y": 6,
+   "z": 0,
+   "name": "Cloth_Block_Wool_Red_Half",
+   "rotation": 2
+  },
+  {
+   "x": 1,
+   "y": 6,
+   "z": 1,
+   "name": "Cloth_Block_Wool_Red_Half",
+   "rotation": 2
+  },
+  {
+   "x": 2,
+   "y": 6,
+   "z": -1,
+   "name": "Cloth_Block_Wool_Red_Half",
+   "rotation": 2
+  },
+  {
+   "x": 2,
+   "y": 6,
+   "z": 0,
+   "name": "Cloth_Block_Wool_Red_Half",
+   "rotation": 2
+  },
+  {
+   "x": 2,
+   "y": 6,
+   "z": 1,
+   "name": "Cloth_Block_Wool_Red_Half",
+   "rotation": 2
+  },
+  {
+   "x": 3,
+   "y": 6,
+   "z": -1,
+   "name": "Cloth_Block_Wool_White_Half",
+   "rotation": 2
+  },
+  {
+   "x": 3,
+   "y": 6,
+   "z": 0,
+   "name": "Cloth_Block_Wool_White_Half",
+   "rotation": 2
+  },
+  {
+   "x": 3,
+   "y": 6,
+   "z": 1,
+   "name": "Cloth_Block_Wool_White_Half",
+   "rotation": 2
+  },
+  {
+   "x": 4,
+   "y": 6,
+   "z": -1,
+   "name": "Cloth_Block_Wool_White_Half",
+   "rotation": 2
+  },
+  {
+   "x": 4,
+   "y": 6,
+   "z": 0,
+   "name": "Cloth_Block_Wool_White_Half",
+   "rotation": 2
+  },
+  {
+   "x": 4,
+   "y": 6,
+   "z": 1,
+   "name": "Cloth_Block_Wool_White_Half",
+   "rotation": 2
+  },
+  {
+   "x": 5,
+   "y": 6,
+   "z": -1,
+   "name": "Cloth_Block_Wool_Red_Half",
+   "rotation": 2
+  },
+  {
+   "x": 5,
+   "y": 6,
+   "z": 0,
+   "name": "Cloth_Block_Wool_Red_Half",
+   "rotation": 2
+  },
+  {
+   "x": 5,
+   "y": 6,
+   "z": 1,
+   "name": "Cloth_Block_Wool_Red_Half",
+   "rotation": 2
+  },
+  {
+   "x": 6,
+   "y": 6,
+   "z": -1,
+   "name": "Cloth_Block_Wool_Red_Half",
+   "rotation": 2
+  },
+  {
+   "x": 6,
+   "y": 6,
+   "z": 0,
+   "name": "Cloth_Block_Wool_Red_Half",
+   "rotation": 2
+  },
+  {
+   "x": 6,
+   "y": 6,
+   "z": 1,
+   "name": "Cloth_Block_Wool_Red_Half",
+   "rotation": 2
+  },
+  {
+   "x": 7,
+   "y": 6,
+   "z": -1,
+   "name": "Cloth_Block_Wool_White_Half",
+   "rotation": 2
+  },
+  {
+   "x": 7,
+   "y": 6,
+   "z": 0,
+   "name": "Cloth_Block_Wool_White_Half",
+   "rotation": 2
+  },
+  {
+   "x": 7,
+   "y": 6,
+   "z": 1,
+   "name": "Cloth_Block_Wool_White_Half",
+   "rotation": 2
+  },
+  {
+   "x": 10,
+   "y": 6,
+   "z": -2,
+   "name": "Metal_Bronze_Smooth_Half"
+  },
+  {
+   "x": 10,
+   "y": 6,
+   "z": -1,
+   "name": "Metal_Bronze_Smooth"
+  },
+  {
+   "x": 10,
+   "y": 6,
+   "z": 0,
+   "name": "Metal_Bronze_Smooth"
+  },
+  {
+   "x": 10,
+   "y": 6,
+   "z": 1,
+   "name": "Metal_Bronze_Smooth"
+  },
+  {
+   "x": 10,
+   "y": 6,
+   "z": 2,
+   "name": "Metal_Bronze_Smooth_Half"
+  },
+  {
+   "x": 11,
+   "y": 6,
+   "z": -3,
+   "name": "Metal_Bronze_Fence",
+   "rotation": 1
+  },
+  {
+   "x": 11,
+   "y": 6,
+   "z": -2,
+   "name": "Metal_Orbis_Iron_Half"
+  },
+  {
+   "x": 11,
+   "y": 6,
+   "z": -1,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 11,
+   "y": 6,
+   "z": 0,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 11,
+   "y": 6,
+   "z": 1,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 11,
+   "y": 6,
+   "z": 2,
+   "name": "Metal_Orbis_Iron_Half"
+  },
+  {
+   "x": 12,
+   "y": 6,
+   "z": -4,
+   "name": "Metal_Orbis_Iron_Half"
+  },
+  {
+   "x": 12,
+   "y": 6,
+   "z": -1,
+   "name": "Wood_Darkwood_Stairs",
+   "rotation": 2
+  },
+  {
+   "x": 12,
+   "y": 6,
+   "z": 0,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 12,
+   "y": 6,
+   "z": 1,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 12,
+   "y": 6,
+   "z": 2,
+   "name": "Metal_Orbis_Iron_Half"
+  },
+  {
+   "x": 13,
+   "y": 6,
+   "z": -4,
+   "name": "Metal_Orbis_Iron_Half"
+  },
+  {
+   "x": 13,
+   "y": 6,
+   "z": -2,
+   "name": "Metal_Orbis_Iron_Half"
+  },
+  {
+   "x": 13,
+   "y": 6,
+   "z": -1,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 13,
+   "y": 6,
+   "z": 0,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 13,
+   "y": 6,
+   "z": 1,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 13,
+   "y": 6,
+   "z": 2,
+   "name": "Metal_Orbis_Iron_Half"
+  },
+  {
+   "x": 14,
+   "y": 6,
+   "z": -4,
+   "name": "Metal_Orbis_Iron_Half"
+  },
+  {
+   "x": 14,
+   "y": 6,
+   "z": -2,
+   "name": "Metal_Orbis_Iron_Half"
+  },
+  {
+   "x": 14,
+   "y": 6,
+   "z": -1,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 14,
+   "y": 6,
+   "z": 0,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 14,
+   "y": 6,
+   "z": 1,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 14,
+   "y": 6,
+   "z": 2,
+   "name": "Metal_Orbis_Iron_Half"
+  },
+  {
+   "x": 15,
+   "y": 6,
+   "z": -2,
+   "name": "Metal_Orbis_Iron_Half"
+  },
+  {
+   "x": 15,
+   "y": 6,
+   "z": -1,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 15,
+   "y": 6,
+   "z": 0,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 15,
+   "y": 6,
+   "z": 1,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 15,
+   "y": 6,
+   "z": 2,
+   "name": "Metal_Orbis_Iron_Half"
+  },
+  {
+   "x": 16,
+   "y": 6,
+   "z": -2,
+   "name": "Metal_Orbis_Iron_Half"
+  },
+  {
+   "x": 16,
+   "y": 6,
+   "z": -1,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 16,
+   "y": 6,
+   "z": 0,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 16,
+   "y": 6,
+   "z": 1,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 16,
+   "y": 6,
+   "z": 2,
+   "name": "Metal_Orbis_Iron_Half"
+  },
+  {
+   "x": 17,
+   "y": 6,
+   "z": -2,
+   "name": "Metal_Orbis_Iron_Half"
+  },
+  {
+   "x": 17,
+   "y": 6,
+   "z": -1,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 17,
+   "y": 6,
+   "z": 0,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 17,
+   "y": 6,
+   "z": 1,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 17,
+   "y": 6,
+   "z": 2,
+   "name": "Metal_Orbis_Iron_Half"
+  },
+  {
+   "x": 18,
+   "y": 6,
+   "z": -2,
+   "name": "Metal_Orbis_Iron_Half"
+  },
+  {
+   "x": 18,
+   "y": 6,
+   "z": -1,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 18,
+   "y": 6,
+   "z": 0,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 18,
+   "y": 6,
+   "z": 1,
+   "name": "Metal_Orbis_Iron"
+  },
+  {
+   "x": 18,
+   "y": 6,
+   "z": 2,
+   "name": "Metal_Orbis_Iron_Half"
+  },
+  {
+   "x": 19,
+   "y": 6,
+   "z": -2,
+   "name": "Metal_Bronze_Smooth_Half"
+  },
+  {
+   "x": 19,
+   "y": 6,
+   "z": -1,
+   "name": "Metal_Bronze_Smooth"
+  },
+  {
+   "x": 19,
+   "y": 6,
+   "z": 0,
+   "name": "Metal_Bronze_Smooth"
+  },
+  {
+   "x": 19,
+   "y": 6,
+   "z": 1,
+   "name": "Metal_Bronze_Smooth"
+  },
+  {
+   "x": 19,
+   "y": 6,
+   "z": 2,
+   "name": "Metal_Bronze_Smooth_Half"
+  },
+  {
+   "x": 27,
+   "y": 6,
+   "z": 0,
+   "name": "Metal_Iron_Pipe_Large"
+  },
+  {
+   "x": 30,
+   "y": 6,
+   "z": 0,
+   "name": "Deco_Lantern"
+  },
+  {
+   "x": 11,
+   "y": 7,
+   "z": -1,
+   "name": "Metal_Bronze_Fence",
+   "rotation": 1
+  },
+  {
+   "x": 27,
+   "y": 7,
+   "z": 0,
+   "name": "Metal_Iron_Pipe_Large"
+  },
+  {
+   "x": 27,
+   "y": 8,
+   "z": 0,
+   "name": "Metal_Bronze_Pipe_Large_Mouthpiece",
+   "rotation": 8
+  }
+ ]
+}

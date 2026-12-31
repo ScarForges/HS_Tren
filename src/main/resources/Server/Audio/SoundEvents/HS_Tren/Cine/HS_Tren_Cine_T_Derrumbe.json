@@ -1,0 +1,102 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/Tombstone_Break_01_Baja3.ogg"
+      ],
+      "Volume": 1,
+      "RandomSettings": {
+        "MinPitch": -1.0,
+        "MaxPitch": 1.0
+      }
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/Explosion_Boomshroom_Barrel_01_Baja4.ogg",
+        "Sounds/HS_Tren/Cine/Explosion_Boomshroom_Barrel_02_Baja4.ogg",
+        "Sounds/HS_Tren/Cine/Explosion_Boomshroom_Barrel_03_Baja4.ogg",
+        "Sounds/HS_Tren/Cine/Explosion_Boomshroom_Barrel_04_Baja4.ogg",
+        "Sounds/HS_Tren/Cine/Explosion_Boomshroom_Barrel_05_Baja4.ogg",
+        "Sounds/HS_Tren/Cine/Explosion_Boomshroom_Barrel_06_Baja4.ogg",
+        "Sounds/HS_Tren/Cine/Explosion_Boomshroom_Barrel_07_Baja4.ogg"
+      ],
+      "Volume": -7,
+      "RandomSettings": {
+        "MinPitch": -1.0,
+        "MaxPitch": 1.0
+      },
+      "RoundRobinHistorySize": 1
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/Memories_Statue_Rumble_Corte.ogg"
+      ],
+      "Volume": 5,
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1
+      }
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/Stone_Break_Debris_01_Baja2.ogg",
+        "Sounds/HS_Tren/Cine/Stone_Break_Debris_02_Baja2.ogg",
+        "Sounds/HS_Tren/Cine/Stone_Break_Debris_03_Baja2.ogg",
+        "Sounds/HS_Tren/Cine/Stone_Break_Debris_04_Baja2.ogg",
+        "Sounds/HS_Tren/Cine/Stone_Break_Debris_05_Baja2.ogg",
+        "Sounds/HS_Tren/Cine/Stone_Break_Debris_06_Baja2.ogg"
+      ],
+      "Volume": 1,
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1
+      },
+      "RoundRobinHistorySize": 1,
+      "StartDelay": 0.35
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/Stone_Break_Debris_01_Baja4.ogg",
+        "Sounds/HS_Tren/Cine/Stone_Break_Debris_02_Baja4.ogg",
+        "Sounds/HS_Tren/Cine/Stone_Break_Debris_03_Baja4.ogg",
+        "Sounds/HS_Tren/Cine/Stone_Break_Debris_04_Baja4.ogg",
+        "Sounds/HS_Tren/Cine/Stone_Break_Debris_05_Baja4.ogg",
+        "Sounds/HS_Tren/Cine/Stone_Break_Debris_06_Baja4.ogg"
+      ],
+      "Volume": -2,
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1
+      },
+      "RoundRobinHistorySize": 1,
+      "StartDelay": 0.9
+    }
+  ],
+  "Parent": "SFX_Attn_VeryLoud",
+  "AudioCategory": "AudioCat_SFX",
+  "PreventSoundInterruption": true,
+  "MaxInstance": 2,
+  "Volume": -3,
+  "DuckingRules": [
+    {
+      "TargetCategory": "AudioCat_Music",
+      "DuckingVolumeDb": -3,
+      "AttackMs": 60,
+      "HoldMs": 250,
+      "ReleaseMs": 500,
+      "Curve": "SCurve",
+      "ReleaseCurve": "SCurve"
+    },
+    {
+      "TargetCategory": "AudioCat_Ambient",
+      "DuckingVolumeDb": -7,
+      "AttackMs": 60,
+      "HoldMs": 300,
+      "ReleaseMs": 600,
+      "Curve": "SCurve",
+      "ReleaseCurve": "SCurve"
+    }
+  ],
+  "StartAttenuationDistance": 60,
+  "MaxDistance": 160
+}

@@ -1,0 +1,50 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Movement/Landing/FS_Land_Wood_01.ogg",
+        "Sounds/Movement/Landing/FS_Land_Wood_02.ogg",
+        "Sounds/Movement/Landing/FS_Land_Wood_03.ogg",
+        "Sounds/Movement/Landing/FS_Land_Wood_04.ogg",
+        "Sounds/Movement/Landing/FS_Land_Wood_05.ogg",
+        "Sounds/Movement/Landing/FS_Land_Wood_06.ogg"
+      ],
+      "Volume": 1,
+      "RandomSettings": {
+        "MinPitch": -1.5,
+        "MaxPitch": 1.5
+      },
+      "RoundRobinHistorySize": 1
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/Wood_Hit_01_Baja4.ogg",
+        "Sounds/HS_Tren/Cine/Wood_Hit_02_Baja4.ogg",
+        "Sounds/HS_Tren/Cine/Wood_Hit_03_Baja4.ogg",
+        "Sounds/HS_Tren/Cine/Wood_Hit_04_Baja4.ogg",
+        "Sounds/HS_Tren/Cine/Wood_Hit_05_Baja4.ogg"
+      ],
+      "Volume": -9,
+      "RandomSettings": {
+        "MinPitch": -1.0,
+        "MaxPitch": 1.0
+      },
+      "RoundRobinHistorySize": 1
+    },
+    {
+      "Files": [
+        "Sounds/Blocks/Generic/Block_Hit_Weight.ogg"
+      ],
+      "Volume": 7,
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1
+      }
+    }
+  ],
+  "Parent": "SFX_Attn_Loud",
+  "AudioCategory": "AudioCat_SFX",
+  "PreventSoundInterruption": true,
+  "MaxInstance": 5,
+  "Volume": -2
+}

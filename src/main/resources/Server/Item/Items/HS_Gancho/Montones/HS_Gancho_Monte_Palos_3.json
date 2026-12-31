@@ -1,0 +1,21 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Ingredient_Stick.name"
+  },
+  "Icon": "Icons/ItemsGenerated/Ingredient_Stick.png",
+  "Quality": "Technical",
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Solid",
+    "DrawType": "Model",
+    "Opacity": "Transparent",
+    "CustomModel": "Blocks/HS_Gancho/Montones/HS_Monte_Palos_3.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Blocks/HS_Gancho/Montones/HS_Monte_Palos.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 1.0
+  }
+}

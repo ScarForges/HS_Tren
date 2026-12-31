@@ -1,0 +1,19 @@
+{
+ "Model": "Items/HS_Tren/Ruedas/Eje_Carro.blockymodel",
+ "Texture": "Items/HS_Tren/Ruedas/Carro.png",
+ "EyeHeight": 0,
+ "HitBox": {
+  "Min": {
+   "X": -1.1,
+   "Y": -0.3,
+   "Z": -1.1
+  },
+  "Max": {
+   "X": 1.1,
+   "Y": 0.3,
+   "Z": 1.1
+  }
+ },
+ "MinScale": 0.05,
+ "MaxScale": 12
+}

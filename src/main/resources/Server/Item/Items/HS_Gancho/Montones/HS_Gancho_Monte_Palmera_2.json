@@ -1,0 +1,21 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Wood_Palm_Trunk.name"
+  },
+  "Icon": "Icons/ItemsGenerated/Wood_Palm_Trunk.png",
+  "Quality": "Technical",
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Solid",
+    "DrawType": "Model",
+    "Opacity": "Transparent",
+    "CustomModel": "Blocks/HS_Gancho/Montones/HS_Monte_Palmera_2.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Blocks/HS_Gancho/Montones/HS_Monte_Palmera.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 1.0
+  }
+}

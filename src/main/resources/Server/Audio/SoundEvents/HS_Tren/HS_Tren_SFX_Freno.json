@@ -1,0 +1,22 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/HS_Tren/Tren/Freno.ogg"
+      ],
+      "Volume": 0,
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1,
+        "MinVolume": -2.0
+      }
+    }
+  ],
+  "Parent": "SFX_Attn_Loud",
+  "AudioCategory": "AudioCat_SFX",
+  "PreventSoundInterruption": true,
+  "MaxInstance": 2,
+  "Volume": -2,
+  "StartAttenuationDistance": 25,
+  "MaxDistance": 80
+}

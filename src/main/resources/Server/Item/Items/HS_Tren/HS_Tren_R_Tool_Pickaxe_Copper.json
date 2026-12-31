@@ -1,0 +1,42 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Tool_Pickaxe_Copper.name"
+  },
+  "Variant": true,
+  "Parent": "Tool_Pickaxe_Copper",
+  "Recipe": {
+    "Input": [
+      {
+        "ItemId": "Ingredient_Bar_Copper",
+        "Quantity": 4
+      },
+      {
+        "ItemId": "Ingredient_Stick",
+        "Quantity": 2
+      },
+      {
+        "ItemId": "Ingredient_Leather_Light",
+        "Quantity": 1
+      }
+    ],
+    "Output": [
+      {
+        "ItemId": "Tool_Pickaxe_Copper",
+        "Quantity": 1
+      }
+    ],
+    "OutputQuantity": 1,
+    "BenchRequirement": [
+      {
+        "Type": "Crafting",
+        "Id": "HS_Tren_Mesa_Taller",
+        "Categories": [
+          "HS_Tren_Herramientas"
+        ]
+      }
+    ],
+    "TimeSeconds": 1,
+    "KnowledgeRequired": false
+  },
+  "Icon": "Icons/ItemsGenerated/Tool_Pickaxe_Copper.png"
+}

@@ -1,0 +1,28 @@
+{
+ "ApplicationEffects": {
+  "Particles": [
+   {
+    "SystemId": "Stunned",
+    "TargetEntityPart": "Self",
+    "PositionOffset": {
+     "Y": 1.6
+    }
+   }
+  ],
+  "MovementEffects": {
+   "DisableAll": true
+  },
+  "AbilityEffects": {
+   "Disabled": [
+    "Primary",
+    "Secondary",
+    "Ability1",
+    "Ability3"
+   ]
+  },
+  "KnockbackMultiplier": 0
+ },
+ "OverlapBehavior": "Overwrite",
+ "Duration": 3.5,
+ "Debuff": true
+}

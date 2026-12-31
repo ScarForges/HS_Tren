@@ -1,0 +1,12 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "HS_Tren_Aro_Anillo_Oro",
+      "LifeSpan": {
+        "Min": 0.1,
+        "Max": 0.1
+      }
+    }
+  ],
+  "CullDistance": 170
+}

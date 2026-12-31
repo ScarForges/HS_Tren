@@ -1,0 +1,23 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/HS_Tren/Tren/No_01.ogg",
+        "Sounds/HS_Tren/Tren/No_02.ogg",
+        "Sounds/HS_Tren/Tren/No_03.ogg"
+      ],
+      "Volume": 0,
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1,
+        "MinVolume": -2.0
+      },
+      "RoundRobinHistorySize": 2
+    }
+  ],
+  "Parent": "SFX_Attn_Moderate",
+  "AudioCategory": "AudioCat_SFX",
+  "PreventSoundInterruption": true,
+  "MaxInstance": 2,
+  "Volume": -1
+}

@@ -1,0 +1,70 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/Wood_Break_01_Baja3.ogg"
+      ],
+      "Volume": -2,
+      "RandomSettings": {
+        "MinPitch": -1.0,
+        "MaxPitch": 1.0
+      }
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/FS_Land_Wood_01_Baja5.ogg",
+        "Sounds/HS_Tren/Cine/FS_Land_Wood_02_Baja5.ogg",
+        "Sounds/HS_Tren/Cine/FS_Land_Wood_03_Baja5.ogg",
+        "Sounds/HS_Tren/Cine/FS_Land_Wood_04_Baja5.ogg",
+        "Sounds/HS_Tren/Cine/FS_Land_Wood_05_Baja5.ogg",
+        "Sounds/HS_Tren/Cine/FS_Land_Wood_06_Baja5.ogg"
+      ],
+      "Volume": 0,
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1
+      },
+      "RoundRobinHistorySize": 1,
+      "StartDelay": 0.12
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/FS_Land_Wood_01_Baja6.ogg",
+        "Sounds/HS_Tren/Cine/FS_Land_Wood_02_Baja6.ogg",
+        "Sounds/HS_Tren/Cine/FS_Land_Wood_03_Baja6.ogg",
+        "Sounds/HS_Tren/Cine/FS_Land_Wood_04_Baja6.ogg",
+        "Sounds/HS_Tren/Cine/FS_Land_Wood_05_Baja6.ogg",
+        "Sounds/HS_Tren/Cine/FS_Land_Wood_06_Baja6.ogg"
+      ],
+      "Volume": -3,
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1
+      },
+      "RoundRobinHistorySize": 1,
+      "StartDelay": 0.3
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/Stone_Break_Debris_01_Baja3.ogg",
+        "Sounds/HS_Tren/Cine/Stone_Break_Debris_02_Baja3.ogg",
+        "Sounds/HS_Tren/Cine/Stone_Break_Debris_03_Baja3.ogg",
+        "Sounds/HS_Tren/Cine/Stone_Break_Debris_04_Baja3.ogg",
+        "Sounds/HS_Tren/Cine/Stone_Break_Debris_05_Baja3.ogg",
+        "Sounds/HS_Tren/Cine/Stone_Break_Debris_06_Baja3.ogg"
+      ],
+      "Volume": -6,
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1
+      },
+      "RoundRobinHistorySize": 1,
+      "StartDelay": 0.1
+    }
+  ],
+  "Parent": "SFX_Attn_VeryLoud",
+  "AudioCategory": "AudioCat_SFX",
+  "PreventSoundInterruption": true,
+  "MaxInstance": 3,
+  "Volume": -1
+}

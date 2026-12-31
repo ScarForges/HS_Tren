@@ -1,0 +1,24 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Drop_Legendary_Ray",
+      "PositionOffset": {
+        "Y": 1.6
+      }
+    },
+    {
+      "SpawnerId": "Drop_Legendary_Glow",
+      "PositionOffset": {
+        "Y": 1.2
+      }
+    },
+    {
+      "SpawnerId": "Block_Treasure_Glitter",
+      "PositionOffset": {
+        "Y": 1.2
+      }
+    }
+  ],
+  "LifeSpan": 1.2,
+  "CullDistance": 110
+}

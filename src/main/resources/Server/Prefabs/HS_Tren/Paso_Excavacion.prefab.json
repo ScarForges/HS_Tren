@@ -1,0 +1,1640 @@
+{
+ "version": 8,
+ "blockIdVersion": 11,
+ "anchorX": 0,
+ "anchorY": 0,
+ "anchorZ": 0,
+ "blocks": [
+  {
+   "x": 0,
+   "y": 0,
+   "z": 4,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": 1,
+   "name": "Furniture_Desert_Ladder",
+   "rotation": 3
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": 0,
+   "name": "Wood_Drywood_Fence",
+   "rotation": 1
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": 1,
+   "name": "Wood_Drywood_Fence",
+   "rotation": 1
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": 4,
+   "name": "Rubble_Sandstone_Red_Medium"
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": 4,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "z": 5,
+   "name": "Rubble_Sandstone_Red_Medium"
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "z": 8,
+   "name": "Rubble_Sandstone_Red_Medium"
+  },
+  {
+   "x": 6,
+   "y": 0,
+   "z": 0,
+   "name": "Wood_Drywood_Fence",
+   "rotation": 1
+  },
+  {
+   "x": 6,
+   "y": 0,
+   "z": 1,
+   "name": "Wood_Drywood_Fence",
+   "rotation": 1
+  },
+  {
+   "x": 6,
+   "y": 0,
+   "z": 4,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 6,
+   "y": 0,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 7,
+   "y": 0,
+   "z": 7,
+   "name": "Rubble_Sandstone_Red_Medium"
+  },
+  {
+   "x": 8,
+   "y": 0,
+   "z": 1,
+   "name": "Furniture_Construction_Sign",
+   "rotation": 2
+  },
+  {
+   "x": 8,
+   "y": 0,
+   "z": 3,
+   "name": "Rubble_Sandstone_Red_Medium"
+  },
+  {
+   "x": 9,
+   "y": 0,
+   "z": 4,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 9,
+   "y": 0,
+   "z": 5,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 9,
+   "y": 0,
+   "z": 6,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 9,
+   "y": 0,
+   "z": 7,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 9,
+   "y": 0,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 10,
+   "y": 0,
+   "z": 4,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 10,
+   "y": 0,
+   "z": 5,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 10,
+   "y": 0,
+   "z": 6,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 10,
+   "y": 0,
+   "z": 7,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 10,
+   "y": 0,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 11,
+   "y": 0,
+   "z": 4,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 11,
+   "y": 0,
+   "z": 5,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 11,
+   "y": 0,
+   "z": 6,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 11,
+   "y": 0,
+   "z": 7,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 11,
+   "y": 0,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 12,
+   "y": 0,
+   "z": 4,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 12,
+   "y": 0,
+   "z": 5,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 12,
+   "y": 0,
+   "z": 6,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 12,
+   "y": 0,
+   "z": 7,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 12,
+   "y": 0,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 13,
+   "y": 0,
+   "z": 4,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 13,
+   "y": 0,
+   "z": 5,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 13,
+   "y": 0,
+   "z": 6,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 13,
+   "y": 0,
+   "z": 7,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 13,
+   "y": 0,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 1,
+   "z": 4,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 1,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 1,
+   "y": 1,
+   "z": 1,
+   "name": "Furniture_Desert_Ladder",
+   "rotation": 3
+  },
+  {
+   "x": 2,
+   "y": 1,
+   "z": 0,
+   "name": "Wood_Drywood_Fence",
+   "rotation": 1
+  },
+  {
+   "x": 2,
+   "y": 1,
+   "z": 1,
+   "name": "Wood_Drywood_Fence",
+   "rotation": 1
+  },
+  {
+   "x": 3,
+   "y": 1,
+   "z": 4,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 3,
+   "y": 1,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 6,
+   "y": 1,
+   "z": 0,
+   "name": "Wood_Drywood_Fence",
+   "rotation": 1
+  },
+  {
+   "x": 6,
+   "y": 1,
+   "z": 1,
+   "name": "Wood_Drywood_Fence",
+   "rotation": 1
+  },
+  {
+   "x": 6,
+   "y": 1,
+   "z": 4,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 6,
+   "y": 1,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 8,
+   "y": 1,
+   "z": 1,
+   "name": "Furniture_Construction_Sign",
+   "filler": 1024,
+   "rotation": 2
+  },
+  {
+   "x": 9,
+   "y": 1,
+   "z": 4,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 9,
+   "y": 1,
+   "z": 5,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 9,
+   "y": 1,
+   "z": 6,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 9,
+   "y": 1,
+   "z": 7,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 9,
+   "y": 1,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 11,
+   "y": 1,
+   "z": 4,
+   "name": "Deco_Bone_Spike"
+  },
+  {
+   "x": 11,
+   "y": 1,
+   "z": 8,
+   "name": "Deco_Bone_Spike"
+  },
+  {
+   "x": 13,
+   "y": 1,
+   "z": 4,
+   "name": "Deco_Bone_Spike"
+  },
+  {
+   "x": 13,
+   "y": 1,
+   "z": 6,
+   "name": "Deco_Bone_Spike"
+  },
+  {
+   "x": 13,
+   "y": 1,
+   "z": 8,
+   "name": "Deco_Bone_Spike"
+  },
+  {
+   "x": 0,
+   "y": 2,
+   "z": 3,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 2,
+   "z": 4,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 2,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 2,
+   "z": 9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 1,
+   "y": 2,
+   "z": 1,
+   "name": "Furniture_Desert_Ladder",
+   "rotation": 3
+  },
+  {
+   "x": 2,
+   "y": 2,
+   "z": 0,
+   "name": "Wood_Drywood_Fence",
+   "rotation": 1
+  },
+  {
+   "x": 2,
+   "y": 2,
+   "z": 1,
+   "name": "Wood_Drywood_Fence",
+   "rotation": 1
+  },
+  {
+   "x": 3,
+   "y": 2,
+   "z": 3,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 3,
+   "y": 2,
+   "z": 4,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 3,
+   "y": 2,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 3,
+   "y": 2,
+   "z": 9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 6,
+   "y": 2,
+   "z": 0,
+   "name": "Wood_Drywood_Fence",
+   "rotation": 1
+  },
+  {
+   "x": 6,
+   "y": 2,
+   "z": 1,
+   "name": "Wood_Drywood_Fence",
+   "rotation": 1
+  },
+  {
+   "x": 6,
+   "y": 2,
+   "z": 3,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 6,
+   "y": 2,
+   "z": 4,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 6,
+   "y": 2,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 6,
+   "y": 2,
+   "z": 9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 9,
+   "y": 2,
+   "z": 4,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 9,
+   "y": 2,
+   "z": 5,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 9,
+   "y": 2,
+   "z": 6,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 9,
+   "y": 2,
+   "z": 7,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 9,
+   "y": 2,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 3,
+   "z": 3,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 3,
+   "z": 9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 1,
+   "y": 3,
+   "z": 1,
+   "name": "Furniture_Desert_Ladder",
+   "rotation": 3
+  },
+  {
+   "x": 2,
+   "y": 3,
+   "z": 0,
+   "name": "Wood_Drywood_Planks"
+  },
+  {
+   "x": 2,
+   "y": 3,
+   "z": 1,
+   "name": "Wood_Drywood_Planks"
+  },
+  {
+   "x": 3,
+   "y": 3,
+   "z": 0,
+   "name": "Wood_Drywood_Planks"
+  },
+  {
+   "x": 3,
+   "y": 3,
+   "z": 1,
+   "name": "Wood_Drywood_Planks"
+  },
+  {
+   "x": 3,
+   "y": 3,
+   "z": 3,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 3,
+   "y": 3,
+   "z": 9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 4,
+   "y": 3,
+   "z": 0,
+   "name": "Wood_Drywood_Planks"
+  },
+  {
+   "x": 4,
+   "y": 3,
+   "z": 1,
+   "name": "Wood_Drywood_Planks"
+  },
+  {
+   "x": 5,
+   "y": 3,
+   "z": 0,
+   "name": "Wood_Drywood_Planks"
+  },
+  {
+   "x": 5,
+   "y": 3,
+   "z": 1,
+   "name": "Wood_Drywood_Planks"
+  },
+  {
+   "x": 6,
+   "y": 3,
+   "z": 0,
+   "name": "Wood_Drywood_Planks"
+  },
+  {
+   "x": 6,
+   "y": 3,
+   "z": 1,
+   "name": "Wood_Drywood_Planks"
+  },
+  {
+   "x": 6,
+   "y": 3,
+   "z": 3,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 6,
+   "y": 3,
+   "z": 9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 9,
+   "y": 3,
+   "z": 4,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 9,
+   "y": 3,
+   "z": 5,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 9,
+   "y": 3,
+   "z": 6,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 9,
+   "y": 3,
+   "z": 7,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 9,
+   "y": 3,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 10,
+   "y": 3,
+   "z": 4,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 10,
+   "y": 3,
+   "z": 5,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 10,
+   "y": 3,
+   "z": 6,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 10,
+   "y": 3,
+   "z": 7,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 10,
+   "y": 3,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 11,
+   "y": 3,
+   "z": 4,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 11,
+   "y": 3,
+   "z": 5,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 11,
+   "y": 3,
+   "z": 6,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 11,
+   "y": 3,
+   "z": 7,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 11,
+   "y": 3,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 12,
+   "y": 3,
+   "z": 4,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 12,
+   "y": 3,
+   "z": 5,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 12,
+   "y": 3,
+   "z": 6,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 12,
+   "y": 3,
+   "z": 7,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 12,
+   "y": 3,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 13,
+   "y": 3,
+   "z": 5,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 13,
+   "y": 3,
+   "z": 6,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 13,
+   "y": 3,
+   "z": 7,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 4,
+   "z": 3,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 4,
+   "z": 9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 1,
+   "y": 4,
+   "z": 1,
+   "name": "Furniture_Desert_Ladder",
+   "rotation": 3
+  },
+  {
+   "x": 2,
+   "y": 4,
+   "z": 0,
+   "name": "Wood_Drywood_Fence",
+   "rotation": 1
+  },
+  {
+   "x": 2,
+   "y": 4,
+   "z": 1,
+   "name": "Wood_Drywood_Fence",
+   "rotation": 1
+  },
+  {
+   "x": 3,
+   "y": 4,
+   "z": 3,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 3,
+   "y": 4,
+   "z": 9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 5,
+   "y": 4,
+   "z": 1,
+   "name": "Deco_Bucket"
+  },
+  {
+   "x": 6,
+   "y": 4,
+   "z": 0,
+   "name": "Wood_Drywood_Fence",
+   "rotation": 1
+  },
+  {
+   "x": 6,
+   "y": 4,
+   "z": 1,
+   "name": "Wood_Drywood_Fence",
+   "rotation": 1
+  },
+  {
+   "x": 6,
+   "y": 4,
+   "z": 3,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 6,
+   "y": 4,
+   "z": 9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 9,
+   "y": 4,
+   "z": 4,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 9,
+   "y": 4,
+   "z": 5,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 9,
+   "y": 4,
+   "z": 6,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 9,
+   "y": 4,
+   "z": 7,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 9,
+   "y": 4,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 10,
+   "y": 4,
+   "z": 4,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 10,
+   "y": 4,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 11,
+   "y": 4,
+   "z": 4,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 11,
+   "y": 4,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 12,
+   "y": 4,
+   "z": 4,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 12,
+   "y": 4,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 13,
+   "y": 4,
+   "z": 5,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 13,
+   "y": 4,
+   "z": 6,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 13,
+   "y": 4,
+   "z": 7,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 5,
+   "z": 3,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 5,
+   "z": 9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 1,
+   "y": 5,
+   "z": 1,
+   "name": "Furniture_Desert_Ladder",
+   "rotation": 3
+  },
+  {
+   "x": 2,
+   "y": 5,
+   "z": 0,
+   "name": "Wood_Drywood_Fence",
+   "rotation": 1
+  },
+  {
+   "x": 2,
+   "y": 5,
+   "z": 1,
+   "name": "Wood_Drywood_Fence",
+   "rotation": 1
+  },
+  {
+   "x": 3,
+   "y": 5,
+   "z": 3,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 3,
+   "y": 5,
+   "z": 9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 6,
+   "y": 5,
+   "z": 0,
+   "name": "Wood_Drywood_Fence",
+   "rotation": 1
+  },
+  {
+   "x": 6,
+   "y": 5,
+   "z": 1,
+   "name": "Wood_Drywood_Fence",
+   "rotation": 1
+  },
+  {
+   "x": 6,
+   "y": 5,
+   "z": 3,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 6,
+   "y": 5,
+   "z": 9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 9,
+   "y": 5,
+   "z": 4,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 9,
+   "y": 5,
+   "z": 5,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 9,
+   "y": 5,
+   "z": 6,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 9,
+   "y": 5,
+   "z": 7,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 9,
+   "y": 5,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 10,
+   "y": 5,
+   "z": 4,
+   "name": "Rock_Basalt"
+  },
+  {
+   "x": 10,
+   "y": 5,
+   "z": 8,
+   "name": "Rock_Basalt"
+  },
+  {
+   "x": 11,
+   "y": 5,
+   "z": 4,
+   "name": "Rock_Basalt"
+  },
+  {
+   "x": 11,
+   "y": 5,
+   "z": 8,
+   "name": "Rock_Basalt"
+  },
+  {
+   "x": 12,
+   "y": 5,
+   "z": 4,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 12,
+   "y": 5,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 13,
+   "y": 5,
+   "z": 5,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 13,
+   "y": 5,
+   "z": 6,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 13,
+   "y": 5,
+   "z": 7,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 6,
+   "z": 3,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 6,
+   "z": 4,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 6,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 6,
+   "z": 9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 2,
+   "y": 6,
+   "z": 0,
+   "name": "Wood_Drywood_Planks"
+  },
+  {
+   "x": 2,
+   "y": 6,
+   "z": 1,
+   "name": "Wood_Drywood_Planks"
+  },
+  {
+   "x": 3,
+   "y": 6,
+   "z": 0,
+   "name": "Wood_Drywood_Planks"
+  },
+  {
+   "x": 3,
+   "y": 6,
+   "z": 1,
+   "name": "Wood_Drywood_Planks"
+  },
+  {
+   "x": 3,
+   "y": 6,
+   "z": 3,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 3,
+   "y": 6,
+   "z": 4,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 3,
+   "y": 6,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 3,
+   "y": 6,
+   "z": 9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 4,
+   "y": 6,
+   "z": 0,
+   "name": "Wood_Drywood_Planks"
+  },
+  {
+   "x": 4,
+   "y": 6,
+   "z": 1,
+   "name": "Wood_Drywood_Planks"
+  },
+  {
+   "x": 5,
+   "y": 6,
+   "z": 0,
+   "name": "Wood_Drywood_Planks"
+  },
+  {
+   "x": 5,
+   "y": 6,
+   "z": 1,
+   "name": "Wood_Drywood_Planks"
+  },
+  {
+   "x": 6,
+   "y": 6,
+   "z": 0,
+   "name": "Wood_Drywood_Planks"
+  },
+  {
+   "x": 6,
+   "y": 6,
+   "z": 1,
+   "name": "Wood_Drywood_Planks"
+  },
+  {
+   "x": 6,
+   "y": 6,
+   "z": 3,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 6,
+   "y": 6,
+   "z": 4,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 6,
+   "y": 6,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 6,
+   "y": 6,
+   "z": 9,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 9,
+   "y": 6,
+   "z": 4,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 9,
+   "y": 6,
+   "z": 5,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 9,
+   "y": 6,
+   "z": 6,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 9,
+   "y": 6,
+   "z": 7,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 9,
+   "y": 6,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 10,
+   "y": 6,
+   "z": 4,
+   "name": "Rock_Basalt"
+  },
+  {
+   "x": 10,
+   "y": 6,
+   "z": 8,
+   "name": "Rock_Basalt"
+  },
+  {
+   "x": 11,
+   "y": 6,
+   "z": 4,
+   "name": "Rock_Basalt"
+  },
+  {
+   "x": 11,
+   "y": 6,
+   "z": 8,
+   "name": "Rock_Basalt"
+  },
+  {
+   "x": 12,
+   "y": 6,
+   "z": 4,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 12,
+   "y": 6,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 13,
+   "y": 6,
+   "z": 5,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 13,
+   "y": 6,
+   "z": 6,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 13,
+   "y": 6,
+   "z": 7,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 7,
+   "z": 4,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 7,
+   "z": 5,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 7,
+   "z": 7,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 7,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 2,
+   "y": 7,
+   "z": 0,
+   "name": "Wood_Drywood_Fence"
+  },
+  {
+   "x": 3,
+   "y": 7,
+   "z": 0,
+   "name": "Wood_Drywood_Fence"
+  },
+  {
+   "x": 3,
+   "y": 7,
+   "z": 4,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 3,
+   "y": 7,
+   "z": 5,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 3,
+   "y": 7,
+   "z": 7,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 3,
+   "y": 7,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 4,
+   "y": 7,
+   "z": 0,
+   "name": "Wood_Drywood_Fence"
+  },
+  {
+   "x": 4,
+   "y": 7,
+   "z": 1,
+   "name": "Deco_Lantern"
+  },
+  {
+   "x": 5,
+   "y": 7,
+   "z": 0,
+   "name": "Wood_Drywood_Fence"
+  },
+  {
+   "x": 6,
+   "y": 7,
+   "z": 0,
+   "name": "Wood_Drywood_Fence"
+  },
+  {
+   "x": 6,
+   "y": 7,
+   "z": 4,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 6,
+   "y": 7,
+   "z": 5,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 6,
+   "y": 7,
+   "z": 7,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 6,
+   "y": 7,
+   "z": 8,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 9,
+   "y": 7,
+   "z": 5,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 9,
+   "y": 7,
+   "z": 6,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 9,
+   "y": 7,
+   "z": 7,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 10,
+   "y": 7,
+   "z": 5,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 10,
+   "y": 7,
+   "z": 6,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 10,
+   "y": 7,
+   "z": 7,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 11,
+   "y": 7,
+   "z": 5,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 11,
+   "y": 7,
+   "z": 6,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 11,
+   "y": 7,
+   "z": 7,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 12,
+   "y": 7,
+   "z": 5,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 12,
+   "y": 7,
+   "z": 6,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 12,
+   "y": 7,
+   "z": 7,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 8,
+   "z": 5,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 8,
+   "z": 6,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 8,
+   "z": 7,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 1,
+   "y": 8,
+   "z": 6,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 2,
+   "y": 8,
+   "z": 6,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 3,
+   "y": 8,
+   "z": 5,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 3,
+   "y": 8,
+   "z": 6,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 3,
+   "y": 8,
+   "z": 7,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 4,
+   "y": 8,
+   "z": 6,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 5,
+   "y": 8,
+   "z": 6,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 6,
+   "y": 8,
+   "z": 5,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 6,
+   "y": 8,
+   "z": 6,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 6,
+   "y": 8,
+   "z": 7,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 7,
+   "y": 8,
+   "z": 6,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 8,
+   "y": 8,
+   "z": 6,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 9,
+   "y": 8,
+   "z": 5,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 9,
+   "y": 8,
+   "z": 6,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 9,
+   "y": 8,
+   "z": 7,
+   "name": "Deco_Bone_Full"
+  },
+  {
+   "x": 0,
+   "y": 9,
+   "z": 6,
+   "name": "Deco_Bone_Spike"
+  },
+  {
+   "x": 3,
+   "y": 9,
+   "z": 6,
+   "name": "Deco_Bone_Spike"
+  },
+  {
+   "x": 6,
+   "y": 9,
+   "z": 6,
+   "name": "Deco_Bone_Spike"
+  },
+  {
+   "x": 9,
+   "y": 9,
+   "z": 5,
+   "name": "Deco_Bone_Spike"
+  },
+  {
+   "x": 9,
+   "y": 9,
+   "z": 6,
+   "name": "Deco_Bone_Spike"
+  },
+  {
+   "x": 9,
+   "y": 9,
+   "z": 7,
+   "name": "Deco_Bone_Spike"
+  }
+ ]
+}

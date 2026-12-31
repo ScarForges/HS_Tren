@@ -1,0 +1,32 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/Tree_Creak_01_Mas16.ogg",
+        "Sounds/HS_Tren/Cine/Tree_Creak_02_Mas16.ogg",
+        "Sounds/HS_Tren/Cine/Tree_Creak_03_Mas16.ogg"
+      ],
+      "Volume": 2,
+      "RandomSettings": {
+        "MinPitch": -2,
+        "MaxPitch": 2
+      },
+      "RoundRobinHistorySize": 1
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/Wood_Break_01_Baja4.ogg"
+      ],
+      "Volume": -10,
+      "RandomSettings": {
+        "MinPitch": -1.0,
+        "MaxPitch": 1.0
+      }
+    }
+  ],
+  "Parent": "SFX_Attn_VeryLoud",
+  "AudioCategory": "AudioCat_SFX",
+  "PreventSoundInterruption": true,
+  "MaxInstance": 3,
+  "Volume": 0
+}

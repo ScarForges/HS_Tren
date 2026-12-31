@@ -1,0 +1,37 @@
+@ComTit = LabelStyle(FontSize: 13, TextColor: #F2D48A, RenderBold: true, RenderUppercase: true, LetterSpacing: 1, HorizontalAlignment: Center, VerticalAlignment: Center);
+@ComAvi = LabelStyle(FontSize: 13, TextColor: #FF8A6A, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center);
+
+Group #ComRaiz {
+  Anchor: (Left: 0, Right: 0, Top: 0, Bottom: 0);
+  Group #ComPanel {
+    Anchor: (Top: 12, Width: 352, Height: 70);
+    Background: #0B1019(0.81);
+    Group { Anchor: (Left: 0, Right: 0, Top: 0, Height: 3); Background: #F2D48A; }
+    Label #ComTitulo { Anchor: (Left: 8, Right: 8, Top: 6, Height: 18); Text: ""; Style: @ComTit; }
+    Group #ComBarra {
+      Anchor: (Left: 16, Top: 28, Width: 320, Height: 14);
+      Background: #1C2230;
+      Group #ComSeg0 { Anchor: (Left: 0, Top: 0, Width: 14, Height: 14); Background: #F2A43A; }
+      Group #ComSeg1 { Anchor: (Left: 16, Top: 0, Width: 14, Height: 14); Background: #F2A43A; }
+      Group #ComSeg2 { Anchor: (Left: 32, Top: 0, Width: 14, Height: 14); Background: #F2A43A; }
+      Group #ComSeg3 { Anchor: (Left: 48, Top: 0, Width: 14, Height: 14); Background: #F2A43A; }
+      Group #ComSeg4 { Anchor: (Left: 64, Top: 0, Width: 14, Height: 14); Background: #F2A43A; }
+      Group #ComSeg5 { Anchor: (Left: 80, Top: 0, Width: 14, Height: 14); Background: #F2A43A; }
+      Group #ComSeg6 { Anchor: (Left: 96, Top: 0, Width: 14, Height: 14); Background: #F2A43A; }
+      Group #ComSeg7 { Anchor: (Left: 112, Top: 0, Width: 14, Height: 14); Background: #F2A43A; }
+      Group #ComSeg8 { Anchor: (Left: 128, Top: 0, Width: 14, Height: 14); Background: #F2A43A; }
+      Group #ComSeg9 { Anchor: (Left: 144, Top: 0, Width: 14, Height: 14); Background: #F2A43A; }
+      Group #ComSeg10 { Anchor: (Left: 160, Top: 0, Width: 14, Height: 14); Background: #F2A43A; }
+      Group #ComSeg11 { Anchor: (Left: 176, Top: 0, Width: 14, Height: 14); Background: #F2A43A; }
+      Group #ComSeg12 { Anchor: (Left: 192, Top: 0, Width: 14, Height: 14); Background: #F2A43A; }
+      Group #ComSeg13 { Anchor: (Left: 208, Top: 0, Width: 14, Height: 14); Background: #F2A43A; }
+      Group #ComSeg14 { Anchor: (Left: 224, Top: 0, Width: 14, Height: 14); Background: #F2A43A; }
+      Group #ComSeg15 { Anchor: (Left: 240, Top: 0, Width: 14, Height: 14); Background: #F2A43A; }
+      Group #ComSeg16 { Anchor: (Left: 256, Top: 0, Width: 14, Height: 14); Background: #F2A43A; }
+      Group #ComSeg17 { Anchor: (Left: 272, Top: 0, Width: 14, Height: 14); Background: #F2A43A; }
+      Group #ComSeg18 { Anchor: (Left: 288, Top: 0, Width: 14, Height: 14); Background: #F2A43A; }
+      Group #ComSeg19 { Anchor: (Left: 304, Top: 0, Width: 14, Height: 14); Background: #F2A43A; }
+    }
+    Label #ComAviso { Anchor: (Left: 8, Right: 8, Top: 46, Height: 20); Text: ""; Style: @ComAvi; }
+  }
+}

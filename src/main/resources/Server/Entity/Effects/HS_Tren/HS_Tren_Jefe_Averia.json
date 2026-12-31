@@ -1,0 +1,7 @@
+{
+ "ApplicationEffects": {
+  "ModelVFXId": "Mechanical_BreakdownVFX"
+ },
+ "OverlapBehavior": "Overwrite",
+ "Infinite": true
+}

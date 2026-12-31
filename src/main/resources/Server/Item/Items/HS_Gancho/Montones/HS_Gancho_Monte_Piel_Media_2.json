@@ -1,0 +1,21 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Ingredient_Hide_Medium.name"
+  },
+  "Icon": "Icons/ItemsGenerated/Ingredient_Hide_Medium.png",
+  "Quality": "Technical",
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Solid",
+    "DrawType": "Model",
+    "Opacity": "Transparent",
+    "CustomModel": "Blocks/HS_Gancho/Montones/HS_Monte_Piel_Media_2.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Blocks/HS_Gancho/Montones/HS_Monte_Piel_Media.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 1.0
+  }
+}

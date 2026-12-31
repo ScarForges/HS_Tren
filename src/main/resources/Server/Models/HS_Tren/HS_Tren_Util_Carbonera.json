@@ -1,0 +1,19 @@
+{
+ "Model": "Items/HS_Tren/Faenas/Carbonera.blockymodel",
+ "Texture": "Items/HS_Tren/Faenas/Carbonera.png",
+ "MinScale": 0.01,
+ "MaxScale": 10,
+ "EyeHeight": 0,
+ "HitBox": {
+  "Min": {
+   "X": -0.65,
+   "Y": 0,
+   "Z": -0.65
+  },
+  "Max": {
+   "X": 0.65,
+   "Y": 1.0,
+   "Z": 0.65
+  }
+ }
+}

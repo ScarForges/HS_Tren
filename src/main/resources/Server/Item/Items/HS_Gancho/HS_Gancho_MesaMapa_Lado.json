@@ -1,0 +1,20 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Bench_Arcane.name",
+    "Description": "server.items.Bench_Arcane.description"
+  },
+  "Icon": "Icons/ItemsGenerated/Bench_Arcane.png",
+  "Quality": "Technical",
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Solid",
+    "DrawType": "Empty",
+    "Opacity": "Transparent",
+    "Interactions": {
+      "Use": "Open_Container"
+    },
+    "InteractionHint": "hsgancho.interactionHints.mapa",
+    "HitboxType": "HS_Gancho_Mapa"
+  },
+  "ItemSoundSetId": "ISS_Blocks_Wood"
+}

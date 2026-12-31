@@ -1,0 +1,40 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/HS_Tren/Tren/Silbato_Tunel.ogg"
+      ],
+      "Volume": 0,
+      "RandomSettings": {
+        "MinPitch": -0.4,
+        "MaxPitch": 0.4,
+        "MinVolume": -2.0
+      }
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Tren/Vapor_01.ogg",
+        "Sounds/HS_Tren/Tren/Vapor_02.ogg",
+        "Sounds/HS_Tren/Tren/Vapor_03.ogg",
+        "Sounds/HS_Tren/Tren/Vapor_04.ogg",
+        "Sounds/HS_Tren/Tren/Vapor_05.ogg",
+        "Sounds/HS_Tren/Tren/Vapor_06.ogg"
+      ],
+      "Volume": -10,
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1,
+        "MinVolume": -2.0
+      },
+      "RoundRobinHistorySize": 2,
+      "StartDelay": 0.1
+    }
+  ],
+  "Parent": "SFX_Attn_VeryLoud",
+  "AudioCategory": "AudioCat_SFX",
+  "PreventSoundInterruption": true,
+  "MaxInstance": 1,
+  "Volume": -3,
+  "StartAttenuationDistance": 40,
+  "MaxDistance": 160
+}

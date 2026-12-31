@@ -1,0 +1,25 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/HS_Tren/Tren/Llave_01.ogg",
+        "Sounds/HS_Tren/Tren/Llave_02.ogg",
+        "Sounds/HS_Tren/Tren/Llave_03.ogg",
+        "Sounds/HS_Tren/Tren/Llave_04.ogg",
+        "Sounds/HS_Tren/Tren/Llave_05.ogg"
+      ],
+      "Volume": 0,
+      "RandomSettings": {
+        "MinPitch": -0.8,
+        "MaxPitch": 0.8,
+        "MinVolume": -2.0
+      },
+      "RoundRobinHistorySize": 2
+    }
+  ],
+  "Parent": "SFX_Attn_Loud",
+  "AudioCategory": "AudioCat_SFX",
+  "PreventSoundInterruption": true,
+  "MaxInstance": 3,
+  "Volume": 0
+}

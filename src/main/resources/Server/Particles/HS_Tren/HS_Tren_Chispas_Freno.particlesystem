@@ -1,0 +1,14 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Block_Break_Stone_Sparks"
+    },
+    {
+      "SpawnerId": "Goblin_Decorative_Sparks_Burst"
+    },
+    {
+      "SpawnerId": "Explosion_Small_Sparks_Out"
+    }
+  ],
+  "CullDistance": 70
+}

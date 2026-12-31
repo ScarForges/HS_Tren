@@ -1,0 +1,115 @@
+@NaveTecla = LabelStyle(FontName: "Secondary", FontSize: 12, TextColor: #ffffe6, RenderBold: true, HorizontalAlignment: Center, VerticalAlignment: Center);
+
+Group #NaveRaiz {
+  Anchor: (Left: 0, Right: 0, Top: 0, Bottom: 0);
+  Group {
+    Anchor: (Bottom: 100, Width: 700, Height: 30);
+    Group { Anchor: (Left: 60, Top: 0, Width: 30, Height: 30); Background: (TexturePath: "HealthIcon.png", Color: #1a1d24(0.75)); }
+    Group #NaveVida0 { Anchor: (Left: 60, Top: 0, Width: 30, Height: 30); Background: "HealthIcon.png"; }
+    Group { Anchor: (Left: 94, Top: 0, Width: 30, Height: 30); Background: (TexturePath: "HealthIcon.png", Color: #1a1d24(0.75)); }
+    Group #NaveVida1 { Anchor: (Left: 94, Top: 0, Width: 30, Height: 30); Background: "HealthIcon.png"; }
+    Group { Anchor: (Left: 128, Top: 0, Width: 30, Height: 30); Background: (TexturePath: "HealthIcon.png", Color: #1a1d24(0.75)); }
+    Group #NaveVida2 { Anchor: (Left: 128, Top: 0, Width: 30, Height: 30); Background: "HealthIcon.png"; }
+    Group { Anchor: (Left: 189, Top: 6, Width: 30, Height: 18); Background: "AmmoLeft.png"; }
+    Group { Anchor: (Left: 221, Top: 3, Width: 24, Height: 24); Background: "AmmoEmpty.png"; }
+    Group #NaveBala0 { Anchor: (Left: 221, Top: 3, Width: 24, Height: 24); Background: "AmmoFull.png"; }
+    Group { Anchor: (Left: 247, Top: 3, Width: 24, Height: 24); Background: "AmmoEmpty.png"; }
+    Group #NaveBala1 { Anchor: (Left: 247, Top: 3, Width: 24, Height: 24); Background: "AmmoFull.png"; }
+    Group { Anchor: (Left: 273, Top: 3, Width: 24, Height: 24); Background: "AmmoEmpty.png"; }
+    Group #NaveBala2 { Anchor: (Left: 273, Top: 3, Width: 24, Height: 24); Background: "AmmoFull.png"; }
+    Group { Anchor: (Left: 299, Top: 3, Width: 24, Height: 24); Background: "AmmoEmpty.png"; }
+    Group #NaveBala3 { Anchor: (Left: 299, Top: 3, Width: 24, Height: 24); Background: "AmmoFull.png"; }
+    Group { Anchor: (Left: 325, Top: 3, Width: 24, Height: 24); Background: "AmmoEmpty.png"; }
+    Group #NaveBala4 { Anchor: (Left: 325, Top: 3, Width: 24, Height: 24); Background: "AmmoFull.png"; }
+    Group { Anchor: (Left: 351, Top: 3, Width: 24, Height: 24); Background: "AmmoEmpty.png"; }
+    Group #NaveBala5 { Anchor: (Left: 351, Top: 3, Width: 24, Height: 24); Background: "AmmoFull.png"; }
+    Group { Anchor: (Left: 377, Top: 3, Width: 24, Height: 24); Background: "AmmoEmpty.png"; }
+    Group #NaveBala6 { Anchor: (Left: 377, Top: 3, Width: 24, Height: 24); Background: "AmmoFull.png"; }
+    Group { Anchor: (Left: 403, Top: 3, Width: 24, Height: 24); Background: "AmmoEmpty.png"; }
+    Group #NaveBala7 { Anchor: (Left: 403, Top: 3, Width: 24, Height: 24); Background: "AmmoFull.png"; }
+    Group { Anchor: (Left: 429, Top: 3, Width: 24, Height: 24); Background: "AmmoEmpty.png"; }
+    Group #NaveBala8 { Anchor: (Left: 429, Top: 3, Width: 24, Height: 24); Background: "AmmoFull.png"; }
+    Group { Anchor: (Left: 455, Top: 3, Width: 24, Height: 24); Background: "AmmoEmpty.png"; }
+    Group #NaveBala9 { Anchor: (Left: 455, Top: 3, Width: 24, Height: 24); Background: "AmmoFull.png"; }
+    Group { Anchor: (Left: 481, Top: 6, Width: 30, Height: 18); Background: "AmmoRight.png"; }
+  }
+  Group {
+    Anchor: (Bottom: 44, Width: 700, Height: 48);
+    Group { Anchor: (Left: 0, Top: 0, Width: 48, Height: 48); Background: "HealthIcon.png"; }
+    Group {
+      Anchor: (Left: 52, Top: 8, Width: 648, Height: 32);
+      Background: "HealthBackground.png";
+      Group { Anchor: (Left: 8, Top: 4, Width: 636, Height: 24); Background: (TexturePath: "HealthBarFill.png", Color: #5c4a58(0.85)); }
+      ProgressBar #NaveResto { Anchor: (Left: 8, Top: 4, Width: 636, Height: 24); BarTexturePath: "HealthBarDrain.png"; Value: 1.0; }
+      ProgressBar #NaveVida { Anchor: (Left: 8, Top: 4, Width: 636, Height: 24); BarTexturePath: "HealthBarFill.png"; Value: 1.0; }
+      ProgressBar #NaveBrillo { Anchor: (Left: 8, Top: 4, Width: 636, Height: 24); BarTexturePath: "HealthBarEffect.png"; Value: 1.0; Visible: false; }
+    }
+  }
+  Group {
+    Anchor: (Right: 60, Bottom: 44, Width: 156, Height: 96);
+    Group {
+      Anchor: (Left: 0, Top: 0, Width: 66, Height: 66);
+      Group #NaveBoostNo {
+        Anchor: (Left: 0, Top: 0, Width: 66, Height: 66);
+        Background: "AbilityNotReady.png";
+        Visible: false;
+        Group { Anchor: (Left: 6, Top: 6, Width: 54, Height: 54); Background: (TexturePath: "IconBoost.png", Color: #ffffff(0.3)); }
+      }
+      Group #NaveBoostSi {
+        Anchor: (Left: 0, Top: 0, Width: 66, Height: 66);
+        Background: "AbilityReady.png";
+        Group { Anchor: (Left: 6, Top: 6, Width: 54, Height: 54); Background: "IconBoost.png"; }
+      }
+      Group { Anchor: (Left: 0, Top: 0, Width: 66, Height: 66); Background: "AbilityFrame.png"; }
+      CircularProgressBar #NaveBoostEspera {
+        Anchor: (Left: -29, Top: -29, Width: 124, Height: 124);
+        Color: #4ab9eb;
+        MaskTexturePath: "AbilityRing.png";
+        Value: 0;
+      }
+      CircularProgressBar #NaveBoostUso {
+        Anchor: (Left: -29, Top: -29, Width: 124, Height: 124);
+        Color: #e4b456;
+        MaskTexturePath: "AbilityRing.png";
+        Value: 0;
+      }
+    }
+    Group {
+      Anchor: (Left: 0, Top: 74, Width: 66, Height: 22);
+      Background: (TexturePath: "KeyChip.png", Border: 6);
+      Label { Anchor: (Left: 0, Right: 0, Top: 0, Bottom: 0); Text: "SHIFT"; Style: @NaveTecla; }
+    }
+    Group {
+      Anchor: (Left: 90, Top: 0, Width: 66, Height: 66);
+      Group #NaveQuiebroNo {
+        Anchor: (Left: 0, Top: 0, Width: 66, Height: 66);
+        Background: "AbilityNotReady.png";
+        Visible: false;
+        Group { Anchor: (Left: 6, Top: 6, Width: 54, Height: 54); Background: (TexturePath: "IconRoll.png", Color: #ffffff(0.3)); }
+      }
+      Group #NaveQuiebroSi {
+        Anchor: (Left: 0, Top: 0, Width: 66, Height: 66);
+        Background: "AbilityReady.png";
+        Group { Anchor: (Left: 6, Top: 6, Width: 54, Height: 54); Background: "IconRoll.png"; }
+      }
+      Group { Anchor: (Left: 0, Top: 0, Width: 66, Height: 66); Background: "AbilityFrame.png"; }
+      CircularProgressBar #NaveQuiebroEspera {
+        Anchor: (Left: -29, Top: -29, Width: 124, Height: 124);
+        Color: #4ab9eb;
+        MaskTexturePath: "AbilityRing.png";
+        Value: 0;
+      }
+      CircularProgressBar #NaveQuiebroUso {
+        Anchor: (Left: -29, Top: -29, Width: 124, Height: 124);
+        Color: #e4b456;
+        MaskTexturePath: "AbilityRing.png";
+        Value: 0;
+      }
+    }
+    Group {
+      Anchor: (Left: 90, Top: 74, Width: 66, Height: 22);
+      Background: (TexturePath: "KeyChip.png", Border: 6);
+      Label { Anchor: (Left: 0, Right: 0, Top: 0, Bottom: 0); Text: "AA / DD"; Style: @NaveTecla; }
+    }
+  }
+}

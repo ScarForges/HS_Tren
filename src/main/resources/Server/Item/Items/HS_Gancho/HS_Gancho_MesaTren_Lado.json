@@ -1,0 +1,19 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Bench_Weapon.name",
+    "Description": "server.items.Bench_Weapon.description"
+  },
+  "Icon": "Icons/ItemsGenerated/Bench_Anvil.png",
+  "Quality": "Technical",
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Solid",
+    "DrawType": "Empty",
+    "Opacity": "Transparent",
+    "Interactions": {
+      "Use": "Open_Container"
+    },
+    "InteractionHint": "hsgancho.interactionHints.golpear"
+  },
+  "ItemSoundSetId": "ISS_Blocks_Stone"
+}

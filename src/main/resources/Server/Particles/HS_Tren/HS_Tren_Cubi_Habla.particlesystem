@@ -1,0 +1,15 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Block_Treasure_Glitter",
+      "LifeSpan": {
+        "Min": 0.7,
+        "Max": 0.7
+      },
+      "PositionOffset": {
+        "Y": 0.2
+      }
+    }
+  ],
+  "CullDistance": 40
+}

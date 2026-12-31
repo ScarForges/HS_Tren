@@ -1,0 +1,136 @@
+{
+  "Parent": "Zone1_Sunny",
+  "Tags": {
+    "Zone1": [
+      "Sunny"
+    ]
+  },
+  "SkyTopColors": [
+    {
+      "Hour": 0,
+      "Color": "rgba(#2b86dc, 1.0)"
+    }
+  ],
+  "SkyBottomColors": [
+    {
+      "Hour": 0,
+      "Color": "rgba(#bfe0fb, 1.0)"
+    }
+  ],
+  "SkySunsetColors": [
+    {
+      "Hour": 0,
+      "Color": "rgba(#bfe0fb, 0.0)"
+    }
+  ],
+  "FogColors": [
+    {
+      "Hour": 0,
+      "Color": "#bcd9f5"
+    }
+  ],
+  "FogDensities": [
+    {
+      "Hour": 0,
+      "Value": 0.08
+    }
+  ],
+  "FogHeightFalloffs": [
+    {
+      "Hour": 0,
+      "Value": 5.0
+    }
+  ],
+  "FogDistance": [
+    -32.0,
+    960.0
+  ],
+  "SunScales": [
+    {
+      "Hour": 0,
+      "Value": 1.0
+    }
+  ],
+  "SunColors": [
+    {
+      "Hour": 0,
+      "Color": "#ffffff"
+    }
+  ],
+  "SunGlowColors": [
+    {
+      "Hour": 0,
+      "Color": "rgba(#ffffff, 0.9)"
+    }
+  ],
+  "SunlightColors": [
+    {
+      "Hour": 0,
+      "Color": "#fff8ea"
+    }
+  ],
+  "SunlightDampingMultipliers": [
+    {
+      "Hour": 0,
+      "Value": 1.0
+    }
+  ],
+  "ColorFilters": [
+    {
+      "Hour": 0,
+      "Color": "#ffffff"
+    }
+  ],
+  "Clouds": [
+    {
+      "Texture": "Sky/Clouds/Marshmallow_Base.png",
+      "Colors": [
+        {
+          "Hour": 0,
+          "Color": "rgba(#ffffff, 0.95)"
+        }
+      ],
+      "Speeds": [
+        {
+          "Hour": 0,
+          "Value": 0.8
+        }
+      ]
+    },
+    {
+      "Texture": "Sky/Clouds/Marshmallow_Highlights.png",
+      "Colors": [
+        {
+          "Hour": 0,
+          "Color": "rgba(#fff4e0, 0.9)"
+        }
+      ],
+      "Speeds": [
+        {
+          "Hour": 0,
+          "Value": 1.1
+        }
+      ]
+    },
+    {
+      "Texture": "Sky/Clouds/Light_Base.png",
+      "Colors": [
+        {
+          "Hour": 0,
+          "Color": "rgba(#ffffff, 0.6)"
+        }
+      ],
+      "Speeds": [
+        {
+          "Hour": 0,
+          "Value": 0.5
+        }
+      ]
+    }
+  ],
+  "Particle": {
+    "SystemId": "Butterflies_GS",
+    "OvergroundOnly": true,
+    "Color": "#fff2a8"
+  }
+}

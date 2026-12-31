@@ -1,0 +1,35 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Bench_Weapon.name",
+    "Description": "server.items.Bench_Weapon.description"
+  },
+  "Icon": "Icons/ItemsGenerated/Bench_Anvil.png",
+  "Categories": [
+    "Furniture.Benches"
+  ],
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Solid",
+    "DrawType": "Model",
+    "Opacity": "Transparent",
+    "CustomModel": "Blocks/HS_Gancho/HS_Gancho_MesaTren.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Blocks/HS_Gancho/HS_Gancho_MesaTren.png",
+        "Weight": 1
+      }
+    ],
+    "VariantRotation": "NESW",
+    "Interactions": {
+      "Use": "Open_Container"
+    },
+    "BlockSoundSetId": "Stone",
+    "PhysicalMaterialId": "Stone",
+    "TextureComputedColor": "#4A4A50",
+    "InteractionHint": "hsgancho.interactionHints.golpear",
+    "Light": {
+      "Color": "#B72"
+    }
+  },
+  "ItemSoundSetId": "ISS_Blocks_Stone"
+}

@@ -1,0 +1,15 @@
+{
+  "Parent": "Zone3_Snow_Storm",
+  "FogColors": [
+    {
+      "Hour": 0,
+      "Color": "#8494b8"
+    }
+  ],
+  "ColorFilters": [
+    {
+      "Hour": 0,
+      "Color": "#d8e0ff"
+    }
+  ]
+}

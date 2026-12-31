@@ -1,0 +1,21 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Food_Fish_Raw.name"
+  },
+  "Icon": "Icons/ItemsGenerated/Food_Fish_Raw.png",
+  "Quality": "Technical",
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Solid",
+    "DrawType": "Model",
+    "Opacity": "Transparent",
+    "CustomModel": "Blocks/HS_Gancho/Montones/HS_Monte_Pescado_3.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Blocks/HS_Gancho/Montones/HS_Monte_Pescado.png",
+        "Weight": 1
+      }
+    ],
+    "CustomModelScale": 1.0
+  }
+}

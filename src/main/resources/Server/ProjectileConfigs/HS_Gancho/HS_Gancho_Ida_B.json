@@ -1,0 +1,38 @@
+{
+  "Model": "HS_Gancho_Cabeza_B",
+  "SpawnRotationOffset": {
+    "Pitch": 0,
+    "Yaw": 0.0,
+    "Roll": 0
+  },
+  "SpawnOffset": {
+    "X": 0.15,
+    "Y": -0.25,
+    "Z": 0
+  },
+  "LaunchLocalSoundEventId": "SFX_Tool_Hookshot_Fire_Local",
+  "LaunchWorldSoundEventId": "SFX_Tool_Hookshot_Fire",
+  "Physics": {
+    "Type": "Standard",
+    "Gravity": 4,
+    "TerminalVelocityAir": 60,
+    "TerminalVelocityWater": 15,
+    "RotationMode": "VelocityDamped",
+    "Bounciness": 0.0,
+    "SticksVertically": true
+  },
+  "LaunchForce": 40,
+  "Interactions": {
+    "ProjectileSpawn": {
+      "Interactions": [
+        {
+          "Type": "AttachBeam",
+          "BeamConfig": "Rope",
+          "TargetEntity": "Owner",
+          "Scale": 0.25,
+          "TargetNodeName": "R-Attachment"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+ "Spawners": [
+  {
+   "SpawnerId": "HS_Tren_Laser_Halo_Azul"
+  }
+ ],
+ "CullDistance": 260.0,
+ "IsImportant": true
+}

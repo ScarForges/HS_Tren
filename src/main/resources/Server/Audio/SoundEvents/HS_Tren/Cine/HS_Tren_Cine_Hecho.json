@@ -1,0 +1,73 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/NPC/Intelligent/Goblins/Gobliterator/NPC_Goblin_Gobliterator_Intro_Impact_Stereo_01.ogg"
+      ],
+      "Volume": -9
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Tren/Enganche_01.ogg",
+        "Sounds/HS_Tren/Tren/Enganche_02.ogg",
+        "Sounds/HS_Tren/Tren/Enganche_03.ogg",
+        "Sounds/HS_Tren/Tren/Enganche_04.ogg"
+      ],
+      "Volume": -2,
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1
+      },
+      "RoundRobinHistorySize": 1
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Tren/Silbato_Largo.ogg"
+      ],
+      "Volume": -2,
+      "RandomSettings": {
+        "MinPitch": -0.3,
+        "MaxPitch": 0.3
+      },
+      "StartDelay": 0.18
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Tren/Vapor_Largo_01.ogg",
+        "Sounds/HS_Tren/Tren/Vapor_Largo_02.ogg",
+        "Sounds/HS_Tren/Tren/Vapor_Largo_03.ogg"
+      ],
+      "Volume": -3,
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1
+      },
+      "RoundRobinHistorySize": 1,
+      "StartDelay": 0.12
+    }
+  ],
+  "AudioCategory": "AudioCat_SFX",
+  "PreventSoundInterruption": true,
+  "MaxInstance": 1,
+  "Volume": -1,
+  "DuckingRules": [
+    {
+      "TargetCategory": "AudioCat_Music",
+      "DuckingVolumeDb": -3,
+      "AttackMs": 60,
+      "HoldMs": 250,
+      "ReleaseMs": 500,
+      "Curve": "SCurve",
+      "ReleaseCurve": "SCurve"
+    },
+    {
+      "TargetCategory": "AudioCat_Ambient",
+      "DuckingVolumeDb": -7,
+      "AttackMs": 60,
+      "HoldMs": 300,
+      "ReleaseMs": 600,
+      "Curve": "SCurve",
+      "ReleaseCurve": "SCurve"
+    }
+  ]
+}

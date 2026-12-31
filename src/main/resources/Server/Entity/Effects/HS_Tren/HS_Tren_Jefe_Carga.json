@@ -1,0 +1,29 @@
+{
+ "ApplicationEffects": {
+  "Particles": [
+   {
+    "SystemId": "Gobliterator_Out_Of_Control_Sparks",
+    "TargetEntityPart": "Entity",
+    "TargetNodeName": "R-Hand",
+    "RotationOffset": {
+     "Pitch": 65
+    }
+   },
+   {
+    "SystemId": "Gobliterator_Out_Of_Control_Sparks",
+    "TargetEntityPart": "Entity",
+    "TargetNodeName": "L-Hand",
+    "RotationOffset": {
+     "Pitch": 65
+    }
+   }
+  ],
+  "ModelVFXId": "Saw_Charge_VFX"
+ },
+ "OverlapBehavior": "Overwrite",
+ "Infinite": false,
+ "Debuff": false,
+ "Duration": 2,
+ "DeathMessageKey": "server.general.deathCause.burn",
+ "RemovalBehavior": "Duration"
+}

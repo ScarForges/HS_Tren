@@ -1,0 +1,33 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Throwable_Explosive_Barrel.name"
+  },
+  "Icon": "Icons/ItemsGenerated/Throwable_Explosive_Barrel.png",
+  "Categories": [
+    "Furniture.Containers"
+  ],
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Solid",
+    "DrawType": "Model",
+    "Opacity": "Transparent",
+    "CustomModel": "Blocks/HS_Tren/Canon.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Blocks/HS_Tren/Canon_Barril.png",
+        "Weight": 1
+      }
+    ],
+    "HitboxType": "Chest_Small",
+    "VariantRotation": "NESW",
+    "Interactions": {
+      "Use": "Open_Container"
+    },
+    "BlockParticleSetId": "Wood",
+    "BlockSoundSetId": "Wood",
+    "PhysicalMaterialId": "Wood",
+    "ParticleColor": "#4e462c",
+    "TextureComputedColor": "#3B3326"
+  },
+  "ItemSoundSetId": "ISS_Blocks_Wood"
+}

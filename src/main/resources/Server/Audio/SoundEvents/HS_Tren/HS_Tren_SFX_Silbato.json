@@ -1,0 +1,14 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/HS_Tren/HS_Tren_Silbato_Toque.ogg"
+      ],
+      "Volume": -1
+    }
+  ],
+  "Parent": "SFX_Attn_VeryLoud",
+  "PreventSoundInterruption": true,
+  "MaxInstance": 1,
+  "Volume": -1
+}

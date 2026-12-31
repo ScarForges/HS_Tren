@@ -1,0 +1,38 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Armor_Adamantite_Hands.name"
+  },
+  "Variant": true,
+  "Parent": "Armor_Adamantite_Hands",
+  "Recipe": {
+    "Input": [
+      {
+        "ItemId": "Ingredient_Bar_Adamantite",
+        "Quantity": 3
+      },
+      {
+        "ItemId": "Ingredient_Leather_Heavy",
+        "Quantity": 1
+      }
+    ],
+    "Output": [
+      {
+        "ItemId": "Armor_Adamantite_Hands",
+        "Quantity": 1
+      }
+    ],
+    "OutputQuantity": 1,
+    "BenchRequirement": [
+      {
+        "Type": "Crafting",
+        "Id": "HS_Tren_Mesa_Armeria",
+        "Categories": [
+          "HS_Tren_Manos"
+        ]
+      }
+    ],
+    "TimeSeconds": 1,
+    "KnowledgeRequired": false
+  },
+  "Icon": "Icons/ItemsGenerated/Amor_Adamantite_Hands.png"
+}

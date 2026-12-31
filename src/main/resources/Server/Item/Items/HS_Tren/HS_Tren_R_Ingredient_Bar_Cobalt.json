@@ -1,0 +1,39 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Ingredient_Bar_Cobalt.name",
+    "Description": "server.items.Ingredient_Bar_Cobalt.description"
+  },
+  "Variant": true,
+  "Parent": "Ingredient_Bar_Cobalt",
+  "Recipe": {
+    "Input": [
+      {
+        "ItemId": "Ore_Cobalt",
+        "Quantity": 1
+      },
+      {
+        "ItemId": "Ingredient_Charcoal",
+        "Quantity": 1
+      }
+    ],
+    "Output": [
+      {
+        "ItemId": "Ingredient_Bar_Cobalt",
+        "Quantity": 1
+      }
+    ],
+    "OutputQuantity": 1,
+    "BenchRequirement": [
+      {
+        "Type": "Crafting",
+        "Id": "HS_Tren_Mesa_Fundicion",
+        "Categories": [
+          "HS_Tren_Fundir"
+        ]
+      }
+    ],
+    "TimeSeconds": 1,
+    "KnowledgeRequired": false
+  },
+  "Icon": "Icons/ItemsGenerated/Ingredient_Bar_Cobalt.png"
+}

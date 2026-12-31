@@ -1,0 +1,12 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "HS_Tren_Bocanada_Gris",
+      "LifeSpan": {
+        "Min": 0.08,
+        "Max": 0.08
+      }
+    }
+  ],
+  "CullDistance": 120
+}

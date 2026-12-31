@@ -1,0 +1,102 @@
+{
+  "RenderMode": "Erosion",
+  "EmitOffset": {
+    "X": {
+      "Min": 2,
+      "Max": 16
+    },
+    "Y": {
+      "Min": 0,
+      "Max": 10
+    },
+    "Z": {
+      "Min": 2,
+      "Max": 16
+    }
+  },
+  "ParticleRotationInfluence": "Velocity",
+  "LinearFiltering": true,
+  "LightInfluence": 0,
+  "MaxConcurrentParticles": 210,
+  "ParticleLifeSpan": {
+    "Min": 1.8,
+    "Max": 3
+  },
+  "ParticleRotateWithSpawner": false,
+  "TrailSpawnerPositionMultiplier": 1,
+  "TrailSpawnerRotationMultiplier": 1,
+  "SpawnRate": {
+    "Min": 60,
+    "Max": 70
+  },
+  "InitialVelocity": {
+    "Yaw": {
+      "Min": 0,
+      "Max": 360
+    },
+    "Pitch": {
+      "Min": 40,
+      "Max": 90
+    },
+    "Speed": {
+      "Min": 0.2,
+      "Max": 0.7
+    }
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Fire/Ember.png",
+    "FrameSize": {
+      "Width": 32,
+      "Height": 32
+    },
+    "ScaleRatioConstraint": "OneToOne",
+    "Animation": {
+      "0": {
+        "Opacity": 0
+      },
+      "30": {
+        "Opacity": 0.6,
+        "Color": "#ffffff"
+      },
+      "70": {
+        "Opacity": 0.35,
+        "Color": "#ff5a32"
+      },
+      "100": {
+        "Opacity": 0,
+        "Color": "#401008"
+      }
+    },
+    "InitialAnimationFrame": {
+      "Rotation": {
+        "X": {
+          "Min": 0,
+          "Max": 360
+        },
+        "Y": {
+          "Min": 0,
+          "Max": 0
+        },
+        "Z": {
+          "Min": 0,
+          "Max": 360
+        }
+      },
+      "Scale": {
+        "X": {
+          "Min": 0.05,
+          "Max": 0.17
+        },
+        "Y": {
+          "Min": 0.05,
+          "Max": 0.17
+        }
+      },
+      "Opacity": 1,
+      "FrameIndex": {
+        "Min": 0,
+        "Max": 0
+      }
+    }
+  }
+}

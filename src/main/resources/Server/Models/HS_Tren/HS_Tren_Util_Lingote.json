@@ -1,0 +1,19 @@
+{
+ "Model": "Items/HS_Tren/Util/Lingote.blockymodel",
+ "Texture": "Items/HS_Tren/Util/Lingote_Hierro.png",
+ "MinScale": 1,
+ "MaxScale": 1,
+ "EyeHeight": 0,
+ "HitBox": {
+  "Min": {
+   "X": -0.1,
+   "Y": 0,
+   "Z": -0.1
+  },
+  "Max": {
+   "X": 0.1,
+   "Y": 0.2,
+   "Z": 0.1
+  }
+ }
+}

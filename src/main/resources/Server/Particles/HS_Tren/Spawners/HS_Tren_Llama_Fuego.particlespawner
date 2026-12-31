@@ -1,0 +1,128 @@
+{
+ "RenderMode": "Erosion",
+ "ParticleRotationInfluence": "Billboard",
+ "LinearFiltering": false,
+ "LightInfluence": 0,
+ "MaxConcurrentParticles": 12,
+ "ParticleLifeSpan": {
+  "Min": 0.18,
+  "Max": 0.28
+ },
+ "SpawnRate": {
+  "Min": 34,
+  "Max": 40
+ },
+ "TrailSpawnerPositionMultiplier": 0,
+ "TrailSpawnerRotationMultiplier": 0,
+ "Particle": {
+  "Texture": "Particles/Textures/Fire/Fire_Test_GS.png",
+  "FrameSize": {
+   "Width": 32,
+   "Height": 32
+  },
+  "ScaleRatioConstraint": "OneToOne",
+  "SoftParticles": "Enable",
+  "Animation": {
+   "0": {
+    "Color": "#fffbe0",
+    "Opacity": 1,
+    "Scale": {
+     "X": {
+      "Min": 1.0,
+      "Max": 1.0
+     },
+     "Y": {
+      "Min": 1.0,
+      "Max": 1.0
+     }
+    }
+   },
+   "35": {
+    "Color": "#ffe05a",
+    "Opacity": 1,
+    "Scale": {
+     "X": {
+      "Min": 0.9,
+      "Max": 0.9
+     },
+     "Y": {
+      "Min": 0.9,
+      "Max": 0.9
+     }
+    }
+   },
+   "75": {
+    "Color": "#ff9a24",
+    "Opacity": 0.9,
+    "Scale": {
+     "X": {
+      "Min": 0.6,
+      "Max": 0.6
+     },
+     "Y": {
+      "Min": 0.6,
+      "Max": 0.6
+     }
+    }
+   },
+   "100": {
+    "Color": "#e8481c",
+    "Opacity": 0,
+    "Scale": {
+     "X": {
+      "Min": 0.25,
+      "Max": 0.25
+     },
+     "Y": {
+      "Min": 0.25,
+      "Max": 0.25
+     }
+    }
+   }
+  },
+  "InitialAnimationFrame": {
+   "Opacity": 1,
+   "Scale": {
+    "X": {
+     "Min": 0.6,
+     "Max": 0.8
+    },
+    "Y": {
+     "Min": 0.6,
+     "Max": 0.8
+    }
+   },
+   "FrameIndex": {
+    "Min": 0,
+    "Max": 3
+   },
+   "Rotation": {
+    "Z": {
+     "Min": -180,
+     "Max": 180
+    }
+   }
+  }
+ },
+ "UVMotion": {
+  "Texture": "Particles/Textures/UVMotion/FlowMapSmoke.png",
+  "Scale": 0.44,
+  "Strength": 0.8,
+  "SpeedY": 0.64,
+  "StrengthCurveType": "IncreaseLinear"
+ },
+ "InitialVelocity": {
+  "Yaw": {
+   "Min": -180,
+   "Max": 180
+  },
+  "Pitch": {
+   "Min": -90,
+   "Max": -84
+  },
+  "Speed": {
+   "Min": 4,
+   "Max": 5.5
+  }
+ }
+}

@@ -1,0 +1,31 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Explosion_Medium_Sparks_Linger"
+    },
+    {
+      "SpawnerId": "Explosion_Medium_Sparks_Out"
+    },
+    {
+      "SpawnerId": "Upgrade_Star",
+      "LifeSpan": {
+        "Min": 2.0,
+        "Max": 2.0
+      }
+    },
+    {
+      "SpawnerId": "Upgrade_Star_Burst"
+    },
+    {
+      "SpawnerId": "Upgrade_Scrap_Burst"
+    },
+    {
+      "SpawnerId": "Block_Treasure_Glitter",
+      "LifeSpan": {
+        "Min": 3.0,
+        "Max": 3.0
+      }
+    }
+  ],
+  "CullDistance": 120
+}

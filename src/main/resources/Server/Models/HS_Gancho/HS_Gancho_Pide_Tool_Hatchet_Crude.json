@@ -1,0 +1,18 @@
+{
+  "Model": "Items/Tools/Hatchet/Crude.blockymodel",
+  "Texture": "Items/Tools/Hatchet/Crude_Texture.png",
+  "HitBox": {
+    "Min": {
+      "X": -0.25,
+      "Y": 0,
+      "Z": -0.25
+    },
+    "Max": {
+      "X": 0.25,
+      "Y": 0.5,
+      "Z": 0.25
+    }
+  },
+  "MinScale": 0.05,
+  "MaxScale": 10
+}

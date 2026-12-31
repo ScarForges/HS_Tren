@@ -1,0 +1,52 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Movement/Landing/FS_Land_Dirt_01.ogg",
+        "Sounds/Movement/Landing/FS_Land_Dirt_02.ogg",
+        "Sounds/Movement/Landing/FS_Land_Dirt_03.ogg",
+        "Sounds/Movement/Landing/FS_Land_Dirt_04.ogg",
+        "Sounds/Movement/Landing/FS_Land_Dirt_05.ogg",
+        "Sounds/Movement/Landing/FS_Land_Dirt_06.ogg"
+      ],
+      "Volume": 0,
+      "RandomSettings": {
+        "MinPitch": -2,
+        "MaxPitch": 2
+      },
+      "RoundRobinHistorySize": 1
+    },
+    {
+      "Files": [
+        "Sounds/Blocks/Generic/Block_Hit_Weight.ogg"
+      ],
+      "Volume": 4,
+      "RandomSettings": {
+        "MinPitch": -2,
+        "MaxPitch": 2
+      }
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/FS_Land_Dirt_01_Baja2.ogg",
+        "Sounds/HS_Tren/Cine/FS_Land_Dirt_02_Baja2.ogg",
+        "Sounds/HS_Tren/Cine/FS_Land_Dirt_03_Baja2.ogg",
+        "Sounds/HS_Tren/Cine/FS_Land_Dirt_04_Baja2.ogg",
+        "Sounds/HS_Tren/Cine/FS_Land_Dirt_05_Baja2.ogg",
+        "Sounds/HS_Tren/Cine/FS_Land_Dirt_06_Baja2.ogg"
+      ],
+      "Volume": -5,
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1
+      },
+      "RoundRobinHistorySize": 1,
+      "StartDelay": 0.13
+    }
+  ],
+  "Parent": "SFX_Attn_Loud",
+  "AudioCategory": "AudioCat_SFX",
+  "PreventSoundInterruption": true,
+  "MaxInstance": 4,
+  "Volume": 0
+}

@@ -1,0 +1,26 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/HS_Tren/Tren/Junta_01.ogg",
+        "Sounds/HS_Tren/Tren/Junta_02.ogg",
+        "Sounds/HS_Tren/Tren/Junta_03.ogg",
+        "Sounds/HS_Tren/Tren/Junta_04.ogg",
+        "Sounds/HS_Tren/Tren/Junta_05.ogg",
+        "Sounds/HS_Tren/Tren/Junta_06.ogg"
+      ],
+      "Volume": 0,
+      "RandomSettings": {
+        "MinPitch": -1.5,
+        "MaxPitch": 1.5,
+        "MinVolume": -2.0
+      },
+      "RoundRobinHistorySize": 2
+    }
+  ],
+  "Parent": "SFX_Attn_Moderate",
+  "AudioCategory": "AudioCat_SFX",
+  "PreventSoundInterruption": true,
+  "MaxInstance": 6,
+  "Volume": -3
+}

@@ -1,0 +1,42 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Block_Break_Stone_Parts"
+    },
+    {
+      "SpawnerId": "Block_Break_Stone_Dust"
+    },
+    {
+      "SpawnerId": "Gobliterator_Slam_Impact_Debris"
+    },
+    {
+      "SpawnerId": "Gobliterator_Slam_Impact_Debris_Linger2",
+      "StartDelay": 0.15
+    },
+    {
+      "SpawnerId": "Explosion_Big_Sparks_Out"
+    },
+    {
+      "SpawnerId": "HS_Tren_Polvo",
+      "LifeSpan": {
+        "Min": 0.5,
+        "Max": 0.5
+      },
+      "StartDelay": 0.1
+    },
+    {
+      "SpawnerId": "HS_Tren_Polvo",
+      "LifeSpan": {
+        "Min": 0.4,
+        "Max": 0.4
+      },
+      "StartDelay": 0.6,
+      "PositionOffset": {
+        "X": -2,
+        "Y": -1
+      }
+    }
+  ],
+  "CullDistance": 180,
+  "IsImportant": true
+}

@@ -1,0 +1,19 @@
+{
+ "Model": "Items/HS_Gancho/PiezasTren/Chimenea.blockymodel",
+ "Texture": "Items/HS_Gancho/PiezasTren/Gold.png",
+ "EyeHeight": 0,
+ "HitBox": {
+  "Min": {
+   "X": -0.7,
+   "Y": 0,
+   "Z": -0.7
+  },
+  "Max": {
+   "X": 0.7,
+   "Y": 1.3,
+   "Z": 0.7
+  }
+ },
+ "MinScale": 0.05,
+ "MaxScale": 3
+}

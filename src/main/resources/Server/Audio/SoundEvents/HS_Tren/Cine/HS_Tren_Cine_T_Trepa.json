@@ -1,0 +1,39 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/Player_Climb_Up_01_Mas18.ogg",
+        "Sounds/HS_Tren/Cine/Player_Climb_Up_02_Mas18.ogg",
+        "Sounds/HS_Tren/Cine/Player_Climb_Up_03_Mas18.ogg",
+        "Sounds/HS_Tren/Cine/Player_Climb_Up_04_Mas18.ogg"
+      ],
+      "Volume": 4,
+      "RandomSettings": {
+        "MinPitch": -2,
+        "MaxPitch": 2
+      },
+      "RoundRobinHistorySize": 1
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/FS_Land_Wood_01_Sube2.ogg",
+        "Sounds/HS_Tren/Cine/FS_Land_Wood_02_Sube2.ogg",
+        "Sounds/HS_Tren/Cine/FS_Land_Wood_03_Sube2.ogg",
+        "Sounds/HS_Tren/Cine/FS_Land_Wood_04_Sube2.ogg",
+        "Sounds/HS_Tren/Cine/FS_Land_Wood_05_Sube2.ogg",
+        "Sounds/HS_Tren/Cine/FS_Land_Wood_06_Sube2.ogg"
+      ],
+      "Volume": -11,
+      "RandomSettings": {
+        "MinPitch": -1.0,
+        "MaxPitch": 1.0
+      },
+      "RoundRobinHistorySize": 1
+    }
+  ],
+  "Parent": "SFX_Attn_Loud",
+  "AudioCategory": "AudioCat_SFX",
+  "PreventSoundInterruption": true,
+  "MaxInstance": 4,
+  "Volume": 0
+}

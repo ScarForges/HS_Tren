@@ -1,0 +1,25 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/HS_Tren/Tren/Hierro_01.ogg",
+        "Sounds/HS_Tren/Tren/Hierro_02.ogg",
+        "Sounds/HS_Tren/Tren/Hierro_03.ogg",
+        "Sounds/HS_Tren/Tren/Hierro_04.ogg",
+        "Sounds/HS_Tren/Tren/Hierro_05.ogg"
+      ],
+      "Volume": 0,
+      "RandomSettings": {
+        "MinPitch": -1.2,
+        "MaxPitch": 1.2,
+        "MinVolume": -2.0
+      },
+      "RoundRobinHistorySize": 2
+    }
+  ],
+  "Parent": "SFX_Attn_Loud",
+  "AudioCategory": "AudioCat_SFX",
+  "PreventSoundInterruption": true,
+  "MaxInstance": 6,
+  "Volume": 0
+}

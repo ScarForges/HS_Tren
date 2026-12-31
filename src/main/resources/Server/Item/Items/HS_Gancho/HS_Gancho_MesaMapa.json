@@ -1,0 +1,33 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Bench_Arcane.name",
+    "Description": "server.items.Bench_Arcane.description"
+  },
+  "Icon": "Icons/ItemsGenerated/Bench_Arcane.png",
+  "Categories": [
+    "Furniture.Benches"
+  ],
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Solid",
+    "DrawType": "Model",
+    "Opacity": "Transparent",
+    "CustomModel": "Blocks/HS_Gancho/HS_Gancho_MesaMapa.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Blocks/HS_Gancho/HS_Gancho_MesaMapa.png",
+        "Weight": 1
+      }
+    ],
+    "HitboxType": "HS_Gancho_Mapa",
+    "VariantRotation": "NESW",
+    "Interactions": {
+      "Use": "Open_Container"
+    },
+    "BlockSoundSetId": "Wood",
+    "PhysicalMaterialId": "Wood",
+    "TextureComputedColor": "#4A3728",
+    "InteractionHint": "hsgancho.interactionHints.mapa"
+  },
+  "ItemSoundSetId": "ISS_Blocks_Wood"
+}

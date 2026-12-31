@@ -1,0 +1,37 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/HS_Tren/Tren/Hierro_01.ogg",
+        "Sounds/HS_Tren/Tren/Hierro_02.ogg",
+        "Sounds/HS_Tren/Tren/Hierro_03.ogg",
+        "Sounds/HS_Tren/Tren/Hierro_04.ogg",
+        "Sounds/HS_Tren/Tren/Hierro_05.ogg"
+      ],
+      "Volume": -5,
+      "RandomSettings": {
+        "MinPitch": -2,
+        "MaxPitch": 2
+      },
+      "RoundRobinHistorySize": 1
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/Ability_Charged_Shot_Crack_Stereo_01_Corte.ogg",
+        "Sounds/HS_Tren/Cine/Ability_Charged_Shot_Crack_Stereo_02_Corte.ogg",
+        "Sounds/HS_Tren/Cine/Ability_Charged_Shot_Crack_Stereo_03_Corte.ogg",
+        "Sounds/HS_Tren/Cine/Ability_Charged_Shot_Crack_Stereo_04_Corte.ogg"
+      ],
+      "Volume": -6,
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1
+      },
+      "RoundRobinHistorySize": 1
+    }
+  ],
+  "AudioCategory": "AudioCat_SFX",
+  "PreventSoundInterruption": true,
+  "MaxInstance": 3,
+  "Volume": -2
+}

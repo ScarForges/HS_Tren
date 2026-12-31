@@ -1,0 +1,144 @@
+{
+  "RenderMode": "BlendLinear",
+  "EmitOffset": {
+    "X": {
+      "Min": 9,
+      "Max": 20
+    },
+    "Y": {
+      "Min": 0,
+      "Max": 12
+    },
+    "Z": {
+      "Min": 9,
+      "Max": 20
+    }
+  },
+  "ParticleRotationInfluence": "Billboard",
+  "LinearFiltering": true,
+  "LightInfluence": 0.6,
+  "MaxConcurrentParticles": 90,
+  "ParticleLifeSpan": {
+    "Min": 0.5,
+    "Max": 0.75
+  },
+  "ParticleRotateWithSpawner": false,
+  "TrailSpawnerPositionMultiplier": 1,
+  "TrailSpawnerRotationMultiplier": 1,
+  "SpawnRate": {
+    "Min": 100,
+    "Max": 130
+  },
+  "InitialVelocity": {
+    "Yaw": {
+      "Min": 0,
+      "Max": 90
+    },
+    "Pitch": {
+      "Min": 0,
+      "Max": 120
+    },
+    "Speed": {
+      "Min": -9,
+      "Max": -13
+    }
+  },
+  "Attractors": [
+    {
+      "Position": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0
+      },
+      "RadialAxis": {
+        "X": 0,
+        "Y": 1,
+        "Z": 0
+      },
+      "Radius": 0,
+      "RadialTangentAcceleration": 0,
+      "LinearAcceleration": {
+        "X": 3.6,
+        "Y": -2.4,
+        "Z": 3.6
+      }
+    }
+  ],
+  "ParticleCollision": {
+    "BlockType": "All",
+    "Action": "Expire"
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Weather/Sand_Storm.png",
+    "FrameSize": {
+      "Width": 128,
+      "Height": 128
+    },
+    "ScaleRatioConstraint": "OneToOne",
+    "Animation": {
+      "0": {
+        "Opacity": 0,
+        "Scale": {
+          "X": {
+            "Min": 1,
+            "Max": 1
+          },
+          "Y": {
+            "Min": 1,
+            "Max": 1
+          }
+        }
+      },
+      "25": {
+        "Opacity": 0.75
+      },
+      "70": {
+        "Opacity": 0.75
+      },
+      "100": {
+        "Opacity": 0,
+        "Scale": {
+          "X": {
+            "Min": 1.6,
+            "Max": 1.6
+          },
+          "Y": {
+            "Min": 1.6,
+            "Max": 1.6
+          }
+        }
+      }
+    },
+    "InitialAnimationFrame": {
+      "Rotation": {
+        "X": {
+          "Min": 0,
+          "Max": 180
+        },
+        "Y": {
+          "Min": 0,
+          "Max": 0
+        },
+        "Z": {
+          "Min": 0,
+          "Max": 180
+        }
+      },
+      "Scale": {
+        "X": {
+          "Min": 0.35,
+          "Max": 0.55
+        },
+        "Y": {
+          "Min": 0.35,
+          "Max": 0.55
+        }
+      },
+      "Opacity": 1,
+      "FrameIndex": {
+        "Min": 0,
+        "Max": 0
+      }
+    }
+  }
+}

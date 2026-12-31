@@ -1,0 +1,25 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/HS_Tren/Tren/Siseo_01.ogg",
+        "Sounds/HS_Tren/Tren/Siseo_02.ogg",
+        "Sounds/HS_Tren/Tren/Siseo_03.ogg",
+        "Sounds/HS_Tren/Tren/Siseo_04.ogg",
+        "Sounds/HS_Tren/Tren/Siseo_05.ogg"
+      ],
+      "Volume": 0,
+      "RandomSettings": {
+        "MinPitch": -0.6,
+        "MaxPitch": 0.6,
+        "MinVolume": -1
+      },
+      "RoundRobinHistorySize": 2
+    }
+  ],
+  "Parent": "SFX_Attn_Loud",
+  "AudioCategory": "AudioCat_SFX",
+  "PreventSoundInterruption": true,
+  "MaxInstance": 4,
+  "Volume": -2
+}

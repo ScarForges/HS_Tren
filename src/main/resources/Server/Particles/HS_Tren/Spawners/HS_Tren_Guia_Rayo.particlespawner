@@ -1,0 +1,71 @@
+{
+  "RenderMode": "BlendAdd",
+  "ParticleRotationInfluence": "BillboardY",
+  "MaxConcurrentParticles": 6,
+  "ParticleLifeSpan": {
+    "Min": 1.4,
+    "Max": 1.4
+  },
+  "ParticleRotateWithSpawner": false,
+  "SpawnRate": {
+    "Min": 4.0,
+    "Max": 4.0
+  },
+  "InitialVelocity": {
+    "Yaw": {
+      "Min": 0,
+      "Max": 0
+    },
+    "Pitch": {
+      "Min": 90,
+      "Max": 90
+    },
+    "Speed": {
+      "Min": 0.1,
+      "Max": 0.3
+    }
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Basic/Ray.png",
+    "FrameSize": {
+      "Width": 32,
+      "Height": 96
+    },
+    "ScaleRatioConstraint": "None",
+    "UVOption": "None",
+    "CameraFarFadeStartDistance": 110.0,
+    "CameraFarFadeEndDistance": 140.0,
+    "Animation": {
+      "0": {
+        "Opacity": 0.0,
+        "Color": "#ffd36b"
+      },
+      "30": {
+        "Opacity": 0.9
+      },
+      "75": {
+        "Opacity": 0.7,
+        "Color": "#ffe9a8"
+      },
+      "100": {
+        "Opacity": 0.0,
+        "Color": "#fff4d0"
+      }
+    },
+    "InitialAnimationFrame": {
+      "Scale": {
+        "X": {
+          "Min": 2.4,
+          "Max": 2.8
+        },
+        "Y": {
+          "Min": 3.0,
+          "Max": 3.0
+        }
+      },
+      "Opacity": 1.0,
+      "Color": "#ffd36b"
+    }
+  },
+  "LinearFiltering": true
+}

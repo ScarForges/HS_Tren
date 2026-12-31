@@ -1,0 +1,70 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/HS_Tren/Tren/Cuerno_Lejano.ogg"
+      ],
+      "Volume": 0,
+      "RandomSettings": {
+        "MinPitch": -0.3,
+        "MaxPitch": 0.3,
+        "MinVolume": -2.0
+      }
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Tren/Martillo_01.ogg",
+        "Sounds/HS_Tren/Tren/Martillo_02.ogg",
+        "Sounds/HS_Tren/Tren/Martillo_03.ogg",
+        "Sounds/HS_Tren/Tren/Martillo_04.ogg"
+      ],
+      "Volume": -8,
+      "RandomSettings": {
+        "MinPitch": -0.6,
+        "MaxPitch": 0.6,
+        "MinVolume": -2.0
+      },
+      "RoundRobinHistorySize": 2,
+      "StartDelay": 0.55
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Tren/Martillo_01.ogg",
+        "Sounds/HS_Tren/Tren/Martillo_02.ogg",
+        "Sounds/HS_Tren/Tren/Martillo_03.ogg",
+        "Sounds/HS_Tren/Tren/Martillo_04.ogg"
+      ],
+      "Volume": -7,
+      "RandomSettings": {
+        "MinPitch": -0.6,
+        "MaxPitch": 0.6,
+        "MinVolume": -2.0
+      },
+      "RoundRobinHistorySize": 2,
+      "StartDelay": 0.85
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Tren/Martillo_01.ogg",
+        "Sounds/HS_Tren/Tren/Martillo_02.ogg",
+        "Sounds/HS_Tren/Tren/Martillo_03.ogg",
+        "Sounds/HS_Tren/Tren/Martillo_04.ogg"
+      ],
+      "Volume": -6,
+      "RandomSettings": {
+        "MinPitch": -0.6,
+        "MaxPitch": 0.6,
+        "MinVolume": -2.0
+      },
+      "RoundRobinHistorySize": 2,
+      "StartDelay": 1.15
+    }
+  ],
+  "Parent": "SFX_Attn_VeryLoud",
+  "AudioCategory": "AudioCat_SFX",
+  "PreventSoundInterruption": true,
+  "MaxInstance": 1,
+  "Volume": -1,
+  "StartAttenuationDistance": 40,
+  "MaxDistance": 160
+}

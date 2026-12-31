@@ -1,0 +1,15 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Death_Cloud"
+    },
+    {
+      "SpawnerId": "Death_Shockwave"
+    },
+    {
+      "SpawnerId": "Explosion_Small_Sparks_Linger",
+      "StartDelay": 0.05
+    }
+  ],
+  "CullDistance": 80
+}

@@ -1,0 +1,35 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/NPC_Feastmaster_Whoosh_Slam_01_Baja3.ogg",
+        "Sounds/HS_Tren/Cine/NPC_Feastmaster_Whoosh_Slam_02_Baja3.ogg",
+        "Sounds/HS_Tren/Cine/NPC_Feastmaster_Whoosh_Slam_03_Baja3.ogg",
+        "Sounds/HS_Tren/Cine/NPC_Feastmaster_Whoosh_Slam_04_Baja3.ogg"
+      ],
+      "Volume": -4,
+      "RandomSettings": {
+        "MinPitch": -1.0,
+        "MaxPitch": 1.0
+      },
+      "RoundRobinHistorySize": 1
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/Memories_Statue_Rumble_Corte.ogg"
+      ],
+      "Volume": -4,
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1
+      }
+    }
+  ],
+  "Parent": "SFX_Attn_Loud",
+  "AudioCategory": "AudioCat_Ambient",
+  "PreventSoundInterruption": true,
+  "MaxInstance": 2,
+  "Volume": -2,
+  "StartAttenuationDistance": 45,
+  "MaxDistance": 110
+}

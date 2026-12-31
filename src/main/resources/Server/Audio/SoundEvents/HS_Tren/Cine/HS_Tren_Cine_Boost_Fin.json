@@ -1,0 +1,37 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/Vapor_01_Baja2.ogg",
+        "Sounds/HS_Tren/Cine/Vapor_02_Baja2.ogg",
+        "Sounds/HS_Tren/Cine/Vapor_03_Baja2.ogg",
+        "Sounds/HS_Tren/Cine/Vapor_04_Baja2.ogg",
+        "Sounds/HS_Tren/Cine/Vapor_05_Baja2.ogg",
+        "Sounds/HS_Tren/Cine/Vapor_06_Baja2.ogg"
+      ],
+      "Volume": -10,
+      "RandomSettings": {
+        "MinPitch": -1.0,
+        "MaxPitch": 1.0
+      },
+      "RoundRobinHistorySize": 1
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/Ability_Wind_Strike_Imbue_Stereo_01_Baja5.ogg",
+        "Sounds/HS_Tren/Cine/Ability_Wind_Strike_Imbue_Stereo_02_Baja5.ogg",
+        "Sounds/HS_Tren/Cine/Ability_Wind_Strike_Imbue_Stereo_03_Baja5.ogg"
+      ],
+      "Volume": -4,
+      "RandomSettings": {
+        "MinPitch": -1.0,
+        "MaxPitch": 1.0
+      },
+      "RoundRobinHistorySize": 1
+    }
+  ],
+  "AudioCategory": "AudioCat_SFX",
+  "PreventSoundInterruption": true,
+  "MaxInstance": 2,
+  "Volume": -4
+}

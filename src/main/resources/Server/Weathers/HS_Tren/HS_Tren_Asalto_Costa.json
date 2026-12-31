@@ -1,0 +1,15 @@
+{
+  "Parent": "Zone1_Storm",
+  "FogColors": [
+    {
+      "Hour": 0,
+      "Color": "#3e5566"
+    }
+  ],
+  "ColorFilters": [
+    {
+      "Hour": 0,
+      "Color": "#dce8f2"
+    }
+  ]
+}

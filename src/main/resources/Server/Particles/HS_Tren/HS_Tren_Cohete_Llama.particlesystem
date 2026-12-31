@@ -1,0 +1,9 @@
+{
+ "Spawners": [
+  {
+   "SpawnerId": "HS_Tren_Estela_Fuego"
+  }
+ ],
+ "CullDistance": 260.0,
+ "IsImportant": true
+}

@@ -1,0 +1,97 @@
+{
+  "RenderMode": "BlendLinear",
+  "EmitOffset": {
+    "X": {
+      "Min": 2,
+      "Max": 14
+    },
+    "Y": {
+      "Min": 1,
+      "Max": 9
+    },
+    "Z": {
+      "Min": 2,
+      "Max": 14
+    }
+  },
+  "ParticleRotationInfluence": "Billboard",
+  "LinearFiltering": true,
+  "LightInfluence": 0,
+  "MaxConcurrentParticles": 150,
+  "ParticleLifeSpan": {
+    "Min": 2,
+    "Max": 3.4
+  },
+  "ParticleRotateWithSpawner": false,
+  "TrailSpawnerPositionMultiplier": 1,
+  "TrailSpawnerRotationMultiplier": 1,
+  "SpawnRate": {
+    "Min": 36,
+    "Max": 44
+  },
+  "InitialVelocity": {
+    "Yaw": {
+      "Min": 90,
+      "Max": 180
+    },
+    "Pitch": {
+      "Min": 0,
+      "Max": 80
+    },
+    "Speed": {
+      "Min": 0.05,
+      "Max": 0.25
+    }
+  },
+  "Particle": {
+    "Texture": "Particles/Textures/Weather/Dust.png",
+    "FrameSize": {
+      "Width": 32,
+      "Height": 32
+    },
+    "ScaleRatioConstraint": "OneToOne",
+    "Animation": {
+      "0": {
+        "Opacity": 0
+      },
+      "50": {
+        "Opacity": 0.8
+      },
+      "100": {
+        "Opacity": 0
+      }
+    },
+    "InitialAnimationFrame": {
+      "Rotation": {
+        "X": {
+          "Min": 0,
+          "Max": 360
+        },
+        "Y": {
+          "Min": 0,
+          "Max": 0
+        },
+        "Z": {
+          "Min": 0,
+          "Max": 360
+        }
+      },
+      "Scale": {
+        "X": {
+          "Min": 0.06,
+          "Max": 0.13
+        },
+        "Y": {
+          "Min": 0.06,
+          "Max": 0.13
+        }
+      },
+      "Opacity": 1,
+      "FrameIndex": {
+        "Min": 0,
+        "Max": 0
+      },
+      "Color": "#ffe08a"
+    }
+  }
+}

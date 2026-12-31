@@ -1,0 +1,155 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Weapons/Explosives/Explosion_Transients_01.ogg",
+        "Sounds/Weapons/Explosives/Explosion_Transients_02.ogg",
+        "Sounds/Weapons/Explosives/Explosion_Transients_03.ogg",
+        "Sounds/Weapons/Explosives/Explosion_Transients_04.ogg",
+        "Sounds/Weapons/Explosives/Explosion_Transients_05.ogg",
+        "Sounds/Weapons/Explosives/Explosion_Transients_06.ogg"
+      ],
+      "Volume": -4,
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1
+      },
+      "RoundRobinHistorySize": 1
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/Explosion_Boomshroom_01_Baja2.ogg",
+        "Sounds/HS_Tren/Cine/Explosion_Boomshroom_02_Baja2.ogg",
+        "Sounds/HS_Tren/Cine/Explosion_Boomshroom_03_Baja2.ogg",
+        "Sounds/HS_Tren/Cine/Explosion_Boomshroom_04_Baja2.ogg",
+        "Sounds/HS_Tren/Cine/Explosion_Boomshroom_05_Baja2.ogg",
+        "Sounds/HS_Tren/Cine/Explosion_Boomshroom_06_Baja2.ogg",
+        "Sounds/HS_Tren/Cine/Explosion_Boomshroom_07_Baja2.ogg"
+      ],
+      "Volume": 1,
+      "RandomSettings": {
+        "MinPitch": -1.0,
+        "MaxPitch": 1.0
+      },
+      "RoundRobinHistorySize": 1
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/Explosion_Boomshroom_Barrel_01_Baja5.ogg",
+        "Sounds/HS_Tren/Cine/Explosion_Boomshroom_Barrel_02_Baja5.ogg",
+        "Sounds/HS_Tren/Cine/Explosion_Boomshroom_Barrel_03_Baja5.ogg",
+        "Sounds/HS_Tren/Cine/Explosion_Boomshroom_Barrel_04_Baja5.ogg",
+        "Sounds/HS_Tren/Cine/Explosion_Boomshroom_Barrel_05_Baja5.ogg",
+        "Sounds/HS_Tren/Cine/Explosion_Boomshroom_Barrel_06_Baja5.ogg",
+        "Sounds/HS_Tren/Cine/Explosion_Boomshroom_Barrel_07_Baja5.ogg"
+      ],
+      "Volume": -5,
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1
+      },
+      "RoundRobinHistorySize": 1,
+      "StartDelay": 0.12
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/Memories_Statue_Rumble_Corte.ogg"
+      ],
+      "Volume": 5,
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1
+      },
+      "StartDelay": 0.2
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/Tombstone_Break_01_Baja3.ogg"
+      ],
+      "Volume": -1,
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1
+      },
+      "StartDelay": 0.45
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/Stone_Break_Debris_01_Baja2.ogg",
+        "Sounds/HS_Tren/Cine/Stone_Break_Debris_02_Baja2.ogg",
+        "Sounds/HS_Tren/Cine/Stone_Break_Debris_03_Baja2.ogg",
+        "Sounds/HS_Tren/Cine/Stone_Break_Debris_04_Baja2.ogg",
+        "Sounds/HS_Tren/Cine/Stone_Break_Debris_05_Baja2.ogg",
+        "Sounds/HS_Tren/Cine/Stone_Break_Debris_06_Baja2.ogg"
+      ],
+      "Volume": 1,
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1
+      },
+      "RoundRobinHistorySize": 1,
+      "StartDelay": 0.9
+    },
+    {
+      "Files": [
+        "Sounds/Blocks/Stone/Stone_Break_Debris_01.ogg",
+        "Sounds/Blocks/Stone/Stone_Break_Debris_02.ogg",
+        "Sounds/Blocks/Stone/Stone_Break_Debris_03.ogg",
+        "Sounds/Blocks/Stone/Stone_Break_Debris_04.ogg",
+        "Sounds/Blocks/Stone/Stone_Break_Debris_05.ogg",
+        "Sounds/Blocks/Stone/Stone_Break_Debris_06.ogg"
+      ],
+      "Volume": -2,
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1
+      },
+      "RoundRobinHistorySize": 1,
+      "StartDelay": 1.5
+    },
+    {
+      "Files": [
+        "Sounds/Blocks/Stone/Stone_Break_Debris_01.ogg",
+        "Sounds/Blocks/Stone/Stone_Break_Debris_02.ogg",
+        "Sounds/Blocks/Stone/Stone_Break_Debris_03.ogg",
+        "Sounds/Blocks/Stone/Stone_Break_Debris_04.ogg",
+        "Sounds/Blocks/Stone/Stone_Break_Debris_05.ogg",
+        "Sounds/Blocks/Stone/Stone_Break_Debris_06.ogg"
+      ],
+      "Volume": -6,
+      "RandomSettings": {
+        "MinPitch": 0,
+        "MaxPitch": 2
+      },
+      "RoundRobinHistorySize": 1,
+      "StartDelay": 2.3
+    }
+  ],
+  "Parent": "SFX_Attn_VeryLoud",
+  "AudioCategory": "AudioCat_SFX",
+  "PreventSoundInterruption": true,
+  "MaxInstance": 1,
+  "Volume": -4,
+  "DuckingRules": [
+    {
+      "TargetCategory": "AudioCat_Music",
+      "DuckingVolumeDb": -3,
+      "AttackMs": 60,
+      "HoldMs": 250,
+      "ReleaseMs": 500,
+      "Curve": "SCurve",
+      "ReleaseCurve": "SCurve"
+    },
+    {
+      "TargetCategory": "AudioCat_Ambient",
+      "DuckingVolumeDb": -7,
+      "AttackMs": 60,
+      "HoldMs": 300,
+      "ReleaseMs": 600,
+      "Curve": "SCurve",
+      "ReleaseCurve": "SCurve"
+    }
+  ],
+  "StartAttenuationDistance": 60,
+  "MaxDistance": 160
+}

@@ -1,0 +1,44 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Bench_Furnace.name",
+    "Description": "server.items.Bench_Furnace.description"
+  },
+  "Icon": "Icons/ItemsGenerated/Bench_Furnace.png",
+  "Categories": [
+    "Furniture.Benches"
+  ],
+  "MaxStack": 1,
+  "BlockType": {
+    "Material": "Solid",
+    "DrawType": "Model",
+    "Opacity": "Transparent",
+    "CustomModel": "Blocks/HS_Gancho/HS_Gancho_Caldera.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Blocks/HS_Gancho/HS_Gancho_Caldera.png",
+        "Weight": 1
+      }
+    ],
+    "VariantRotation": "NESW",
+    "Interactions": {
+      "Use": "Open_Container"
+    },
+    "Light": {
+      "Color": "#B72"
+    },
+    "Looping": true,
+    "CustomModelAnimation": "Blocks/HS_Gancho/HS_Gancho_Caldera.blockyanim",
+    "Particles": [
+      {
+        "SystemId": "Fire_Furnace_On",
+        "TargetNodeName": "Fire",
+        "Scale": 1.2
+      }
+    ],
+    "BlockParticleSetId": "Stone",
+    "BlockSoundSetId": "Stone",
+    "PhysicalMaterialId": "Stone",
+    "TextureComputedColor": "#5A4630"
+  },
+  "ItemSoundSetId": "ISS_Blocks_Stone"
+}

@@ -1,0 +1,24 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/Ability_Wind_Strike_Slash_01_Baja5.ogg",
+        "Sounds/HS_Tren/Cine/Ability_Wind_Strike_Slash_02_Baja5.ogg",
+        "Sounds/HS_Tren/Cine/Ability_Wind_Strike_Slash_03_Baja5.ogg",
+        "Sounds/HS_Tren/Cine/Ability_Wind_Strike_Slash_04_Baja5.ogg",
+        "Sounds/HS_Tren/Cine/Ability_Wind_Strike_Slash_05_Baja5.ogg",
+        "Sounds/HS_Tren/Cine/Ability_Wind_Strike_Slash_06_Baja5.ogg"
+      ],
+      "Volume": -3,
+      "RandomSettings": {
+        "MinPitch": -1.0,
+        "MaxPitch": 1.0
+      },
+      "RoundRobinHistorySize": 1
+    }
+  ],
+  "AudioCategory": "AudioCat_SFX",
+  "PreventSoundInterruption": true,
+  "MaxInstance": 1,
+  "Volume": -9
+}

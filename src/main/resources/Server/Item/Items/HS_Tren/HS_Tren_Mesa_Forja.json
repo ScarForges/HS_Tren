@@ -1,0 +1,101 @@
+{
+  "TranslationProperties": {
+    "Name": "hstren.items.HS_Tren_Mesa_Forja.name",
+    "Description": "hstren.items.HS_Tren_Mesa_Forja.description"
+  },
+  "Icon": "Icons/ItemsGenerated/Bench_Weapon.png",
+  "Categories": [
+    "Furniture.Benches"
+  ],
+  "BlockType": {
+    "Material": "Solid",
+    "DrawType": "Model",
+    "Opacity": "Transparent",
+    "CustomModel": "Blocks/Benches/Weapon.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Texture": "Blocks/Benches/Weapon_Texture.png",
+        "Weight": 1
+      }
+    ],
+    "VariantRotation": "NESW",
+    "HitboxType": "Bench_Weapon",
+    "BlockEntity": {
+      "Components": {
+        "BenchBlock": {}
+      }
+    },
+    "State": {
+      "Definitions": {
+        "CraftCompleted": {
+          "CustomModelAnimation": "Blocks/Benches/Weapon_Crafting.blockyanim",
+          "Looping": true
+        },
+        "CraftCompletedInstant": {
+          "CustomModelAnimation": "Blocks/Benches/Weapon_Crafting.blockyanim"
+        }
+      }
+    },
+    "Gathering": {
+      "Breaking": {
+        "GatherType": "Benches"
+      }
+    },
+    "Bench": {
+      "Type": "Crafting",
+      "Id": "HS_Tren_Mesa_Forja",
+      "Categories": [
+        {
+          "Id": "HS_Tren_Espadas",
+          "Icon": "Icons/CraftingCategories/Armory/Sword.png",
+          "Name": "server.benchCategories.sword"
+        },
+        {
+          "Id": "HS_Tren_Mazas",
+          "Icon": "Icons/CraftingCategories/Armory/Mace.png",
+          "Name": "server.benchCategories.mace"
+        },
+        {
+          "Id": "HS_Tren_Escudos",
+          "Icon": "Icons/CraftingCategories/Armory/Shield.png",
+          "Name": "server.benchCategories.shield"
+        }
+      ],
+      "LocalOpenSoundEventId": "SFX_Weapon_Bench_Open",
+      "LocalCloseSoundEventId": "SFX_Weapon_Bench_Close",
+      "CompletedSoundEventId": "HS_Tren_SFX_Hierro"
+    },
+    "BlockParticleSetId": "Stone",
+    "ParticleColor": "#5C583E",
+    "Support": {
+      "Down": [
+        {
+          "FaceType": "Full"
+        }
+      ]
+    },
+    "BlockSoundSetId": "Stone",
+    "TextureComputedColor": "#473326"
+  },
+  "PlayerAnimationsId": "Block",
+  "IconProperties": {
+    "Scale": 0.37,
+    "Translation": [
+      18.7,
+      -15
+    ],
+    "Rotation": [
+      22.5,
+      45,
+      22.5
+    ]
+  },
+  "Tags": {
+    "Type": [
+      "Bench"
+    ]
+  },
+  "MaxStack": 1,
+  "ItemLevel": 2,
+  "ItemSoundSetId": "ISS_Blocks_Wood"
+}

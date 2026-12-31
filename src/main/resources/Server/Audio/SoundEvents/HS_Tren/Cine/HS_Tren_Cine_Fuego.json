@@ -1,0 +1,19 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/NPC/Intelligent/Goblins/Gobliterator/NPC_Goblin_Gobliterator_Flamethrower_Loop_01.ogg"
+      ],
+      "Volume": -10,
+      "Looping": true,
+      "RandomSettings": {
+        "MaxStartOffset": 5
+      }
+    }
+  ],
+  "Parent": "SFX_Attn_VeryLoud",
+  "AudioCategory": "AudioCat_Ambient",
+  "PreventSoundInterruption": true,
+  "MaxInstance": 2,
+  "Volume": 0
+}

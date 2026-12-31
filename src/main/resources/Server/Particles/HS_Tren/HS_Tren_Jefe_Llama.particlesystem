@@ -1,0 +1,15 @@
+{
+ "Spawners": [
+  {
+   "SpawnerId": "HS_Tren_Llama_Fuego"
+  },
+  {
+   "SpawnerId": "HS_Tren_Llama_Nucleo"
+  },
+  {
+   "SpawnerId": "HS_Tren_Llama_Chispa"
+  }
+ ],
+ "CullDistance": 260.0,
+ "IsImportant": true
+}

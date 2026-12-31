@@ -1,0 +1,168 @@
+{
+  "Parent": "Zone3_Northern_Lights",
+  "Tags": {
+    "Zone3": []
+  },
+  "Stars": "Sky/Stars3.png",
+  "SkyTopColors": [
+    {
+      "Hour": 0,
+      "Color": "rgba(#030503, 0.35)"
+    }
+  ],
+  "SkyBottomColors": [
+    {
+      "Hour": 0,
+      "Color": "rgba(#0f260c, 0.55)"
+    }
+  ],
+  "SkySunsetColors": [
+    {
+      "Hour": 0,
+      "Color": "rgba(#5a9a1c, 0.12)"
+    }
+  ],
+  "FogColors": [
+    {
+      "Hour": 0,
+      "Color": "#081008"
+    }
+  ],
+  "FogDensities": [
+    {
+      "Hour": 0,
+      "Value": 0.06
+    }
+  ],
+  "FogHeightFalloffs": [
+    {
+      "Hour": 0,
+      "Value": 4.0
+    }
+  ],
+  "FogDistance": [
+    160.0,
+    900.0
+  ],
+  "SunScales": [
+    {
+      "Hour": 0,
+      "Value": 0.0
+    }
+  ],
+  "SunColors": [
+    {
+      "Hour": 0,
+      "Color": "#ffffff"
+    }
+  ],
+  "SunGlowColors": [
+    {
+      "Hour": 0,
+      "Color": "rgba(#ffffff, 0)"
+    }
+  ],
+  "SunlightColors": [
+    {
+      "Hour": 0,
+      "Color": "#dfe8cc"
+    }
+  ],
+  "SunlightDampingMultipliers": [
+    {
+      "Hour": 0,
+      "Value": 1.0
+    }
+  ],
+  "Moons": [
+    {
+      "Day": 0,
+      "Texture": "Sky/MoonCycle/Moon_Full.png"
+    },
+    {
+      "Day": 1,
+      "Texture": "Sky/MoonCycle/Moon_Full.png"
+    },
+    {
+      "Day": 2,
+      "Texture": "Sky/MoonCycle/Moon_Full.png"
+    },
+    {
+      "Day": 3,
+      "Texture": "Sky/MoonCycle/Moon_Full.png"
+    },
+    {
+      "Day": 4,
+      "Texture": "Sky/MoonCycle/Moon_Full.png"
+    },
+    {
+      "Day": 5,
+      "Texture": "Sky/MoonCycle/Moon_Full.png"
+    },
+    {
+      "Day": 6,
+      "Texture": "Sky/MoonCycle/Moon_Full.png"
+    }
+  ],
+  "MoonScales": [
+    {
+      "Hour": 0,
+      "Value": 8.0
+    }
+  ],
+  "MoonColors": [
+    {
+      "Hour": 0,
+      "Color": "rgba(#b9f07a, 1.0)"
+    }
+  ],
+  "MoonGlowColors": [
+    {
+      "Hour": 0,
+      "Color": "rgba(#7ad83a, 0.7)"
+    }
+  ],
+  "ColorFilters": [
+    {
+      "Hour": 0,
+      "Color": "#ffffff"
+    }
+  ],
+  "Clouds": [
+    {
+      "Texture": "Sky/Clouds/Void_Base.png",
+      "Colors": [
+        {
+          "Hour": 0,
+          "Color": "rgba(#2f6a14, 0.22)"
+        }
+      ],
+      "Speeds": [
+        {
+          "Hour": 0,
+          "Value": 0.25
+        }
+      ]
+    },
+    {
+      "Texture": "Sky/Clouds/Void_Highlights.png",
+      "Colors": [
+        {
+          "Hour": 0,
+          "Color": "rgba(#b6f04a, 0.14)"
+        }
+      ],
+      "Speeds": [
+        {
+          "Hour": 0,
+          "Value": 0.3
+        }
+      ]
+    }
+  ],
+  "Particle": {
+    "SystemId": "Magic_Sparks_GS",
+    "OvergroundOnly": false,
+    "Color": "#c8ff8a"
+  }
+}

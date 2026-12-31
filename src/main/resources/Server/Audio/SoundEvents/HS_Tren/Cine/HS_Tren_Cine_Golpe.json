@@ -1,0 +1,76 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/NPC/Intelligent/Goblins/Gobliterator/NPC_Goblin_Gobliterator_Rocket_Barrage_Explosion_01.ogg"
+      ],
+      "Volume": -1,
+      "RandomSettings": {
+        "MinPitch": -2,
+        "MaxPitch": 2
+      }
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/Debris_Dull_Metal_A_01_Baja4.ogg",
+        "Sounds/HS_Tren/Cine/Debris_Dull_Metal_A_02_Baja4.ogg",
+        "Sounds/HS_Tren/Cine/Debris_Dull_Metal_A_03_Baja4.ogg",
+        "Sounds/HS_Tren/Cine/Debris_Dull_Metal_A_04_Baja4.ogg"
+      ],
+      "Volume": 4,
+      "RandomSettings": {
+        "MinPitch": -1.0,
+        "MaxPitch": 1.0
+      },
+      "RoundRobinHistorySize": 1
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/Block_Hit_Weight_Baja6.ogg"
+      ],
+      "Volume": 5,
+      "RandomSettings": {
+        "MinPitch": -1.0,
+        "MaxPitch": 1.0
+      }
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/Ability_Charged_Shot_Crack_Stereo_01_Baja5.ogg",
+        "Sounds/HS_Tren/Cine/Ability_Charged_Shot_Crack_Stereo_02_Baja5.ogg",
+        "Sounds/HS_Tren/Cine/Ability_Charged_Shot_Crack_Stereo_03_Baja5.ogg",
+        "Sounds/HS_Tren/Cine/Ability_Charged_Shot_Crack_Stereo_04_Baja5.ogg"
+      ],
+      "Volume": -5,
+      "RandomSettings": {
+        "MinPitch": -1.0,
+        "MaxPitch": 1.0
+      },
+      "RoundRobinHistorySize": 1
+    }
+  ],
+  "AudioCategory": "AudioCat_SFX",
+  "PreventSoundInterruption": true,
+  "MaxInstance": 3,
+  "Volume": -3,
+  "DuckingRules": [
+    {
+      "TargetCategory": "AudioCat_Music",
+      "DuckingVolumeDb": -3,
+      "AttackMs": 60,
+      "HoldMs": 250,
+      "ReleaseMs": 500,
+      "Curve": "SCurve",
+      "ReleaseCurve": "SCurve"
+    },
+    {
+      "TargetCategory": "AudioCat_Ambient",
+      "DuckingVolumeDb": -7,
+      "AttackMs": 60,
+      "HoldMs": 300,
+      "ReleaseMs": 600,
+      "Curve": "SCurve",
+      "ReleaseCurve": "SCurve"
+    }
+  ]
+}

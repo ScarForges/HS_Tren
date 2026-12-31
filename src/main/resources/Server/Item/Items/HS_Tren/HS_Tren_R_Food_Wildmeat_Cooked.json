@@ -1,0 +1,38 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Food_Wildmeat_Cooked.name"
+  },
+  "Variant": true,
+  "Parent": "Food_Wildmeat_Cooked",
+  "Recipe": {
+    "Input": [
+      {
+        "ItemId": "Food_Wildmeat_Raw",
+        "Quantity": 1
+      },
+      {
+        "ItemId": "Ingredient_Charcoal",
+        "Quantity": 1
+      }
+    ],
+    "Output": [
+      {
+        "ItemId": "Food_Wildmeat_Cooked",
+        "Quantity": 1
+      }
+    ],
+    "OutputQuantity": 1,
+    "BenchRequirement": [
+      {
+        "Type": "Crafting",
+        "Id": "HS_Tren_Mesa_Fundicion",
+        "Categories": [
+          "HS_Tren_Cocina"
+        ]
+      }
+    ],
+    "TimeSeconds": 1,
+    "KnowledgeRequired": false
+  },
+  "Icon": "Icons/ItemsGenerated/Food_Wildmeat_Cooked.png"
+}

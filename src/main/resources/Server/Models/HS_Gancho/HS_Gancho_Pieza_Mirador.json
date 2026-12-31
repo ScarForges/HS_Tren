@@ -1,0 +1,19 @@
+{
+ "Model": "Items/HS_Gancho/Farol_Mirador.blockymodel",
+ "Texture": "Items/HS_Gancho/Farol_Mirador_Texture.png",
+ "EyeHeight": 0.2,
+ "HitBox": {
+  "Min": {
+   "X": -0.2,
+   "Y": 0,
+   "Z": -0.2
+  },
+  "Max": {
+   "X": 0.2,
+   "Y": 0.6,
+   "Z": 0.2
+  }
+ },
+ "MinScale": 0.05,
+ "MaxScale": 5
+}

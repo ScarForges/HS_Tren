@@ -1,0 +1,49 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/HS_Tren/HS_Tren_Chug_01.ogg",
+        "Sounds/HS_Tren/HS_Tren_Chug_02.ogg",
+        "Sounds/HS_Tren/HS_Tren_Chug_03.ogg",
+        "Sounds/HS_Tren/HS_Tren_Chug_04.ogg"
+      ],
+      "Volume": 8,
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1
+      },
+      "RoundRobinHistorySize": 1
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Tren/Bufido_01.ogg",
+        "Sounds/HS_Tren/Tren/Bufido_02.ogg",
+        "Sounds/HS_Tren/Tren/Bufido_03.ogg",
+        "Sounds/HS_Tren/Tren/Bufido_04.ogg"
+      ],
+      "Volume": -5,
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1
+      },
+      "RoundRobinHistorySize": 1
+    },
+    {
+      "Files": [
+        "Sounds/Blocks/Generic/Block_Hit_Weight.ogg"
+      ],
+      "Volume": 0,
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1
+      }
+    }
+  ],
+  "Parent": "SFX_Attn_Loud",
+  "AudioCategory": "AudioCat_Ambient",
+  "PreventSoundInterruption": true,
+  "MaxInstance": 3,
+  "Volume": 0,
+  "StartAttenuationDistance": 20,
+  "MaxDistance": 75
+}

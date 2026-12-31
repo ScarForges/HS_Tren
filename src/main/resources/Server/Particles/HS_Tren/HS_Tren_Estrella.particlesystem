@@ -1,0 +1,12 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "HS_Tren_Estrella_Punto",
+      "LifeSpan": {
+        "Min": 0.1,
+        "Max": 0.1
+      }
+    }
+  ],
+  "CullDistance": 110
+}

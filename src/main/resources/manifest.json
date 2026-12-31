@@ -1,0 +1,20 @@
+{
+  "Group": "HubSocial",
+  "Name": "HS_Tren",
+  "Version": "${version}",
+  "Authors": [
+    {
+      "Name": "HubSocialStudios"
+    }
+  ],
+  "Description": "ModJam: el Tren. Un tren de vapor que nunca para, hecho de bloques que se mueven contigo encima. Echa carbon, pesca material con el gancho y la grua, mejora el tren vagon a vagon y cruza siete paisajes hasta el espacio, donde espera el Gobliterator.",
+  "ServerVersion": ">=0.8.0-pre.0",
+  "Dependencies": {
+    "Hytale:EntityModule": "*",
+      "Hytale:DamageModule": "*"
+  },
+  "LoadOrder": "POSTWORLD",
+  "DisabledByDefault": false,
+  "Main": "com.hubsocial.tren.TrenPlugin",
+  "IncludesAssetPack": true
+}

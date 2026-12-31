@@ -1,0 +1,21 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Upgrade_Star_Burst"
+    },
+    {
+      "SpawnerId": "Goblin_Decorative_Sparks_Burst"
+    },
+    {
+      "SpawnerId": "Block_Treasure_Glitter",
+      "LifeSpan": {
+        "Min": 1.5,
+        "Max": 1.5
+      }
+    },
+    {
+      "SpawnerId": "Death_Cloud"
+    }
+  ],
+  "CullDistance": 60
+}

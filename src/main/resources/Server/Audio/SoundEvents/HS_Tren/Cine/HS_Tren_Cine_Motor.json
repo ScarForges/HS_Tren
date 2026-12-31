@@ -1,0 +1,39 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/NPC/Intelligent/Goblins/Gobliterator/NPC_Goblin_Gobliterator_Engine_Loop_01.ogg"
+      ],
+      "Volume": 6,
+      "Looping": true,
+      "RandomSettings": {
+        "MaxStartOffset": 5
+      }
+    },
+    {
+      "Files": [
+        "Sounds/Weapons/Staff/Flame/Staff_Flame_Flamethrower_Loop_01.ogg"
+      ],
+      "Volume": -13,
+      "Looping": true,
+      "RandomSettings": {
+        "MaxStartOffset": 5
+      }
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Tren/Zumbido.ogg"
+      ],
+      "Volume": -19,
+      "Looping": true,
+      "RandomSettings": {
+        "MaxStartOffset": 5
+      }
+    }
+  ],
+  "Parent": "SFX_Attn_VeryLoud",
+  "AudioCategory": "AudioCat_Ambient",
+  "PreventSoundInterruption": true,
+  "MaxInstance": 2,
+  "Volume": 0
+}

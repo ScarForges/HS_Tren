@@ -1,0 +1,154 @@
+{
+ "Model": "NPC/HS_Tren/Cubi/Model/Cubi.blockymodel",
+ "Texture": "NPC/HS_Tren/Cubi/Model/Cubi.png",
+ "Icon": "Icons/ModelsGenerated/HS_Tren_Cubi.png",
+ "IconProperties": {
+  "Scale": 0.5,
+  "Rotation": [
+   16,
+   27,
+   8
+  ],
+  "Translation": [
+   2,
+   -30
+  ]
+ },
+ "Light": {
+  "Color": "#997"
+ },
+ "MinScale": 2.0,
+ "MaxScale": 2.0,
+ "EyeHeight": 0.478,
+ "HitBox": {
+  "Min": {
+   "X": -0.16,
+   "Y": 0.322,
+   "Z": -0.16
+  },
+  "Max": {
+   "X": 0.16,
+   "Y": 0.635,
+   "Z": 0.16
+  }
+ },
+ "AnimationSets": {
+  "Idle": {
+   "Animations": [
+    {
+     "Animation": "NPC/HS_Tren/Cubi/Animations/HS_Tren_Cubi_Reposo.blockyanim",
+     "Looping": true,
+     "BlendingDuration": 0.25
+    }
+   ]
+  },
+  "FlyIdle": {
+   "Animations": [
+    {
+     "Animation": "NPC/HS_Tren/Cubi/Animations/HS_Tren_Cubi_Reposo.blockyanim",
+     "Looping": true,
+     "BlendingDuration": 0.25
+    }
+   ]
+  },
+  "Fly": {
+   "Animations": [
+    {
+     "Animation": "NPC/HS_Tren/Cubi/Animations/HS_Tren_Cubi_Reposo.blockyanim",
+     "Looping": true,
+     "BlendingDuration": 0.25
+    }
+   ]
+  },
+  "FlyBackward": {
+   "Animations": [
+    {
+     "Animation": "NPC/HS_Tren/Cubi/Animations/HS_Tren_Cubi_Reposo.blockyanim",
+     "Looping": true,
+     "BlendingDuration": 0.25
+    }
+   ]
+  },
+  "FlyFast": {
+   "Animations": [
+    {
+     "Animation": "NPC/HS_Tren/Cubi/Animations/HS_Tren_Cubi_Reposo.blockyanim",
+     "Looping": true,
+     "BlendingDuration": 0.25
+    }
+   ]
+  },
+  "Hablar": {
+   "Animations": [
+    {
+     "Animation": "NPC/HS_Tren/Cubi/Animations/HS_Tren_Cubi_Hablar.blockyanim",
+     "Looping": true,
+     "BlendingDuration": 0.1
+    }
+   ]
+  },
+  "Aparecer": {
+   "Animations": [
+    {
+     "Animation": "NPC/HS_Tren/Cubi/Animations/HS_Tren_Cubi_Aparecer.blockyanim",
+     "Looping": false,
+     "BlendingDuration": 0.0
+    }
+   ]
+  },
+  "Saltito": {
+   "Animations": [
+    {
+     "Animation": "NPC/HS_Tren/Cubi/Animations/HS_Tren_Cubi_Saltito.blockyanim",
+     "Looping": false,
+     "BlendingDuration": 0.1
+    }
+   ]
+  },
+  "Inclinar": {
+   "Animations": [
+    {
+     "Animation": "NPC/HS_Tren/Cubi/Animations/HS_Tren_Cubi_Inclinar.blockyanim",
+     "Looping": false,
+     "BlendingDuration": 0.1
+    }
+   ]
+  },
+  "Giro": {
+   "Animations": [
+    {
+     "Animation": "NPC/HS_Tren/Cubi/Animations/HS_Tren_Cubi_Giro.blockyanim",
+     "Looping": false,
+     "BlendingDuration": 0.1
+    }
+   ]
+  },
+  "Pensar": {
+   "Animations": [
+    {
+     "Animation": "NPC/HS_Tren/Cubi/Animations/HS_Tren_Cubi_Pensar.blockyanim",
+     "Looping": false,
+     "BlendingDuration": 0.15
+    }
+   ]
+  },
+  "GiroEntero": {
+   "Animations": [
+    {
+     "Animation": "NPC/HS_Tren/Cubi/Animations/HS_Tren_Cubi_GiroEntero.blockyanim",
+     "Looping": false,
+     "BlendingDuration": 0.1
+    }
+   ]
+  },
+  "Ups": {
+   "Animations": [
+    {
+     "Animation": "NPC/HS_Tren/Cubi/Animations/HS_Tren_Cubi_Ups.blockyanim",
+     "Looping": false,
+     "BlendingDuration": 0.1
+    }
+   ]
+  }
+ }
+}

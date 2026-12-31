@@ -1,0 +1,19 @@
+{
+ "Model": "Items/HS_Gancho/PiezasTren/Escape.blockymodel",
+ "Texture": "Items/HS_Gancho/PiezasTren/Zinc.png",
+ "EyeHeight": 0,
+ "HitBox": {
+  "Min": {
+   "X": -0.8,
+   "Y": 0,
+   "Z": -0.8
+  },
+  "Max": {
+   "X": 0.8,
+   "Y": 2.0,
+   "Z": 0.8
+  }
+ },
+ "MinScale": 0.05,
+ "MaxScale": 3
+}

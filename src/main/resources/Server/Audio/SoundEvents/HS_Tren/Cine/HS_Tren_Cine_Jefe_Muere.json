@@ -1,0 +1,81 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/NPC_Goblin_Gobliterator_Intro_Impact_Stereo_01_Baja4.ogg"
+      ],
+      "Volume": 2
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/Explosion_Boomshroom_Barrel_01_Baja6.ogg",
+        "Sounds/HS_Tren/Cine/Explosion_Boomshroom_Barrel_02_Baja6.ogg"
+      ],
+      "Volume": 0,
+      "RandomSettings": {
+        "MinPitch": -1.0,
+        "MaxPitch": 1.0
+      }
+    },
+    {
+      "Files": [
+        "Sounds/Events/Void/Event_Void_Eviction_Stereo_01.ogg"
+      ],
+      "Volume": -3
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/Thunder_Close_01_Baja6.ogg"
+      ],
+      "Volume": -3,
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1
+      },
+      "StartDelay": 0.4
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/Explosion_Boomshroom_Barrel_01_Baja3.ogg",
+        "Sounds/HS_Tren/Cine/Explosion_Boomshroom_Barrel_02_Baja3.ogg"
+      ],
+      "Volume": 1,
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1
+      },
+      "StartDelay": 2.6
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/NPC_Goblin_Gobliterator_Intro_Impact_Stereo_01_Baja2.ogg"
+      ],
+      "Volume": 1,
+      "StartDelay": 3.4
+    }
+  ],
+  "AudioCategory": "AudioCat_SFX",
+  "PreventSoundInterruption": true,
+  "MaxInstance": 1,
+  "Volume": -5,
+  "DuckingRules": [
+    {
+      "TargetCategory": "AudioCat_Music",
+      "DuckingVolumeDb": -3,
+      "AttackMs": 60,
+      "HoldMs": 250,
+      "ReleaseMs": 500,
+      "Curve": "SCurve",
+      "ReleaseCurve": "SCurve"
+    },
+    {
+      "TargetCategory": "AudioCat_Ambient",
+      "DuckingVolumeDb": -7,
+      "AttackMs": 60,
+      "HoldMs": 300,
+      "ReleaseMs": 600,
+      "Curve": "SCurve",
+      "ReleaseCurve": "SCurve"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/HS_Tren/Tren/Junta_01.ogg",
+        "Sounds/HS_Tren/Tren/Junta_02.ogg",
+        "Sounds/HS_Tren/Tren/Junta_03.ogg",
+        "Sounds/HS_Tren/Tren/Junta_04.ogg",
+        "Sounds/HS_Tren/Tren/Junta_05.ogg",
+        "Sounds/HS_Tren/Tren/Junta_06.ogg"
+      ],
+      "Volume": 0,
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1
+      },
+      "RoundRobinHistorySize": 1
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/Junta_01_Baja2.ogg",
+        "Sounds/HS_Tren/Cine/Junta_02_Baja2.ogg",
+        "Sounds/HS_Tren/Cine/Junta_03_Baja2.ogg",
+        "Sounds/HS_Tren/Cine/Junta_04_Baja2.ogg",
+        "Sounds/HS_Tren/Cine/Junta_05_Baja2.ogg",
+        "Sounds/HS_Tren/Cine/Junta_06_Baja2.ogg"
+      ],
+      "Volume": -8,
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1
+      },
+      "RoundRobinHistorySize": 1,
+      "StartDelay": 0.13
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/Junta_01_Baja4.ogg",
+        "Sounds/HS_Tren/Cine/Junta_02_Baja4.ogg",
+        "Sounds/HS_Tren/Cine/Junta_03_Baja4.ogg",
+        "Sounds/HS_Tren/Cine/Junta_04_Baja4.ogg",
+        "Sounds/HS_Tren/Cine/Junta_05_Baja4.ogg",
+        "Sounds/HS_Tren/Cine/Junta_06_Baja4.ogg"
+      ],
+      "Volume": -14,
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1
+      },
+      "RoundRobinHistorySize": 1,
+      "StartDelay": 0.26
+    },
+    {
+      "Files": [
+        "Sounds/Blocks/Generic/Block_Hit_Weight.ogg"
+      ],
+      "Volume": 2,
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1
+      }
+    }
+  ],
+  "Parent": "SFX_Attn_Moderate",
+  "AudioCategory": "AudioCat_Ambient",
+  "PreventSoundInterruption": true,
+  "MaxInstance": 6,
+  "Volume": -4
+}

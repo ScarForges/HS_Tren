@@ -1,0 +1,42 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Weapons/Explosives/Explosion_Boomshroom_01.ogg",
+        "Sounds/Weapons/Explosives/Explosion_Boomshroom_02.ogg",
+        "Sounds/Weapons/Explosives/Explosion_Boomshroom_03.ogg",
+        "Sounds/Weapons/Explosives/Explosion_Boomshroom_04.ogg",
+        "Sounds/Weapons/Explosives/Explosion_Boomshroom_05.ogg",
+        "Sounds/Weapons/Explosives/Explosion_Boomshroom_06.ogg",
+        "Sounds/Weapons/Explosives/Explosion_Boomshroom_07.ogg"
+      ],
+      "Volume": 0,
+      "RandomSettings": {
+        "MinPitch": -2,
+        "MaxPitch": 2
+      },
+      "RoundRobinHistorySize": 1
+    },
+    {
+      "Files": [
+        "Sounds/Weapons/Explosives/Explosion_Transients_01.ogg",
+        "Sounds/Weapons/Explosives/Explosion_Transients_02.ogg",
+        "Sounds/Weapons/Explosives/Explosion_Transients_03.ogg",
+        "Sounds/Weapons/Explosives/Explosion_Transients_04.ogg",
+        "Sounds/Weapons/Explosives/Explosion_Transients_05.ogg",
+        "Sounds/Weapons/Explosives/Explosion_Transients_06.ogg"
+      ],
+      "Volume": -8,
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1
+      },
+      "RoundRobinHistorySize": 1
+    }
+  ],
+  "Parent": "SFX_Attn_VeryLoud",
+  "AudioCategory": "AudioCat_SFX",
+  "PreventSoundInterruption": true,
+  "MaxInstance": 4,
+  "Volume": 0
+}

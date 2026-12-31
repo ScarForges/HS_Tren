@@ -1,0 +1,64 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Abilities/Charged_Shot/Ability_Charged_Shot_Charge_Stereo_01.ogg"
+      ],
+      "Volume": 0
+    },
+    {
+      "Files": [
+        "Sounds/Environments/Zone3/Global/Cave/Emitters/Z3_Emit_Ice_Rumble_01.ogg",
+        "Sounds/Environments/Zone3/Global/Cave/Emitters/Z3_Emit_Ice_Rumble_02.ogg",
+        "Sounds/Environments/Zone3/Global/Cave/Emitters/Z3_Emit_Ice_Rumble_03.ogg"
+      ],
+      "Volume": 3,
+      "RandomSettings": {
+        "MinPitch": -1.0,
+        "MaxPitch": 1.0
+      },
+      "RoundRobinHistorySize": 1
+    },
+    {
+      "Files": [
+        "Sounds/Tools/Goblin/Tool_Goblin_Rocket_Boots_Stereo_01.ogg",
+        "Sounds/Tools/Goblin/Tool_Goblin_Rocket_Boots_Stereo_02.ogg",
+        "Sounds/Tools/Goblin/Tool_Goblin_Rocket_Boots_Stereo_03.ogg",
+        "Sounds/Tools/Goblin/Tool_Goblin_Rocket_Boots_Stereo_04.ogg"
+      ],
+      "Volume": -1,
+      "RandomSettings": {
+        "MinPitch": -1.0,
+        "MaxPitch": 1.0
+      },
+      "RoundRobinHistorySize": 1
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/Weapon_Goblin_Cannon_Charge_01_Baja2.ogg"
+      ],
+      "Volume": -3,
+      "StartDelay": 0.5
+    },
+    {
+      "Files": [
+        "Sounds/Environments/Zone3/Environments/Forest/Shared/Emitters/Z3_Emit_Tree_Creak_Stereo_01.ogg",
+        "Sounds/Environments/Zone3/Environments/Forest/Shared/Emitters/Z3_Emit_Tree_Creak_Stereo_02.ogg",
+        "Sounds/Environments/Zone3/Environments/Forest/Shared/Emitters/Z3_Emit_Tree_Creak_Stereo_03.ogg",
+        "Sounds/Environments/Zone3/Environments/Forest/Shared/Emitters/Z3_Emit_Tree_Creak_Stereo_04.ogg",
+        "Sounds/Environments/Zone3/Environments/Forest/Shared/Emitters/Z3_Emit_Tree_Creak_Stereo_05.ogg"
+      ],
+      "Volume": -2,
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1
+      },
+      "RoundRobinHistorySize": 1,
+      "StartDelay": 1.2
+    }
+  ],
+  "AudioCategory": "AudioCat_SFX",
+  "PreventSoundInterruption": true,
+  "MaxInstance": 1,
+  "Volume": -1
+}

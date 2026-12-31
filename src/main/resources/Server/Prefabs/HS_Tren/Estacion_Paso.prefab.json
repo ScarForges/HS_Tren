@@ -1,0 +1,6444 @@
+{
+ "version": 8,
+ "blockIdVersion": 11,
+ "anchorX": 0,
+ "anchorY": 0,
+ "anchorZ": 0,
+ "blocks": [
+  {
+   "x": 0,
+   "y": 0,
+   "z": 0,
+   "name": "Rock_Stone_Brick_Decorative"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": 1,
+   "name": "Rock_Stone_Brick_Smooth"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": 2,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": 3,
+   "name": "Rock_Stone_Brick_Smooth"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": 4,
+   "name": "Rock_Stone_Brick_Smooth"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": 5,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": 6,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": 7,
+   "name": "Rock_Stone_Brick_Smooth"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": 8,
+   "name": "Rock_Stone_Brick_Smooth"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": 9,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 0,
+   "y": 0,
+   "z": 10,
+   "name": "Rock_Stone_Cobble"
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": 0,
+   "name": "Wood_Redwood_Planks"
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": 1,
+   "name": "Rock_Stone_Brick_Smooth"
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": 2,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": 3,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": 4,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": 5,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": 6,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": 7,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": 8,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": 9,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 1,
+   "y": 0,
+   "z": 10,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": 0,
+   "name": "Wood_Redwood_Planks"
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": 1,
+   "name": "Rock_Stone_Brick_Smooth"
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": 2,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": 3,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": 4,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": 5,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": 6,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": 7,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": 8,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": 9,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 2,
+   "y": 0,
+   "z": 10,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": 0,
+   "name": "Wood_Redwood_Planks"
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": 1,
+   "name": "Rock_Stone_Brick_Smooth"
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": 2,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": 3,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": 4,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": 5,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": 6,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": 7,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": 8,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": 9,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 3,
+   "y": 0,
+   "z": 10,
+   "name": "Rock_Stone_Cobble"
+  },
+  {
+   "x": 4,
+   "y": 0,
+   "z": 0,
+   "name": "Wood_Redwood_Planks"
+  },
+  {
+   "x": 4,
+   "y": 0,
+   "z": 1,
+   "name": "Rock_Stone_Brick_Smooth"
+  },
+  {
+   "x": 4,
+   "y": 0,
+   "z": 2,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 4,
+   "y": 0,
+   "z": 3,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 4,
+   "y": 0,
+   "z": 4,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 4,
+   "y": 0,
+   "z": 5,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 4,
+   "y": 0,
+   "z": 6,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 4,
+   "y": 0,
+   "z": 7,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 4,
+   "y": 0,
+   "z": 8,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 4,
+   "y": 0,
+   "z": 9,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 4,
+   "y": 0,
+   "z": 10,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "z": 0,
+   "name": "Wood_Redwood_Planks"
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "z": 1,
+   "name": "Rock_Stone_Brick_Smooth"
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "z": 2,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "z": 3,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "z": 4,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "z": 5,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "z": 6,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "z": 7,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "z": 8,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "z": 9,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 5,
+   "y": 0,
+   "z": 10,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 6,
+   "y": 0,
+   "z": 0,
+   "name": "Wood_Redwood_Planks"
+  },
+  {
+   "x": 6,
+   "y": 0,
+   "z": 1,
+   "name": "Rock_Stone_Brick_Smooth"
+  },
+  {
+   "x": 6,
+   "y": 0,
+   "z": 2,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 6,
+   "y": 0,
+   "z": 3,
+   "name": "Rock_Stone_Brick_Smooth"
+  },
+  {
+   "x": 6,
+   "y": 0,
+   "z": 4,
+   "name": "Rock_Stone_Brick_Smooth"
+  },
+  {
+   "x": 6,
+   "y": 0,
+   "z": 5,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 6,
+   "y": 0,
+   "z": 6,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 6,
+   "y": 0,
+   "z": 7,
+   "name": "Rock_Stone_Brick_Smooth"
+  },
+  {
+   "x": 6,
+   "y": 0,
+   "z": 8,
+   "name": "Rock_Stone_Brick_Smooth"
+  },
+  {
+   "x": 6,
+   "y": 0,
+   "z": 9,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 6,
+   "y": 0,
+   "z": 10,
+   "name": "Rock_Stone_Cobble"
+  },
+  {
+   "x": 7,
+   "y": 0,
+   "z": 0,
+   "name": "Wood_Redwood_Planks"
+  },
+  {
+   "x": 7,
+   "y": 0,
+   "z": 1,
+   "name": "Rock_Stone_Brick_Smooth"
+  },
+  {
+   "x": 7,
+   "y": 0,
+   "z": 2,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 7,
+   "y": 0,
+   "z": 3,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 7,
+   "y": 0,
+   "z": 4,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 7,
+   "y": 0,
+   "z": 5,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 7,
+   "y": 0,
+   "z": 6,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 7,
+   "y": 0,
+   "z": 7,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 7,
+   "y": 0,
+   "z": 8,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 7,
+   "y": 0,
+   "z": 9,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 7,
+   "y": 0,
+   "z": 10,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 8,
+   "y": 0,
+   "z": 0,
+   "name": "Wood_Redwood_Planks"
+  },
+  {
+   "x": 8,
+   "y": 0,
+   "z": 1,
+   "name": "Rock_Stone_Brick_Smooth"
+  },
+  {
+   "x": 8,
+   "y": 0,
+   "z": 2,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 8,
+   "y": 0,
+   "z": 3,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 8,
+   "y": 0,
+   "z": 4,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 8,
+   "y": 0,
+   "z": 5,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 8,
+   "y": 0,
+   "z": 6,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 8,
+   "y": 0,
+   "z": 7,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 8,
+   "y": 0,
+   "z": 8,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 8,
+   "y": 0,
+   "z": 9,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 8,
+   "y": 0,
+   "z": 10,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 9,
+   "y": 0,
+   "z": 0,
+   "name": "Wood_Redwood_Planks"
+  },
+  {
+   "x": 9,
+   "y": 0,
+   "z": 1,
+   "name": "Rock_Stone_Brick_Smooth"
+  },
+  {
+   "x": 9,
+   "y": 0,
+   "z": 2,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 9,
+   "y": 0,
+   "z": 3,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 9,
+   "y": 0,
+   "z": 4,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 9,
+   "y": 0,
+   "z": 5,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 9,
+   "y": 0,
+   "z": 6,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 9,
+   "y": 0,
+   "z": 7,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 9,
+   "y": 0,
+   "z": 8,
+   "name": "Wood_Softwood_Planks"
+  },
+  {
+   "x": 9,
+   "y": 0,
+   "z": 9,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 9,
+   "y": 0,
+   "z": 10,
+   "name": "Rock_Stone_Cobble"
+  },
+  {
+   "x": 10,
+   "y": 0,
+   "z": 0,
+   "name": "Wood_Redwood_Planks"
+  },
+  {
+   "x": 10,
+   "y": 0,
+   "z": 1,
+   "name": "Rock_Stone_Brick_Smooth"
+  },
+  {
+   "x": 10,
+   "y": 0,
+   "z": 2,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 10,
+   "y": 0,
+   "z": 3,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 10,
+   "y": 0,
+   "z": 4,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 10,
+   "y": 0,
+   "z": 5,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 10,
+   "y": 0,
+   "z": 6,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 10,
+   "y": 0,
+   "z": 7,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 10,
+   "y": 0,
+   "z": 8,
+   "name": "Wood_Softwood_Planks"
+  },
+  {
+   "x": 10,
+   "y": 0,
+   "z": 9,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 10,
+   "y": 0,
+   "z": 10,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 11,
+   "y": 0,
+   "z": 0,
+   "name": "Wood_Redwood_Planks"
+  },
+  {
+   "x": 11,
+   "y": 0,
+   "z": 1,
+   "name": "Rock_Stone_Brick_Smooth"
+  },
+  {
+   "x": 11,
+   "y": 0,
+   "z": 2,
+   "name": "Rock_Stone_Brick_Smooth"
+  },
+  {
+   "x": 11,
+   "y": 0,
+   "z": 3,
+   "name": "Rock_Stone_Brick_Smooth"
+  },
+  {
+   "x": 11,
+   "y": 0,
+   "z": 4,
+   "name": "Rock_Stone_Brick_Smooth"
+  },
+  {
+   "x": 11,
+   "y": 0,
+   "z": 5,
+   "name": "Rock_Stone_Brick_Smooth"
+  },
+  {
+   "x": 11,
+   "y": 0,
+   "z": 6,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 11,
+   "y": 0,
+   "z": 7,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 11,
+   "y": 0,
+   "z": 8,
+   "name": "Wood_Softwood_Planks"
+  },
+  {
+   "x": 11,
+   "y": 0,
+   "z": 9,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 11,
+   "y": 0,
+   "z": 10,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 12,
+   "y": 0,
+   "z": 0,
+   "name": "Wood_Redwood_Planks"
+  },
+  {
+   "x": 12,
+   "y": 0,
+   "z": 1,
+   "name": "Rock_Stone_Brick_Smooth"
+  },
+  {
+   "x": 12,
+   "y": 0,
+   "z": 2,
+   "name": "Rock_Stone_Brick_Smooth"
+  },
+  {
+   "x": 12,
+   "y": 0,
+   "z": 3,
+   "name": "Rock_Stone_Brick_Smooth"
+  },
+  {
+   "x": 12,
+   "y": 0,
+   "z": 4,
+   "name": "Rock_Stone_Brick_Smooth"
+  },
+  {
+   "x": 12,
+   "y": 0,
+   "z": 5,
+   "name": "Rock_Stone_Brick_Smooth"
+  },
+  {
+   "x": 12,
+   "y": 0,
+   "z": 6,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 12,
+   "y": 0,
+   "z": 7,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 12,
+   "y": 0,
+   "z": 8,
+   "name": "Wood_Softwood_Planks"
+  },
+  {
+   "x": 12,
+   "y": 0,
+   "z": 9,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 12,
+   "y": 0,
+   "z": 10,
+   "name": "Rock_Stone_Cobble"
+  },
+  {
+   "x": 13,
+   "y": 0,
+   "z": 0,
+   "name": "Wood_Redwood_Planks"
+  },
+  {
+   "x": 13,
+   "y": 0,
+   "z": 1,
+   "name": "Rock_Stone_Brick_Smooth"
+  },
+  {
+   "x": 13,
+   "y": 0,
+   "z": 2,
+   "name": "Rock_Stone_Brick_Smooth"
+  },
+  {
+   "x": 13,
+   "y": 0,
+   "z": 3,
+   "name": "Rock_Stone_Brick_Smooth"
+  },
+  {
+   "x": 13,
+   "y": 0,
+   "z": 4,
+   "name": "Rock_Stone_Brick_Smooth"
+  },
+  {
+   "x": 13,
+   "y": 0,
+   "z": 5,
+   "name": "Rock_Stone_Brick_Smooth"
+  },
+  {
+   "x": 13,
+   "y": 0,
+   "z": 6,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 13,
+   "y": 0,
+   "z": 7,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 13,
+   "y": 0,
+   "z": 8,
+   "name": "Wood_Softwood_Planks"
+  },
+  {
+   "x": 13,
+   "y": 0,
+   "z": 9,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 13,
+   "y": 0,
+   "z": 10,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 14,
+   "y": 0,
+   "z": 0,
+   "name": "Wood_Redwood_Planks"
+  },
+  {
+   "x": 14,
+   "y": 0,
+   "z": 1,
+   "name": "Rock_Stone_Brick_Smooth"
+  },
+  {
+   "x": 14,
+   "y": 0,
+   "z": 2,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 14,
+   "y": 0,
+   "z": 3,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 14,
+   "y": 0,
+   "z": 4,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 14,
+   "y": 0,
+   "z": 5,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 14,
+   "y": 0,
+   "z": 6,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 14,
+   "y": 0,
+   "z": 7,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 14,
+   "y": 0,
+   "z": 8,
+   "name": "Wood_Softwood_Planks"
+  },
+  {
+   "x": 14,
+   "y": 0,
+   "z": 9,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 14,
+   "y": 0,
+   "z": 10,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 15,
+   "y": 0,
+   "z": 0,
+   "name": "Wood_Redwood_Planks"
+  },
+  {
+   "x": 15,
+   "y": 0,
+   "z": 1,
+   "name": "Rock_Stone_Brick_Smooth"
+  },
+  {
+   "x": 15,
+   "y": 0,
+   "z": 2,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 15,
+   "y": 0,
+   "z": 3,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 15,
+   "y": 0,
+   "z": 4,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 15,
+   "y": 0,
+   "z": 5,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 15,
+   "y": 0,
+   "z": 6,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 15,
+   "y": 0,
+   "z": 7,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 15,
+   "y": 0,
+   "z": 8,
+   "name": "Wood_Softwood_Planks"
+  },
+  {
+   "x": 15,
+   "y": 0,
+   "z": 9,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 15,
+   "y": 0,
+   "z": 10,
+   "name": "Rock_Stone_Cobble"
+  },
+  {
+   "x": 16,
+   "y": 0,
+   "z": 0,
+   "name": "Wood_Redwood_Planks"
+  },
+  {
+   "x": 16,
+   "y": 0,
+   "z": 1,
+   "name": "Rock_Stone_Brick_Smooth"
+  },
+  {
+   "x": 16,
+   "y": 0,
+   "z": 2,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 16,
+   "y": 0,
+   "z": 3,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 16,
+   "y": 0,
+   "z": 4,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 16,
+   "y": 0,
+   "z": 5,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 16,
+   "y": 0,
+   "z": 6,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 16,
+   "y": 0,
+   "z": 7,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 16,
+   "y": 0,
+   "z": 8,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 16,
+   "y": 0,
+   "z": 9,
+   "name": "Wood_Hardwood_Planks"
+  },
+  {
+   "x": 16,
+   "y": 0,
+   "z": 10,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 17,
+   "y": 0,
+   "z": 0,
+   "name": "Wood_Redwood_Planks"
+  },
+  {
+   "x": 17,
+   "y": 0,
+   "z": 1,
+   "name": "Rock_Stone_Brick_Smooth"
+  },
+  {
+   "x": 17,
+   "y": 0,
+   "z": 2,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 17,
+   "y": 0,
+   "z": 3,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 17,
+   "y": 0,
+   "z": 4,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 17,
+   "y": 0,
+   "z": 5,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 17,
+   "y": 0,
+   "z": 6,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 17,
+   "y": 0,
+   "z": 7,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 17,
+   "y": 0,
+   "z": 8,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 17,
+   "y": 0,
+   "z": 9,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 17,
+   "y": 0,
+   "z": 10,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 18,
+   "y": 0,
+   "z": 0,
+   "name": "Wood_Redwood_Planks"
+  },
+  {
+   "x": 18,
+   "y": 0,
+   "z": 1,
+   "name": "Rock_Stone_Brick_Smooth"
+  },
+  {
+   "x": 18,
+   "y": 0,
+   "z": 2,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 18,
+   "y": 0,
+   "z": 3,
+   "name": "Rock_Stone_Brick_Smooth"
+  },
+  {
+   "x": 18,
+   "y": 0,
+   "z": 4,
+   "name": "Rock_Stone_Brick_Smooth"
+  },
+  {
+   "x": 18,
+   "y": 0,
+   "z": 5,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 18,
+   "y": 0,
+   "z": 6,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 18,
+   "y": 0,
+   "z": 7,
+   "name": "Rock_Stone_Brick_Smooth"
+  },
+  {
+   "x": 18,
+   "y": 0,
+   "z": 8,
+   "name": "Rock_Stone_Brick_Smooth"
+  },
+  {
+   "x": 18,
+   "y": 0,
+   "z": 9,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 18,
+   "y": 0,
+   "z": 10,
+   "name": "Rock_Stone_Cobble"
+  },
+  {
+   "x": 19,
+   "y": 0,
+   "z": 0,
+   "name": "Wood_Redwood_Planks"
+  },
+  {
+   "x": 19,
+   "y": 0,
+   "z": 1,
+   "name": "Rock_Stone_Brick_Smooth"
+  },
+  {
+   "x": 19,
+   "y": 0,
+   "z": 2,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 19,
+   "y": 0,
+   "z": 3,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 19,
+   "y": 0,
+   "z": 4,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 19,
+   "y": 0,
+   "z": 5,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 19,
+   "y": 0,
+   "z": 6,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 19,
+   "y": 0,
+   "z": 7,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 19,
+   "y": 0,
+   "z": 8,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 19,
+   "y": 0,
+   "z": 9,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 19,
+   "y": 0,
+   "z": 10,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 20,
+   "y": 0,
+   "z": 0,
+   "name": "Wood_Redwood_Planks"
+  },
+  {
+   "x": 20,
+   "y": 0,
+   "z": 1,
+   "name": "Rock_Stone_Brick_Smooth"
+  },
+  {
+   "x": 20,
+   "y": 0,
+   "z": 2,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 20,
+   "y": 0,
+   "z": 3,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 20,
+   "y": 0,
+   "z": 4,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 20,
+   "y": 0,
+   "z": 5,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 20,
+   "y": 0,
+   "z": 6,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 20,
+   "y": 0,
+   "z": 7,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 20,
+   "y": 0,
+   "z": 8,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 20,
+   "y": 0,
+   "z": 9,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 20,
+   "y": 0,
+   "z": 10,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 21,
+   "y": 0,
+   "z": 0,
+   "name": "Wood_Redwood_Planks"
+  },
+  {
+   "x": 21,
+   "y": 0,
+   "z": 1,
+   "name": "Rock_Stone_Brick_Smooth"
+  },
+  {
+   "x": 21,
+   "y": 0,
+   "z": 2,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 21,
+   "y": 0,
+   "z": 3,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 21,
+   "y": 0,
+   "z": 4,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 21,
+   "y": 0,
+   "z": 5,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 21,
+   "y": 0,
+   "z": 6,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 21,
+   "y": 0,
+   "z": 7,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 21,
+   "y": 0,
+   "z": 8,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 21,
+   "y": 0,
+   "z": 9,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 21,
+   "y": 0,
+   "z": 10,
+   "name": "Rock_Stone_Cobble"
+  },
+  {
+   "x": 22,
+   "y": 0,
+   "z": 0,
+   "name": "Wood_Redwood_Planks"
+  },
+  {
+   "x": 22,
+   "y": 0,
+   "z": 1,
+   "name": "Rock_Stone_Brick_Smooth"
+  },
+  {
+   "x": 22,
+   "y": 0,
+   "z": 2,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 22,
+   "y": 0,
+   "z": 3,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 22,
+   "y": 0,
+   "z": 4,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 22,
+   "y": 0,
+   "z": 5,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 22,
+   "y": 0,
+   "z": 6,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 22,
+   "y": 0,
+   "z": 7,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 22,
+   "y": 0,
+   "z": 8,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 22,
+   "y": 0,
+   "z": 9,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 22,
+   "y": 0,
+   "z": 10,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 23,
+   "y": 0,
+   "z": 0,
+   "name": "Wood_Redwood_Planks"
+  },
+  {
+   "x": 23,
+   "y": 0,
+   "z": 1,
+   "name": "Rock_Stone_Brick_Smooth"
+  },
+  {
+   "x": 23,
+   "y": 0,
+   "z": 2,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 23,
+   "y": 0,
+   "z": 3,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 23,
+   "y": 0,
+   "z": 4,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 23,
+   "y": 0,
+   "z": 5,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 23,
+   "y": 0,
+   "z": 6,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 23,
+   "y": 0,
+   "z": 7,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 23,
+   "y": 0,
+   "z": 8,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 23,
+   "y": 0,
+   "z": 9,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 23,
+   "y": 0,
+   "z": 10,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 24,
+   "y": 0,
+   "z": 0,
+   "name": "Wood_Redwood_Planks"
+  },
+  {
+   "x": 24,
+   "y": 0,
+   "z": 1,
+   "name": "Rock_Stone_Brick_Smooth"
+  },
+  {
+   "x": 24,
+   "y": 0,
+   "z": 2,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 24,
+   "y": 0,
+   "z": 3,
+   "name": "Rock_Stone_Brick_Smooth"
+  },
+  {
+   "x": 24,
+   "y": 0,
+   "z": 4,
+   "name": "Rock_Stone_Brick_Smooth"
+  },
+  {
+   "x": 24,
+   "y": 0,
+   "z": 5,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 24,
+   "y": 0,
+   "z": 6,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 24,
+   "y": 0,
+   "z": 7,
+   "name": "Rock_Stone_Brick_Smooth"
+  },
+  {
+   "x": 24,
+   "y": 0,
+   "z": 8,
+   "name": "Rock_Stone_Brick_Smooth"
+  },
+  {
+   "x": 24,
+   "y": 0,
+   "z": 9,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 24,
+   "y": 0,
+   "z": 10,
+   "name": "Rock_Stone_Cobble"
+  },
+  {
+   "x": 25,
+   "y": 0,
+   "z": 0,
+   "name": "Wood_Redwood_Planks"
+  },
+  {
+   "x": 25,
+   "y": 0,
+   "z": 1,
+   "name": "Rock_Stone_Brick_Smooth"
+  },
+  {
+   "x": 25,
+   "y": 0,
+   "z": 2,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 25,
+   "y": 0,
+   "z": 3,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 25,
+   "y": 0,
+   "z": 4,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 25,
+   "y": 0,
+   "z": 5,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 25,
+   "y": 0,
+   "z": 6,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 25,
+   "y": 0,
+   "z": 7,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 25,
+   "y": 0,
+   "z": 8,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 25,
+   "y": 0,
+   "z": 9,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 25,
+   "y": 0,
+   "z": 10,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 26,
+   "y": 0,
+   "z": 0,
+   "name": "Wood_Redwood_Planks"
+  },
+  {
+   "x": 26,
+   "y": 0,
+   "z": 1,
+   "name": "Rock_Stone_Brick_Smooth"
+  },
+  {
+   "x": 26,
+   "y": 0,
+   "z": 2,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 26,
+   "y": 0,
+   "z": 3,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 26,
+   "y": 0,
+   "z": 4,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 26,
+   "y": 0,
+   "z": 5,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 26,
+   "y": 0,
+   "z": 6,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 26,
+   "y": 0,
+   "z": 7,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 26,
+   "y": 0,
+   "z": 8,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 26,
+   "y": 0,
+   "z": 9,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 26,
+   "y": 0,
+   "z": 10,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 27,
+   "y": 0,
+   "z": 0,
+   "name": "Rock_Stone_Brick_Decorative"
+  },
+  {
+   "x": 27,
+   "y": 0,
+   "z": 1,
+   "name": "Rock_Stone_Brick_Smooth"
+  },
+  {
+   "x": 27,
+   "y": 0,
+   "z": 2,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 27,
+   "y": 0,
+   "z": 3,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 27,
+   "y": 0,
+   "z": 4,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 27,
+   "y": 0,
+   "z": 5,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 27,
+   "y": 0,
+   "z": 6,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 27,
+   "y": 0,
+   "z": 7,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 27,
+   "y": 0,
+   "z": 8,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 27,
+   "y": 0,
+   "z": 9,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 27,
+   "y": 0,
+   "z": 10,
+   "name": "Rock_Stone_Cobble"
+  },
+  {
+   "x": 0,
+   "y": 1,
+   "z": 1,
+   "name": "Rock_Stone_Brick_Pillar_Base"
+  },
+  {
+   "x": 0,
+   "y": 1,
+   "z": 6,
+   "name": "Metal_Iron_Fence",
+   "rotation": 1
+  },
+  {
+   "x": 0,
+   "y": 1,
+   "z": 7,
+   "name": "Metal_Iron_Fence",
+   "rotation": 1
+  },
+  {
+   "x": 0,
+   "y": 1,
+   "z": 8,
+   "name": "Metal_Iron_Fence",
+   "rotation": 1
+  },
+  {
+   "x": 0,
+   "y": 1,
+   "z": 9,
+   "name": "Metal_Iron_Fence",
+   "rotation": 1
+  },
+  {
+   "x": 0,
+   "y": 1,
+   "z": 10,
+   "name": "*Metal_Iron_Fence_State_Definitions_Corner",
+   "rotation": 2
+  },
+  {
+   "x": 1,
+   "y": 1,
+   "z": 9,
+   "name": "Furniture_Village_Crate"
+  },
+  {
+   "x": 1,
+   "y": 1,
+   "z": 10,
+   "name": "Metal_Iron_Fence"
+  },
+  {
+   "x": 2,
+   "y": 1,
+   "z": 5,
+   "name": "Rock_Stone_Brick_Pillar_Base"
+  },
+  {
+   "x": 2,
+   "y": 1,
+   "z": 8,
+   "name": "Furniture_Village_Crate"
+  },
+  {
+   "x": 2,
+   "y": 1,
+   "z": 10,
+   "name": "Metal_Iron_Fence"
+  },
+  {
+   "x": 3,
+   "y": 1,
+   "z": 5,
+   "name": "Furniture_Village_Bench",
+   "rotation": 2
+  },
+  {
+   "x": 3,
+   "y": 1,
+   "z": 8,
+   "name": "Furniture_Village_Crate"
+  },
+  {
+   "x": 3,
+   "y": 1,
+   "z": 9,
+   "name": "Deco_Iron_Stack"
+  },
+  {
+   "x": 3,
+   "y": 1,
+   "z": 10,
+   "name": "Metal_Iron_Fence"
+  },
+  {
+   "x": 4,
+   "y": 1,
+   "z": 5,
+   "name": "Furniture_Village_Bench",
+   "filler": 1,
+   "rotation": 2
+  },
+  {
+   "x": 4,
+   "y": 1,
+   "z": 9,
+   "name": "Furniture_Tavern_Barrel"
+  },
+  {
+   "x": 4,
+   "y": 1,
+   "z": 10,
+   "name": "Metal_Iron_Fence"
+  },
+  {
+   "x": 5,
+   "y": 1,
+   "z": 9,
+   "name": "Furniture_Tavern_Barrel"
+  },
+  {
+   "x": 5,
+   "y": 1,
+   "z": 10,
+   "name": "Metal_Iron_Fence"
+  },
+  {
+   "x": 6,
+   "y": 1,
+   "z": 5,
+   "name": "Rock_Stone_Brick_Pillar_Base"
+  },
+  {
+   "x": 6,
+   "y": 1,
+   "z": 10,
+   "name": "Metal_Iron_Fence"
+  },
+  {
+   "x": 7,
+   "y": 1,
+   "z": 6,
+   "name": "Rock_Stone_Cobble"
+  },
+  {
+   "x": 7,
+   "y": 1,
+   "z": 7,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 7,
+   "y": 1,
+   "z": 8,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 7,
+   "y": 1,
+   "z": 9,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 7,
+   "y": 1,
+   "z": 10,
+   "name": "Rock_Stone_Cobble"
+  },
+  {
+   "x": 8,
+   "y": 1,
+   "z": 6,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 8,
+   "y": 1,
+   "z": 7,
+   "name": "Furniture_Village_Counter",
+   "rotation": 2
+  },
+  {
+   "x": 8,
+   "y": 1,
+   "z": 9,
+   "name": "Furniture_Village_Bookcase",
+   "rotation": 2
+  },
+  {
+   "x": 8,
+   "y": 1,
+   "z": 10,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 9,
+   "y": 1,
+   "z": 6,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 9,
+   "y": 1,
+   "z": 7,
+   "name": "Furniture_Village_Counter",
+   "filler": 1,
+   "rotation": 2
+  },
+  {
+   "x": 9,
+   "y": 1,
+   "z": 8,
+   "name": "Furniture_Tavern_Stool"
+  },
+  {
+   "x": 9,
+   "y": 1,
+   "z": 9,
+   "name": "Furniture_Village_Shelf_Full",
+   "rotation": 2
+  },
+  {
+   "x": 9,
+   "y": 1,
+   "z": 10,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 10,
+   "y": 1,
+   "z": 6,
+   "name": "Rock_Stone_Cobble"
+  },
+  {
+   "x": 10,
+   "y": 1,
+   "z": 9,
+   "name": "Furniture_Village_Shelf_Full",
+   "rotation": 2
+  },
+  {
+   "x": 10,
+   "y": 1,
+   "z": 10,
+   "name": "Rock_Stone_Cobble"
+  },
+  {
+   "x": 11,
+   "y": 1,
+   "z": 6,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 11,
+   "y": 1,
+   "z": 8,
+   "name": "Cloth_Roof_Red_Flat"
+  },
+  {
+   "x": 11,
+   "y": 1,
+   "z": 9,
+   "name": "Cloth_Roof_Red_Flat"
+  },
+  {
+   "x": 11,
+   "y": 1,
+   "z": 10,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 12,
+   "y": 1,
+   "z": 6,
+   "name": "Furniture_Village_Door",
+   "rotation": 2
+  },
+  {
+   "x": 12,
+   "y": 1,
+   "z": 8,
+   "name": "Cloth_Roof_Red_Flat"
+  },
+  {
+   "x": 12,
+   "y": 1,
+   "z": 9,
+   "name": "Cloth_Roof_Red_Flat"
+  },
+  {
+   "x": 12,
+   "y": 1,
+   "z": 10,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 13,
+   "y": 1,
+   "z": 6,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 13,
+   "y": 1,
+   "z": 8,
+   "name": "Cloth_Roof_Red_Flat"
+  },
+  {
+   "x": 13,
+   "y": 1,
+   "z": 9,
+   "name": "Cloth_Roof_Red_Flat"
+  },
+  {
+   "x": 13,
+   "y": 1,
+   "z": 10,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 14,
+   "y": 1,
+   "z": 6,
+   "name": "Rock_Stone_Cobble"
+  },
+  {
+   "x": 14,
+   "y": 1,
+   "z": 9,
+   "name": "Furniture_Tavern_Bench",
+   "rotation": 2
+  },
+  {
+   "x": 14,
+   "y": 1,
+   "z": 10,
+   "name": "Rock_Stone_Cobble"
+  },
+  {
+   "x": 15,
+   "y": 1,
+   "z": 6,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 15,
+   "y": 1,
+   "z": 7,
+   "name": "Furniture_Village_Shelf_Full"
+  },
+  {
+   "x": 15,
+   "y": 1,
+   "z": 9,
+   "name": "Furniture_Tavern_Bench",
+   "filler": 1,
+   "rotation": 2
+  },
+  {
+   "x": 15,
+   "y": 1,
+   "z": 10,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 16,
+   "y": 1,
+   "z": 6,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 16,
+   "y": 1,
+   "z": 7,
+   "name": "Furniture_Village_Bookcase"
+  },
+  {
+   "x": 16,
+   "y": 1,
+   "z": 8,
+   "name": "Furniture_Village_Shelf_Full",
+   "rotation": 3
+  },
+  {
+   "x": 16,
+   "y": 1,
+   "z": 9,
+   "name": "Furniture_Village_Brazier"
+  },
+  {
+   "x": 16,
+   "y": 1,
+   "z": 10,
+   "name": "Rock_Stone_Cobble"
+  },
+  {
+   "x": 17,
+   "y": 1,
+   "z": 6,
+   "name": "Rock_Stone_Cobble"
+  },
+  {
+   "x": 17,
+   "y": 1,
+   "z": 7,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 17,
+   "y": 1,
+   "z": 8,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 17,
+   "y": 1,
+   "z": 9,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 17,
+   "y": 1,
+   "z": 10,
+   "name": "Rock_Stone_Cobble"
+  },
+  {
+   "x": 18,
+   "y": 1,
+   "z": 5,
+   "name": "Rock_Stone_Brick_Pillar_Base"
+  },
+  {
+   "x": 18,
+   "y": 1,
+   "z": 9,
+   "name": "Furniture_Village_Crate"
+  },
+  {
+   "x": 18,
+   "y": 1,
+   "z": 10,
+   "name": "Metal_Iron_Fence"
+  },
+  {
+   "x": 19,
+   "y": 1,
+   "z": 5,
+   "name": "Furniture_Village_Bench",
+   "rotation": 2
+  },
+  {
+   "x": 19,
+   "y": 1,
+   "z": 8,
+   "name": "Furniture_Village_Brazier"
+  },
+  {
+   "x": 19,
+   "y": 1,
+   "z": 10,
+   "name": "Metal_Iron_Fence"
+  },
+  {
+   "x": 20,
+   "y": 1,
+   "z": 5,
+   "name": "Furniture_Village_Bench",
+   "filler": 1,
+   "rotation": 2
+  },
+  {
+   "x": 20,
+   "y": 1,
+   "z": 9,
+   "name": "Furniture_Tavern_Barrel"
+  },
+  {
+   "x": 20,
+   "y": 1,
+   "z": 10,
+   "name": "Metal_Iron_Fence"
+  },
+  {
+   "x": 21,
+   "y": 1,
+   "z": 5,
+   "name": "Rock_Stone_Brick_Pillar_Base"
+  },
+  {
+   "x": 21,
+   "y": 1,
+   "z": 9,
+   "name": "Deco_Iron_Stack"
+  },
+  {
+   "x": 21,
+   "y": 1,
+   "z": 10,
+   "name": "Metal_Iron_Fence"
+  },
+  {
+   "x": 22,
+   "y": 1,
+   "z": 6,
+   "name": "Furniture_Tavern_Barrel"
+  },
+  {
+   "x": 22,
+   "y": 1,
+   "z": 10,
+   "name": "Metal_Iron_Fence"
+  },
+  {
+   "x": 23,
+   "y": 1,
+   "z": 6,
+   "name": "Rock_Stone_Brick_Pillar_Base"
+  },
+  {
+   "x": 23,
+   "y": 1,
+   "z": 9,
+   "name": "Rock_Stone_Brick_Pillar_Base"
+  },
+  {
+   "x": 26,
+   "y": 1,
+   "z": 6,
+   "name": "Rock_Stone_Brick_Pillar_Base"
+  },
+  {
+   "x": 26,
+   "y": 1,
+   "z": 9,
+   "name": "Rock_Stone_Brick_Pillar_Base"
+  },
+  {
+   "x": 27,
+   "y": 1,
+   "z": 1,
+   "name": "Rock_Stone_Brick_Pillar_Base"
+  },
+  {
+   "x": 27,
+   "y": 1,
+   "z": 6,
+   "name": "Metal_Iron_Fence",
+   "rotation": 1
+  },
+  {
+   "x": 27,
+   "y": 1,
+   "z": 7,
+   "name": "Metal_Iron_Fence",
+   "rotation": 1
+  },
+  {
+   "x": 27,
+   "y": 1,
+   "z": 8,
+   "name": "Metal_Iron_Fence",
+   "rotation": 1
+  },
+  {
+   "x": 27,
+   "y": 1,
+   "z": 9,
+   "name": "Metal_Iron_Fence",
+   "rotation": 1
+  },
+  {
+   "x": 27,
+   "y": 1,
+   "z": 10,
+   "name": "Metal_Iron_Fence",
+   "rotation": 1
+  },
+  {
+   "x": 0,
+   "y": 2,
+   "z": 1,
+   "name": "Metal_Iron_Fence"
+  },
+  {
+   "x": 1,
+   "y": 2,
+   "z": 9,
+   "name": "Deco_Lantern"
+  },
+  {
+   "x": 2,
+   "y": 2,
+   "z": 5,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 2,
+   "y": 2,
+   "z": 8,
+   "name": "Furniture_Tavern_Barrel"
+  },
+  {
+   "x": 3,
+   "y": 2,
+   "z": 5,
+   "name": "Furniture_Village_Bench",
+   "filler": 1024,
+   "rotation": 2
+  },
+  {
+   "x": 4,
+   "y": 2,
+   "z": 5,
+   "name": "Furniture_Village_Bench",
+   "filler": 1025,
+   "rotation": 2
+  },
+  {
+   "x": 5,
+   "y": 2,
+   "z": 9,
+   "name": "Deco_Bucket"
+  },
+  {
+   "x": 6,
+   "y": 2,
+   "z": 5,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 7,
+   "y": 2,
+   "z": 6,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 7,
+   "y": 2,
+   "z": 7,
+   "name": "*Wood_Village_Wall_Full_State_Definitions_Bottom"
+  },
+  {
+   "x": 7,
+   "y": 2,
+   "z": 8,
+   "name": "Furniture_Village_Window",
+   "rotation": 1
+  },
+  {
+   "x": 7,
+   "y": 2,
+   "z": 9,
+   "name": "*Wood_Village_Wall_Full_State_Definitions_Bottom"
+  },
+  {
+   "x": 7,
+   "y": 2,
+   "z": 10,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 8,
+   "y": 2,
+   "z": 6,
+   "name": "Furniture_Village_Window"
+  },
+  {
+   "x": 8,
+   "y": 2,
+   "z": 7,
+   "name": "Deco_Map"
+  },
+  {
+   "x": 8,
+   "y": 2,
+   "z": 9,
+   "name": "Furniture_Village_Shelf_Full",
+   "rotation": 2
+  },
+  {
+   "x": 8,
+   "y": 2,
+   "z": 10,
+   "name": "*Wood_Village_Wall_Full_State_Definitions_Bottom"
+  },
+  {
+   "x": 9,
+   "y": 2,
+   "z": 6,
+   "name": "Furniture_Village_Window"
+  },
+  {
+   "x": 9,
+   "y": 2,
+   "z": 7,
+   "name": "Furniture_Tavern_Candle"
+  },
+  {
+   "x": 9,
+   "y": 2,
+   "z": 9,
+   "name": "Deco_Inkwell"
+  },
+  {
+   "x": 9,
+   "y": 2,
+   "z": 10,
+   "name": "Furniture_Village_Window"
+  },
+  {
+   "x": 10,
+   "y": 2,
+   "z": 6,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 10,
+   "y": 2,
+   "z": 9,
+   "name": "Deco_Scroll"
+  },
+  {
+   "x": 10,
+   "y": 2,
+   "z": 10,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 11,
+   "y": 2,
+   "z": 6,
+   "name": "*Wood_Village_Wall_Full_State_Definitions_Bottom"
+  },
+  {
+   "x": 11,
+   "y": 2,
+   "z": 10,
+   "name": "*Wood_Village_Wall_Full_State_Definitions_Bottom"
+  },
+  {
+   "x": 12,
+   "y": 2,
+   "z": 6,
+   "name": "Furniture_Village_Door",
+   "filler": 1024,
+   "rotation": 2
+  },
+  {
+   "x": 12,
+   "y": 2,
+   "z": 10,
+   "name": "Furniture_Village_Window"
+  },
+  {
+   "x": 13,
+   "y": 2,
+   "z": 6,
+   "name": "*Wood_Village_Wall_Full_State_Definitions_Bottom"
+  },
+  {
+   "x": 13,
+   "y": 2,
+   "z": 10,
+   "name": "*Wood_Village_Wall_Full_State_Definitions_Bottom"
+  },
+  {
+   "x": 14,
+   "y": 2,
+   "z": 6,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 14,
+   "y": 2,
+   "z": 10,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 15,
+   "y": 2,
+   "z": 6,
+   "name": "Furniture_Village_Window"
+  },
+  {
+   "x": 15,
+   "y": 2,
+   "z": 7,
+   "name": "Deco_Mug"
+  },
+  {
+   "x": 15,
+   "y": 2,
+   "z": 10,
+   "name": "*Wood_Village_Wall_Full_State_Definitions_Bottom"
+  },
+  {
+   "x": 16,
+   "y": 2,
+   "z": 6,
+   "name": "*Wood_Village_Wall_Full_State_Definitions_Bottom"
+  },
+  {
+   "x": 16,
+   "y": 2,
+   "z": 7,
+   "name": "Deco_Book_Pile_Large"
+  },
+  {
+   "x": 16,
+   "y": 2,
+   "z": 8,
+   "name": "Furniture_Tavern_Candle"
+  },
+  {
+   "x": 16,
+   "y": 2,
+   "z": 10,
+   "name": "Rock_Stone_Cobble"
+  },
+  {
+   "x": 17,
+   "y": 2,
+   "z": 6,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 17,
+   "y": 2,
+   "z": 7,
+   "name": "*Wood_Village_Wall_Full_State_Definitions_Bottom"
+  },
+  {
+   "x": 17,
+   "y": 2,
+   "z": 8,
+   "name": "Furniture_Village_Window",
+   "rotation": 1
+  },
+  {
+   "x": 17,
+   "y": 2,
+   "z": 9,
+   "name": "*Wood_Village_Wall_Full_State_Definitions_Bottom"
+  },
+  {
+   "x": 17,
+   "y": 2,
+   "z": 10,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 18,
+   "y": 2,
+   "z": 5,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 19,
+   "y": 2,
+   "z": 5,
+   "name": "Furniture_Village_Bench",
+   "filler": 1024,
+   "rotation": 2
+  },
+  {
+   "x": 20,
+   "y": 2,
+   "z": 5,
+   "name": "Furniture_Village_Bench",
+   "filler": 1025,
+   "rotation": 2
+  },
+  {
+   "x": 21,
+   "y": 2,
+   "z": 5,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 22,
+   "y": 2,
+   "z": 6,
+   "name": "Metal_Iron_Pipe_Large"
+  },
+  {
+   "x": 23,
+   "y": 2,
+   "z": 6,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 23,
+   "y": 2,
+   "z": 9,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 26,
+   "y": 2,
+   "z": 6,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 26,
+   "y": 2,
+   "z": 9,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 27,
+   "y": 2,
+   "z": 1,
+   "name": "Metal_Iron_Fence"
+  },
+  {
+   "x": 0,
+   "y": 3,
+   "z": 1,
+   "name": "Metal_Iron_Fence"
+  },
+  {
+   "x": 2,
+   "y": 3,
+   "z": 5,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 6,
+   "y": 3,
+   "z": 5,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 7,
+   "y": 3,
+   "z": 6,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 7,
+   "y": 3,
+   "z": 7,
+   "name": "*Wood_Village_Wall_Full_State_Definitions_Top"
+  },
+  {
+   "x": 7,
+   "y": 3,
+   "z": 8,
+   "name": "Wood_Village_Wall_Full"
+  },
+  {
+   "x": 7,
+   "y": 3,
+   "z": 9,
+   "name": "*Wood_Village_Wall_Full_State_Definitions_Top"
+  },
+  {
+   "x": 7,
+   "y": 3,
+   "z": 10,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 8,
+   "y": 3,
+   "z": 6,
+   "name": "Wood_Village_Wall_Full"
+  },
+  {
+   "x": 8,
+   "y": 3,
+   "z": 9,
+   "name": "Deco_Book_Pile_Small"
+  },
+  {
+   "x": 8,
+   "y": 3,
+   "z": 10,
+   "name": "*Wood_Village_Wall_Full_State_Definitions_Top"
+  },
+  {
+   "x": 9,
+   "y": 3,
+   "z": 6,
+   "name": "Wood_Village_Wall_Full"
+  },
+  {
+   "x": 9,
+   "y": 3,
+   "z": 10,
+   "name": "Wood_Village_Wall_Full"
+  },
+  {
+   "x": 10,
+   "y": 3,
+   "z": 6,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 10,
+   "y": 3,
+   "z": 9,
+   "name": "Furniture_Tavern_Shelf",
+   "rotation": 2
+  },
+  {
+   "x": 10,
+   "y": 3,
+   "z": 10,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 11,
+   "y": 3,
+   "z": 6,
+   "name": "*Wood_Village_Wall_Full_State_Definitions_Top"
+  },
+  {
+   "x": 11,
+   "y": 3,
+   "z": 10,
+   "name": "*Wood_Village_Wall_Full_State_Definitions_Top"
+  },
+  {
+   "x": 12,
+   "y": 3,
+   "z": 6,
+   "name": "Wood_Village_Wall_Full"
+  },
+  {
+   "x": 12,
+   "y": 3,
+   "z": 10,
+   "name": "Wood_Village_Wall_Full"
+  },
+  {
+   "x": 13,
+   "y": 3,
+   "z": 6,
+   "name": "*Wood_Village_Wall_Full_State_Definitions_Top"
+  },
+  {
+   "x": 13,
+   "y": 3,
+   "z": 10,
+   "name": "*Wood_Village_Wall_Full_State_Definitions_Top"
+  },
+  {
+   "x": 14,
+   "y": 3,
+   "z": 6,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 14,
+   "y": 3,
+   "z": 10,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 15,
+   "y": 3,
+   "z": 6,
+   "name": "Wood_Village_Wall_Full"
+  },
+  {
+   "x": 15,
+   "y": 3,
+   "z": 10,
+   "name": "*Wood_Village_Wall_Full_State_Definitions_Top"
+  },
+  {
+   "x": 16,
+   "y": 3,
+   "z": 6,
+   "name": "*Wood_Village_Wall_Full_State_Definitions_Top"
+  },
+  {
+   "x": 16,
+   "y": 3,
+   "z": 10,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 17,
+   "y": 3,
+   "z": 6,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 17,
+   "y": 3,
+   "z": 7,
+   "name": "*Wood_Village_Wall_Full_State_Definitions_Top"
+  },
+  {
+   "x": 17,
+   "y": 3,
+   "z": 8,
+   "name": "Wood_Village_Wall_Full"
+  },
+  {
+   "x": 17,
+   "y": 3,
+   "z": 9,
+   "name": "*Wood_Village_Wall_Full_State_Definitions_Top"
+  },
+  {
+   "x": 17,
+   "y": 3,
+   "z": 10,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 18,
+   "y": 3,
+   "z": 5,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 21,
+   "y": 3,
+   "z": 5,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 22,
+   "y": 3,
+   "z": 6,
+   "name": "Metal_Iron_Pipe_Large"
+  },
+  {
+   "x": 23,
+   "y": 3,
+   "z": 6,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 23,
+   "y": 3,
+   "z": 7,
+   "name": "Wood_Darkwood_Beam",
+   "rotation": 4
+  },
+  {
+   "x": 23,
+   "y": 3,
+   "z": 8,
+   "name": "Wood_Darkwood_Beam",
+   "rotation": 4
+  },
+  {
+   "x": 23,
+   "y": 3,
+   "z": 9,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 24,
+   "y": 3,
+   "z": 6,
+   "name": "Wood_Darkwood_Beam",
+   "rotation": 5
+  },
+  {
+   "x": 24,
+   "y": 3,
+   "z": 9,
+   "name": "Wood_Darkwood_Beam",
+   "rotation": 5
+  },
+  {
+   "x": 25,
+   "y": 3,
+   "z": 6,
+   "name": "Wood_Darkwood_Beam",
+   "rotation": 5
+  },
+  {
+   "x": 25,
+   "y": 3,
+   "z": 9,
+   "name": "Wood_Darkwood_Beam",
+   "rotation": 5
+  },
+  {
+   "x": 26,
+   "y": 3,
+   "z": 6,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 26,
+   "y": 3,
+   "z": 7,
+   "name": "Wood_Darkwood_Beam",
+   "rotation": 4
+  },
+  {
+   "x": 26,
+   "y": 3,
+   "z": 8,
+   "name": "Wood_Darkwood_Beam",
+   "rotation": 4
+  },
+  {
+   "x": 26,
+   "y": 3,
+   "z": 9,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 27,
+   "y": 3,
+   "z": 1,
+   "name": "Metal_Iron_Fence"
+  },
+  {
+   "x": 0,
+   "y": 4,
+   "z": 1,
+   "name": "Deco_Lantern"
+  },
+  {
+   "x": 2,
+   "y": 4,
+   "z": 2,
+   "name": "Wood_Darkwood_Planks_Half",
+   "rotation": 8
+  },
+  {
+   "x": 2,
+   "y": 4,
+   "z": 3,
+   "name": "Wood_Darkwood_Stairs",
+   "rotation": 8
+  },
+  {
+   "x": 2,
+   "y": 4,
+   "z": 4,
+   "name": "Wood_Darkwood_Stairs",
+   "rotation": 8
+  },
+  {
+   "x": 2,
+   "y": 4,
+   "z": 5,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 4,
+   "y": 4,
+   "z": 3,
+   "name": "Deco_Lantern_Ceiling"
+  },
+  {
+   "x": 6,
+   "y": 4,
+   "z": 2,
+   "name": "Wood_Darkwood_Planks_Half",
+   "rotation": 8
+  },
+  {
+   "x": 6,
+   "y": 4,
+   "z": 3,
+   "name": "Wood_Darkwood_Stairs",
+   "rotation": 8
+  },
+  {
+   "x": 6,
+   "y": 4,
+   "z": 4,
+   "name": "Wood_Darkwood_Stairs",
+   "rotation": 8
+  },
+  {
+   "x": 6,
+   "y": 4,
+   "z": 5,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 7,
+   "y": 4,
+   "z": 6,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 7,
+   "y": 4,
+   "z": 7,
+   "name": "Wood_Lightwood_Planks"
+  },
+  {
+   "x": 7,
+   "y": 4,
+   "z": 8,
+   "name": "Wood_Lightwood_Planks"
+  },
+  {
+   "x": 7,
+   "y": 4,
+   "z": 9,
+   "name": "Wood_Lightwood_Planks"
+  },
+  {
+   "x": 7,
+   "y": 4,
+   "z": 10,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 8,
+   "y": 4,
+   "z": 3,
+   "name": "Deco_Lantern_Ceiling"
+  },
+  {
+   "x": 8,
+   "y": 4,
+   "z": 6,
+   "name": "Wood_Lightwood_Planks"
+  },
+  {
+   "x": 8,
+   "y": 4,
+   "z": 10,
+   "name": "Wood_Lightwood_Planks"
+  },
+  {
+   "x": 9,
+   "y": 4,
+   "z": 6,
+   "name": "Wood_Lightwood_Planks"
+  },
+  {
+   "x": 9,
+   "y": 4,
+   "z": 10,
+   "name": "Wood_Lightwood_Planks"
+  },
+  {
+   "x": 10,
+   "y": 4,
+   "z": 2,
+   "name": "Wood_Darkwood_Planks_Half",
+   "rotation": 8
+  },
+  {
+   "x": 10,
+   "y": 4,
+   "z": 3,
+   "name": "Wood_Darkwood_Stairs",
+   "rotation": 8
+  },
+  {
+   "x": 10,
+   "y": 4,
+   "z": 5,
+   "name": "Wood_Darkwood_Stairs",
+   "rotation": 8
+  },
+  {
+   "x": 10,
+   "y": 4,
+   "z": 6,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 10,
+   "y": 4,
+   "z": 9,
+   "name": "Deco_Book_Pile_Small"
+  },
+  {
+   "x": 10,
+   "y": 4,
+   "z": 10,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 11,
+   "y": 4,
+   "z": 6,
+   "name": "Wood_Lightwood_Planks"
+  },
+  {
+   "x": 11,
+   "y": 4,
+   "z": 10,
+   "name": "Wood_Lightwood_Planks"
+  },
+  {
+   "x": 12,
+   "y": 4,
+   "z": 3,
+   "name": "Deco_Lantern_Ceiling"
+  },
+  {
+   "x": 12,
+   "y": 4,
+   "z": 5,
+   "name": "Deco_Lantern_Ceiling"
+  },
+  {
+   "x": 12,
+   "y": 4,
+   "z": 6,
+   "name": "Wood_Lightwood_Planks"
+  },
+  {
+   "x": 12,
+   "y": 4,
+   "z": 10,
+   "name": "Wood_Lightwood_Planks"
+  },
+  {
+   "x": 13,
+   "y": 4,
+   "z": 6,
+   "name": "Wood_Lightwood_Planks"
+  },
+  {
+   "x": 13,
+   "y": 4,
+   "z": 10,
+   "name": "Wood_Lightwood_Planks"
+  },
+  {
+   "x": 14,
+   "y": 4,
+   "z": 2,
+   "name": "Wood_Darkwood_Planks_Half",
+   "rotation": 8
+  },
+  {
+   "x": 14,
+   "y": 4,
+   "z": 3,
+   "name": "Wood_Darkwood_Stairs",
+   "rotation": 8
+  },
+  {
+   "x": 14,
+   "y": 4,
+   "z": 5,
+   "name": "Wood_Darkwood_Stairs",
+   "rotation": 8
+  },
+  {
+   "x": 14,
+   "y": 4,
+   "z": 6,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 14,
+   "y": 4,
+   "z": 10,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 15,
+   "y": 4,
+   "z": 6,
+   "name": "Wood_Lightwood_Planks"
+  },
+  {
+   "x": 15,
+   "y": 4,
+   "z": 10,
+   "name": "Wood_Lightwood_Planks"
+  },
+  {
+   "x": 16,
+   "y": 4,
+   "z": 3,
+   "name": "Deco_Lantern_Ceiling"
+  },
+  {
+   "x": 16,
+   "y": 4,
+   "z": 6,
+   "name": "Wood_Lightwood_Planks"
+  },
+  {
+   "x": 16,
+   "y": 4,
+   "z": 10,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 17,
+   "y": 4,
+   "z": 6,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 17,
+   "y": 4,
+   "z": 7,
+   "name": "Wood_Lightwood_Planks"
+  },
+  {
+   "x": 17,
+   "y": 4,
+   "z": 8,
+   "name": "Wood_Lightwood_Planks"
+  },
+  {
+   "x": 17,
+   "y": 4,
+   "z": 9,
+   "name": "Wood_Lightwood_Planks"
+  },
+  {
+   "x": 17,
+   "y": 4,
+   "z": 10,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 18,
+   "y": 4,
+   "z": 2,
+   "name": "Wood_Darkwood_Planks_Half",
+   "rotation": 8
+  },
+  {
+   "x": 18,
+   "y": 4,
+   "z": 3,
+   "name": "Wood_Darkwood_Stairs",
+   "rotation": 8
+  },
+  {
+   "x": 18,
+   "y": 4,
+   "z": 4,
+   "name": "Wood_Darkwood_Stairs",
+   "rotation": 8
+  },
+  {
+   "x": 18,
+   "y": 4,
+   "z": 5,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 20,
+   "y": 4,
+   "z": 3,
+   "name": "Deco_Lantern_Ceiling"
+  },
+  {
+   "x": 21,
+   "y": 4,
+   "z": 2,
+   "name": "Wood_Darkwood_Planks_Half",
+   "rotation": 8
+  },
+  {
+   "x": 21,
+   "y": 4,
+   "z": 3,
+   "name": "Wood_Darkwood_Stairs",
+   "rotation": 8
+  },
+  {
+   "x": 21,
+   "y": 4,
+   "z": 4,
+   "name": "Wood_Darkwood_Stairs",
+   "rotation": 8
+  },
+  {
+   "x": 21,
+   "y": 4,
+   "z": 5,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 22,
+   "y": 4,
+   "z": 6,
+   "name": "Metal_Iron_Pipe_Large"
+  },
+  {
+   "x": 23,
+   "y": 4,
+   "z": 6,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 23,
+   "y": 4,
+   "z": 9,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 24,
+   "y": 4,
+   "z": 6,
+   "name": "Wood_Darkwood_Stairs",
+   "rotation": 11
+  },
+  {
+   "x": 24,
+   "y": 4,
+   "z": 9,
+   "name": "Wood_Darkwood_Stairs",
+   "rotation": 11
+  },
+  {
+   "x": 25,
+   "y": 4,
+   "z": 6,
+   "name": "Wood_Darkwood_Stairs",
+   "rotation": 9
+  },
+  {
+   "x": 25,
+   "y": 4,
+   "z": 9,
+   "name": "Wood_Darkwood_Stairs",
+   "rotation": 9
+  },
+  {
+   "x": 26,
+   "y": 4,
+   "z": 6,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 26,
+   "y": 4,
+   "z": 9,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 27,
+   "y": 4,
+   "z": 1,
+   "name": "Deco_Lantern"
+  },
+  {
+   "x": 2,
+   "y": 5,
+   "z": 1,
+   "name": "Wood_Redwood_Roof_Shallow",
+   "rotation": 2
+  },
+  {
+   "x": 2,
+   "y": 5,
+   "z": 2,
+   "name": "Wood_Redwood_Roof_Shallow",
+   "filler": 32,
+   "rotation": 2
+  },
+  {
+   "x": 2,
+   "y": 5,
+   "z": 3,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 2,
+   "y": 5,
+   "z": 4,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 2,
+   "y": 5,
+   "z": 5,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 3,
+   "y": 5,
+   "z": 1,
+   "name": "Wood_Redwood_Roof_Shallow",
+   "rotation": 2
+  },
+  {
+   "x": 3,
+   "y": 5,
+   "z": 2,
+   "name": "Wood_Redwood_Roof_Shallow",
+   "filler": 32,
+   "rotation": 2
+  },
+  {
+   "x": 3,
+   "y": 5,
+   "z": 3,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 3,
+   "y": 5,
+   "z": 4,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 3,
+   "y": 5,
+   "z": 5,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 4,
+   "y": 5,
+   "z": 1,
+   "name": "Wood_Redwood_Roof_Shallow",
+   "rotation": 2
+  },
+  {
+   "x": 4,
+   "y": 5,
+   "z": 2,
+   "name": "Wood_Redwood_Roof_Shallow",
+   "filler": 32,
+   "rotation": 2
+  },
+  {
+   "x": 4,
+   "y": 5,
+   "z": 3,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 4,
+   "y": 5,
+   "z": 4,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 4,
+   "y": 5,
+   "z": 5,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 5,
+   "y": 5,
+   "z": 1,
+   "name": "Wood_Redwood_Roof_Shallow",
+   "rotation": 2
+  },
+  {
+   "x": 5,
+   "y": 5,
+   "z": 2,
+   "name": "Wood_Redwood_Roof_Shallow",
+   "filler": 32,
+   "rotation": 2
+  },
+  {
+   "x": 5,
+   "y": 5,
+   "z": 3,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 5,
+   "y": 5,
+   "z": 4,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 5,
+   "y": 5,
+   "z": 5,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 6,
+   "y": 5,
+   "z": 1,
+   "name": "Wood_Redwood_Roof_Shallow",
+   "rotation": 2
+  },
+  {
+   "x": 6,
+   "y": 5,
+   "z": 2,
+   "name": "Wood_Redwood_Roof_Shallow",
+   "filler": 32,
+   "rotation": 2
+  },
+  {
+   "x": 6,
+   "y": 5,
+   "z": 3,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 6,
+   "y": 5,
+   "z": 4,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 6,
+   "y": 5,
+   "z": 5,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 7,
+   "y": 5,
+   "z": 1,
+   "name": "Wood_Redwood_Roof_Shallow",
+   "rotation": 2
+  },
+  {
+   "x": 7,
+   "y": 5,
+   "z": 2,
+   "name": "Wood_Redwood_Roof_Shallow",
+   "filler": 32,
+   "rotation": 2
+  },
+  {
+   "x": 7,
+   "y": 5,
+   "z": 3,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 7,
+   "y": 5,
+   "z": 4,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 7,
+   "y": 5,
+   "z": 5,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 7,
+   "y": 5,
+   "z": 6,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 7,
+   "y": 5,
+   "z": 7,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 7,
+   "y": 5,
+   "z": 8,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 7,
+   "y": 5,
+   "z": 9,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 7,
+   "y": 5,
+   "z": 10,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 8,
+   "y": 5,
+   "z": 1,
+   "name": "Wood_Redwood_Roof_Shallow",
+   "rotation": 2
+  },
+  {
+   "x": 8,
+   "y": 5,
+   "z": 2,
+   "name": "Wood_Redwood_Roof_Shallow",
+   "filler": 32,
+   "rotation": 2
+  },
+  {
+   "x": 8,
+   "y": 5,
+   "z": 3,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 8,
+   "y": 5,
+   "z": 4,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 8,
+   "y": 5,
+   "z": 5,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 8,
+   "y": 5,
+   "z": 6,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 8,
+   "y": 5,
+   "z": 10,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 9,
+   "y": 5,
+   "z": 1,
+   "name": "Wood_Redwood_Roof_Shallow",
+   "rotation": 2
+  },
+  {
+   "x": 9,
+   "y": 5,
+   "z": 2,
+   "name": "Wood_Redwood_Roof_Shallow",
+   "filler": 32,
+   "rotation": 2
+  },
+  {
+   "x": 9,
+   "y": 5,
+   "z": 3,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 9,
+   "y": 5,
+   "z": 4,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 9,
+   "y": 5,
+   "z": 5,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 9,
+   "y": 5,
+   "z": 6,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 9,
+   "y": 5,
+   "z": 10,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 10,
+   "y": 5,
+   "z": 1,
+   "name": "Wood_Redwood_Roof_Shallow",
+   "rotation": 2
+  },
+  {
+   "x": 10,
+   "y": 5,
+   "z": 2,
+   "name": "Wood_Redwood_Roof_Shallow",
+   "filler": 32,
+   "rotation": 2
+  },
+  {
+   "x": 10,
+   "y": 5,
+   "z": 3,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 10,
+   "y": 5,
+   "z": 4,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 10,
+   "y": 5,
+   "z": 5,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 10,
+   "y": 5,
+   "z": 6,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 10,
+   "y": 5,
+   "z": 7,
+   "name": "Wood_Darkwood_Beam",
+   "rotation": 4
+  },
+  {
+   "x": 10,
+   "y": 5,
+   "z": 8,
+   "name": "Wood_Darkwood_Beam",
+   "rotation": 4
+  },
+  {
+   "x": 10,
+   "y": 5,
+   "z": 9,
+   "name": "Wood_Darkwood_Beam",
+   "rotation": 4
+  },
+  {
+   "x": 10,
+   "y": 5,
+   "z": 10,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 11,
+   "y": 5,
+   "z": 1,
+   "name": "Wood_Redwood_Roof_Shallow",
+   "rotation": 2
+  },
+  {
+   "x": 11,
+   "y": 5,
+   "z": 2,
+   "name": "Wood_Redwood_Roof_Shallow",
+   "filler": 32,
+   "rotation": 2
+  },
+  {
+   "x": 11,
+   "y": 5,
+   "z": 3,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 11,
+   "y": 5,
+   "z": 4,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 11,
+   "y": 5,
+   "z": 5,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 11,
+   "y": 5,
+   "z": 6,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 11,
+   "y": 5,
+   "z": 10,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 12,
+   "y": 5,
+   "z": 1,
+   "name": "Wood_Redwood_Roof_Shallow",
+   "rotation": 2
+  },
+  {
+   "x": 12,
+   "y": 5,
+   "z": 2,
+   "name": "Wood_Redwood_Roof_Shallow",
+   "filler": 32,
+   "rotation": 2
+  },
+  {
+   "x": 12,
+   "y": 5,
+   "z": 3,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 12,
+   "y": 5,
+   "z": 4,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 12,
+   "y": 5,
+   "z": 5,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 12,
+   "y": 5,
+   "z": 6,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 12,
+   "y": 5,
+   "z": 10,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 13,
+   "y": 5,
+   "z": 1,
+   "name": "Wood_Redwood_Roof_Shallow",
+   "rotation": 2
+  },
+  {
+   "x": 13,
+   "y": 5,
+   "z": 2,
+   "name": "Wood_Redwood_Roof_Shallow",
+   "filler": 32,
+   "rotation": 2
+  },
+  {
+   "x": 13,
+   "y": 5,
+   "z": 3,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 13,
+   "y": 5,
+   "z": 4,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 13,
+   "y": 5,
+   "z": 5,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 13,
+   "y": 5,
+   "z": 6,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 13,
+   "y": 5,
+   "z": 10,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 14,
+   "y": 5,
+   "z": 1,
+   "name": "Wood_Redwood_Roof_Shallow",
+   "rotation": 2
+  },
+  {
+   "x": 14,
+   "y": 5,
+   "z": 2,
+   "name": "Wood_Redwood_Roof_Shallow",
+   "filler": 32,
+   "rotation": 2
+  },
+  {
+   "x": 14,
+   "y": 5,
+   "z": 3,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 14,
+   "y": 5,
+   "z": 4,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 14,
+   "y": 5,
+   "z": 5,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 14,
+   "y": 5,
+   "z": 6,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 14,
+   "y": 5,
+   "z": 7,
+   "name": "Wood_Darkwood_Beam",
+   "rotation": 4
+  },
+  {
+   "x": 14,
+   "y": 5,
+   "z": 8,
+   "name": "Wood_Darkwood_Beam",
+   "rotation": 4
+  },
+  {
+   "x": 14,
+   "y": 5,
+   "z": 9,
+   "name": "Wood_Darkwood_Beam",
+   "rotation": 4
+  },
+  {
+   "x": 14,
+   "y": 5,
+   "z": 10,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 15,
+   "y": 5,
+   "z": 1,
+   "name": "Wood_Redwood_Roof_Shallow",
+   "rotation": 2
+  },
+  {
+   "x": 15,
+   "y": 5,
+   "z": 2,
+   "name": "Wood_Redwood_Roof_Shallow",
+   "filler": 32,
+   "rotation": 2
+  },
+  {
+   "x": 15,
+   "y": 5,
+   "z": 3,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 15,
+   "y": 5,
+   "z": 4,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 15,
+   "y": 5,
+   "z": 5,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 15,
+   "y": 5,
+   "z": 6,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 15,
+   "y": 5,
+   "z": 10,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 16,
+   "y": 5,
+   "z": 1,
+   "name": "Wood_Redwood_Roof_Shallow",
+   "rotation": 2
+  },
+  {
+   "x": 16,
+   "y": 5,
+   "z": 2,
+   "name": "Wood_Redwood_Roof_Shallow",
+   "filler": 32,
+   "rotation": 2
+  },
+  {
+   "x": 16,
+   "y": 5,
+   "z": 3,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 16,
+   "y": 5,
+   "z": 4,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 16,
+   "y": 5,
+   "z": 5,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 16,
+   "y": 5,
+   "z": 6,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 16,
+   "y": 5,
+   "z": 10,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 17,
+   "y": 5,
+   "z": 1,
+   "name": "Wood_Redwood_Roof_Shallow",
+   "rotation": 2
+  },
+  {
+   "x": 17,
+   "y": 5,
+   "z": 2,
+   "name": "Wood_Redwood_Roof_Shallow",
+   "filler": 32,
+   "rotation": 2
+  },
+  {
+   "x": 17,
+   "y": 5,
+   "z": 3,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 17,
+   "y": 5,
+   "z": 4,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 17,
+   "y": 5,
+   "z": 5,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 17,
+   "y": 5,
+   "z": 6,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 17,
+   "y": 5,
+   "z": 7,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 17,
+   "y": 5,
+   "z": 8,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 17,
+   "y": 5,
+   "z": 9,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 17,
+   "y": 5,
+   "z": 10,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 18,
+   "y": 5,
+   "z": 1,
+   "name": "Wood_Redwood_Roof_Shallow",
+   "rotation": 2
+  },
+  {
+   "x": 18,
+   "y": 5,
+   "z": 2,
+   "name": "Wood_Redwood_Roof_Shallow",
+   "filler": 32,
+   "rotation": 2
+  },
+  {
+   "x": 18,
+   "y": 5,
+   "z": 3,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 18,
+   "y": 5,
+   "z": 4,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 18,
+   "y": 5,
+   "z": 5,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 19,
+   "y": 5,
+   "z": 1,
+   "name": "Wood_Redwood_Roof_Shallow",
+   "rotation": 2
+  },
+  {
+   "x": 19,
+   "y": 5,
+   "z": 2,
+   "name": "Wood_Redwood_Roof_Shallow",
+   "filler": 32,
+   "rotation": 2
+  },
+  {
+   "x": 19,
+   "y": 5,
+   "z": 3,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 19,
+   "y": 5,
+   "z": 4,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 19,
+   "y": 5,
+   "z": 5,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 20,
+   "y": 5,
+   "z": 1,
+   "name": "Wood_Redwood_Roof_Shallow",
+   "rotation": 2
+  },
+  {
+   "x": 20,
+   "y": 5,
+   "z": 2,
+   "name": "Wood_Redwood_Roof_Shallow",
+   "filler": 32,
+   "rotation": 2
+  },
+  {
+   "x": 20,
+   "y": 5,
+   "z": 3,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 20,
+   "y": 5,
+   "z": 4,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 20,
+   "y": 5,
+   "z": 5,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 21,
+   "y": 5,
+   "z": 1,
+   "name": "Wood_Redwood_Roof_Shallow",
+   "rotation": 2
+  },
+  {
+   "x": 21,
+   "y": 5,
+   "z": 2,
+   "name": "Wood_Redwood_Roof_Shallow",
+   "filler": 32,
+   "rotation": 2
+  },
+  {
+   "x": 21,
+   "y": 5,
+   "z": 3,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 21,
+   "y": 5,
+   "z": 4,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 21,
+   "y": 5,
+   "z": 5,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 22,
+   "y": 5,
+   "z": 6,
+   "name": "Metal_Iron_Pipe_Large"
+  },
+  {
+   "x": 23,
+   "y": 5,
+   "z": 6,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 23,
+   "y": 5,
+   "z": 7,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 23,
+   "y": 5,
+   "z": 8,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 23,
+   "y": 5,
+   "z": 9,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 24,
+   "y": 5,
+   "z": 4,
+   "name": "Metal_Iron_Pipe_Large_Mouthpiece"
+  },
+  {
+   "x": 24,
+   "y": 5,
+   "z": 6,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 24,
+   "y": 5,
+   "z": 7,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 24,
+   "y": 5,
+   "z": 8,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 24,
+   "y": 5,
+   "z": 9,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 25,
+   "y": 5,
+   "z": 6,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 25,
+   "y": 5,
+   "z": 7,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 25,
+   "y": 5,
+   "z": 8,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 25,
+   "y": 5,
+   "z": 9,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 26,
+   "y": 5,
+   "z": 6,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 26,
+   "y": 5,
+   "z": 7,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 26,
+   "y": 5,
+   "z": 8,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 26,
+   "y": 5,
+   "z": 9,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 2,
+   "y": 6,
+   "z": 3,
+   "name": "Wood_Redwood_Roof_Shallow",
+   "rotation": 2
+  },
+  {
+   "x": 2,
+   "y": 6,
+   "z": 4,
+   "name": "Wood_Redwood_Roof_Shallow",
+   "filler": 32,
+   "rotation": 2
+  },
+  {
+   "x": 2,
+   "y": 6,
+   "z": 5,
+   "name": "Wood_Redwood_Roof_Flat"
+  },
+  {
+   "x": 3,
+   "y": 6,
+   "z": 3,
+   "name": "Wood_Redwood_Roof_Shallow",
+   "rotation": 2
+  },
+  {
+   "x": 3,
+   "y": 6,
+   "z": 4,
+   "name": "Wood_Redwood_Roof_Shallow",
+   "filler": 32,
+   "rotation": 2
+  },
+  {
+   "x": 3,
+   "y": 6,
+   "z": 5,
+   "name": "Wood_Redwood_Roof_Flat"
+  },
+  {
+   "x": 4,
+   "y": 6,
+   "z": 3,
+   "name": "Wood_Redwood_Roof_Shallow",
+   "rotation": 2
+  },
+  {
+   "x": 4,
+   "y": 6,
+   "z": 4,
+   "name": "Wood_Redwood_Roof_Shallow",
+   "filler": 32,
+   "rotation": 2
+  },
+  {
+   "x": 4,
+   "y": 6,
+   "z": 5,
+   "name": "Wood_Redwood_Roof_Flat"
+  },
+  {
+   "x": 5,
+   "y": 6,
+   "z": 3,
+   "name": "Wood_Redwood_Roof_Shallow",
+   "rotation": 2
+  },
+  {
+   "x": 5,
+   "y": 6,
+   "z": 4,
+   "name": "Wood_Redwood_Roof_Shallow",
+   "filler": 32,
+   "rotation": 2
+  },
+  {
+   "x": 5,
+   "y": 6,
+   "z": 5,
+   "name": "Wood_Redwood_Roof_Flat"
+  },
+  {
+   "x": 6,
+   "y": 6,
+   "z": 3,
+   "name": "Wood_Redwood_Roof_Shallow",
+   "rotation": 2
+  },
+  {
+   "x": 6,
+   "y": 6,
+   "z": 4,
+   "name": "Wood_Redwood_Roof_Shallow",
+   "filler": 32,
+   "rotation": 2
+  },
+  {
+   "x": 6,
+   "y": 6,
+   "z": 5,
+   "name": "Wood_Redwood_Roof",
+   "rotation": 2
+  },
+  {
+   "x": 6,
+   "y": 6,
+   "z": 11,
+   "name": "Wood_Redwood_Roof_Hollow"
+  },
+  {
+   "x": 7,
+   "y": 6,
+   "z": 3,
+   "name": "Wood_Redwood_Roof_Shallow",
+   "rotation": 2
+  },
+  {
+   "x": 7,
+   "y": 6,
+   "z": 4,
+   "name": "Wood_Redwood_Roof_Shallow",
+   "filler": 32,
+   "rotation": 2
+  },
+  {
+   "x": 7,
+   "y": 6,
+   "z": 5,
+   "name": "Wood_Redwood_Roof",
+   "rotation": 2
+  },
+  {
+   "x": 7,
+   "y": 6,
+   "z": 6,
+   "name": "Wood_Lightwood_Planks"
+  },
+  {
+   "x": 7,
+   "y": 6,
+   "z": 7,
+   "name": "Wood_Lightwood_Planks"
+  },
+  {
+   "x": 7,
+   "y": 6,
+   "z": 8,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 7,
+   "y": 6,
+   "z": 9,
+   "name": "Wood_Lightwood_Planks"
+  },
+  {
+   "x": 7,
+   "y": 6,
+   "z": 10,
+   "name": "Wood_Lightwood_Planks"
+  },
+  {
+   "x": 7,
+   "y": 6,
+   "z": 11,
+   "name": "Wood_Redwood_Roof_Hollow"
+  },
+  {
+   "x": 8,
+   "y": 6,
+   "z": 3,
+   "name": "Wood_Redwood_Roof_Shallow",
+   "rotation": 2
+  },
+  {
+   "x": 8,
+   "y": 6,
+   "z": 4,
+   "name": "Wood_Redwood_Roof_Shallow",
+   "filler": 32,
+   "rotation": 2
+  },
+  {
+   "x": 8,
+   "y": 6,
+   "z": 5,
+   "name": "Wood_Redwood_Roof",
+   "rotation": 2
+  },
+  {
+   "x": 8,
+   "y": 6,
+   "z": 6,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 8,
+   "y": 6,
+   "z": 10,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 8,
+   "y": 6,
+   "z": 11,
+   "name": "Wood_Redwood_Roof_Hollow"
+  },
+  {
+   "x": 9,
+   "y": 6,
+   "z": 3,
+   "name": "Wood_Redwood_Roof_Shallow",
+   "rotation": 2
+  },
+  {
+   "x": 9,
+   "y": 6,
+   "z": 4,
+   "name": "Wood_Redwood_Roof_Shallow",
+   "filler": 32,
+   "rotation": 2
+  },
+  {
+   "x": 9,
+   "y": 6,
+   "z": 5,
+   "name": "Wood_Redwood_Roof",
+   "rotation": 2
+  },
+  {
+   "x": 9,
+   "y": 6,
+   "z": 6,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 9,
+   "y": 6,
+   "z": 7,
+   "name": "Deco_Lantern_Ceiling"
+  },
+  {
+   "x": 9,
+   "y": 6,
+   "z": 10,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 9,
+   "y": 6,
+   "z": 11,
+   "name": "Wood_Redwood_Roof_Hollow"
+  },
+  {
+   "x": 10,
+   "y": 6,
+   "z": 3,
+   "name": "Wood_Redwood_Roof_Shallow",
+   "rotation": 2
+  },
+  {
+   "x": 10,
+   "y": 6,
+   "z": 4,
+   "name": "Wood_Redwood_Roof_Shallow",
+   "filler": 32,
+   "rotation": 2
+  },
+  {
+   "x": 10,
+   "y": 6,
+   "z": 5,
+   "name": "Wood_Redwood_Roof",
+   "rotation": 2
+  },
+  {
+   "x": 10,
+   "y": 6,
+   "z": 6,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 10,
+   "y": 6,
+   "z": 10,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 10,
+   "y": 6,
+   "z": 11,
+   "name": "Wood_Redwood_Roof_Hollow"
+  },
+  {
+   "x": 11,
+   "y": 6,
+   "z": 3,
+   "name": "Wood_Redwood_Roof_Shallow",
+   "rotation": 2
+  },
+  {
+   "x": 11,
+   "y": 6,
+   "z": 4,
+   "name": "Wood_Redwood_Roof_Shallow",
+   "filler": 32,
+   "rotation": 2
+  },
+  {
+   "x": 11,
+   "y": 6,
+   "z": 5,
+   "name": "Wood_Redwood_Roof",
+   "rotation": 2
+  },
+  {
+   "x": 11,
+   "y": 6,
+   "z": 6,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 11,
+   "y": 6,
+   "z": 10,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 11,
+   "y": 6,
+   "z": 11,
+   "name": "Wood_Redwood_Roof_Hollow"
+  },
+  {
+   "x": 12,
+   "y": 6,
+   "z": 3,
+   "name": "Wood_Redwood_Roof_Shallow",
+   "rotation": 2
+  },
+  {
+   "x": 12,
+   "y": 6,
+   "z": 4,
+   "name": "Wood_Redwood_Roof_Shallow",
+   "filler": 32,
+   "rotation": 2
+  },
+  {
+   "x": 12,
+   "y": 6,
+   "z": 5,
+   "name": "Wood_Redwood_Roof",
+   "rotation": 2
+  },
+  {
+   "x": 12,
+   "y": 6,
+   "z": 6,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 12,
+   "y": 6,
+   "z": 10,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 12,
+   "y": 6,
+   "z": 11,
+   "name": "Wood_Redwood_Roof_Hollow"
+  },
+  {
+   "x": 13,
+   "y": 6,
+   "z": 3,
+   "name": "Wood_Redwood_Roof_Shallow",
+   "rotation": 2
+  },
+  {
+   "x": 13,
+   "y": 6,
+   "z": 4,
+   "name": "Wood_Redwood_Roof_Shallow",
+   "filler": 32,
+   "rotation": 2
+  },
+  {
+   "x": 13,
+   "y": 6,
+   "z": 5,
+   "name": "Wood_Redwood_Roof",
+   "rotation": 2
+  },
+  {
+   "x": 13,
+   "y": 6,
+   "z": 6,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 13,
+   "y": 6,
+   "z": 10,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 13,
+   "y": 6,
+   "z": 11,
+   "name": "Wood_Redwood_Roof_Hollow"
+  },
+  {
+   "x": 14,
+   "y": 6,
+   "z": 3,
+   "name": "Wood_Redwood_Roof_Shallow",
+   "rotation": 2
+  },
+  {
+   "x": 14,
+   "y": 6,
+   "z": 4,
+   "name": "Wood_Redwood_Roof_Shallow",
+   "filler": 32,
+   "rotation": 2
+  },
+  {
+   "x": 14,
+   "y": 6,
+   "z": 5,
+   "name": "Wood_Redwood_Roof",
+   "rotation": 2
+  },
+  {
+   "x": 14,
+   "y": 6,
+   "z": 6,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 14,
+   "y": 6,
+   "z": 10,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 14,
+   "y": 6,
+   "z": 11,
+   "name": "Wood_Redwood_Roof_Hollow"
+  },
+  {
+   "x": 15,
+   "y": 6,
+   "z": 3,
+   "name": "Wood_Redwood_Roof_Shallow",
+   "rotation": 2
+  },
+  {
+   "x": 15,
+   "y": 6,
+   "z": 4,
+   "name": "Wood_Redwood_Roof_Shallow",
+   "filler": 32,
+   "rotation": 2
+  },
+  {
+   "x": 15,
+   "y": 6,
+   "z": 5,
+   "name": "Wood_Redwood_Roof",
+   "rotation": 2
+  },
+  {
+   "x": 15,
+   "y": 6,
+   "z": 6,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 15,
+   "y": 6,
+   "z": 7,
+   "name": "Deco_Lantern_Ceiling"
+  },
+  {
+   "x": 15,
+   "y": 6,
+   "z": 10,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 15,
+   "y": 6,
+   "z": 11,
+   "name": "Wood_Redwood_Roof_Hollow"
+  },
+  {
+   "x": 16,
+   "y": 6,
+   "z": 3,
+   "name": "Wood_Redwood_Roof_Shallow",
+   "rotation": 2
+  },
+  {
+   "x": 16,
+   "y": 6,
+   "z": 4,
+   "name": "Wood_Redwood_Roof_Shallow",
+   "filler": 32,
+   "rotation": 2
+  },
+  {
+   "x": 16,
+   "y": 6,
+   "z": 5,
+   "name": "Wood_Redwood_Roof",
+   "rotation": 2
+  },
+  {
+   "x": 16,
+   "y": 6,
+   "z": 6,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 16,
+   "y": 6,
+   "z": 10,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 16,
+   "y": 6,
+   "z": 11,
+   "name": "Wood_Redwood_Roof_Hollow"
+  },
+  {
+   "x": 17,
+   "y": 6,
+   "z": 3,
+   "name": "Wood_Redwood_Roof_Shallow",
+   "rotation": 2
+  },
+  {
+   "x": 17,
+   "y": 6,
+   "z": 4,
+   "name": "Wood_Redwood_Roof_Shallow",
+   "filler": 32,
+   "rotation": 2
+  },
+  {
+   "x": 17,
+   "y": 6,
+   "z": 5,
+   "name": "Wood_Redwood_Roof",
+   "rotation": 2
+  },
+  {
+   "x": 17,
+   "y": 6,
+   "z": 6,
+   "name": "Wood_Lightwood_Planks"
+  },
+  {
+   "x": 17,
+   "y": 6,
+   "z": 7,
+   "name": "Wood_Lightwood_Planks"
+  },
+  {
+   "x": 17,
+   "y": 6,
+   "z": 8,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 17,
+   "y": 6,
+   "z": 9,
+   "name": "Wood_Lightwood_Planks"
+  },
+  {
+   "x": 17,
+   "y": 6,
+   "z": 10,
+   "name": "Wood_Lightwood_Planks"
+  },
+  {
+   "x": 17,
+   "y": 6,
+   "z": 11,
+   "name": "Wood_Redwood_Roof_Hollow"
+  },
+  {
+   "x": 18,
+   "y": 6,
+   "z": 3,
+   "name": "Wood_Redwood_Roof_Shallow",
+   "rotation": 2
+  },
+  {
+   "x": 18,
+   "y": 6,
+   "z": 4,
+   "name": "Wood_Redwood_Roof_Shallow",
+   "filler": 32,
+   "rotation": 2
+  },
+  {
+   "x": 18,
+   "y": 6,
+   "z": 5,
+   "name": "Wood_Redwood_Roof",
+   "rotation": 2
+  },
+  {
+   "x": 18,
+   "y": 6,
+   "z": 11,
+   "name": "Wood_Redwood_Roof_Hollow"
+  },
+  {
+   "x": 19,
+   "y": 6,
+   "z": 3,
+   "name": "Wood_Redwood_Roof_Shallow",
+   "rotation": 2
+  },
+  {
+   "x": 19,
+   "y": 6,
+   "z": 4,
+   "name": "Wood_Redwood_Roof_Shallow",
+   "filler": 32,
+   "rotation": 2
+  },
+  {
+   "x": 19,
+   "y": 6,
+   "z": 5,
+   "name": "Wood_Redwood_Roof_Flat"
+  },
+  {
+   "x": 20,
+   "y": 6,
+   "z": 3,
+   "name": "Wood_Redwood_Roof_Shallow",
+   "rotation": 2
+  },
+  {
+   "x": 20,
+   "y": 6,
+   "z": 4,
+   "name": "Wood_Redwood_Roof_Shallow",
+   "filler": 32,
+   "rotation": 2
+  },
+  {
+   "x": 20,
+   "y": 6,
+   "z": 5,
+   "name": "Wood_Redwood_Roof_Flat"
+  },
+  {
+   "x": 21,
+   "y": 6,
+   "z": 3,
+   "name": "Wood_Redwood_Roof_Shallow",
+   "rotation": 2
+  },
+  {
+   "x": 21,
+   "y": 6,
+   "z": 4,
+   "name": "Wood_Redwood_Roof_Shallow",
+   "filler": 32,
+   "rotation": 2
+  },
+  {
+   "x": 21,
+   "y": 6,
+   "z": 5,
+   "name": "Wood_Redwood_Roof_Flat"
+  },
+  {
+   "x": 23,
+   "y": 6,
+   "z": 6,
+   "name": "Wood_Softwood_Planks"
+  },
+  {
+   "x": 23,
+   "y": 6,
+   "z": 7,
+   "name": "Wood_Softwood_Planks"
+  },
+  {
+   "x": 23,
+   "y": 6,
+   "z": 8,
+   "name": "Wood_Softwood_Planks"
+  },
+  {
+   "x": 23,
+   "y": 6,
+   "z": 9,
+   "name": "Wood_Softwood_Planks"
+  },
+  {
+   "x": 24,
+   "y": 6,
+   "z": 4,
+   "name": "Metal_Iron_Pipe_Large_Corner"
+  },
+  {
+   "x": 24,
+   "y": 6,
+   "z": 5,
+   "name": "Metal_Iron_Pipe_Large",
+   "rotation": 4
+  },
+  {
+   "x": 24,
+   "y": 6,
+   "z": 6,
+   "name": "Wood_Softwood_Planks"
+  },
+  {
+   "x": 24,
+   "y": 6,
+   "z": 9,
+   "name": "Wood_Softwood_Planks"
+  },
+  {
+   "x": 25,
+   "y": 6,
+   "z": 6,
+   "name": "Wood_Softwood_Planks"
+  },
+  {
+   "x": 25,
+   "y": 6,
+   "z": 9,
+   "name": "Wood_Softwood_Planks"
+  },
+  {
+   "x": 26,
+   "y": 6,
+   "z": 6,
+   "name": "Wood_Softwood_Planks"
+  },
+  {
+   "x": 26,
+   "y": 6,
+   "z": 7,
+   "name": "Wood_Softwood_Planks"
+  },
+  {
+   "x": 26,
+   "y": 6,
+   "z": 8,
+   "name": "Wood_Softwood_Planks"
+  },
+  {
+   "x": 26,
+   "y": 6,
+   "z": 9,
+   "name": "Wood_Softwood_Planks"
+  },
+  {
+   "x": 6,
+   "y": 7,
+   "z": 6,
+   "name": "Wood_Redwood_Roof_Hollow",
+   "rotation": 2
+  },
+  {
+   "x": 6,
+   "y": 7,
+   "z": 10,
+   "name": "Wood_Redwood_Roof_Hollow"
+  },
+  {
+   "x": 7,
+   "y": 7,
+   "z": 6,
+   "name": "Wood_Redwood_Roof",
+   "rotation": 2
+  },
+  {
+   "x": 7,
+   "y": 7,
+   "z": 7,
+   "name": "Wood_Lightwood_Planks"
+  },
+  {
+   "x": 7,
+   "y": 7,
+   "z": 8,
+   "name": "Furniture_Village_Window",
+   "rotation": 1
+  },
+  {
+   "x": 7,
+   "y": 7,
+   "z": 9,
+   "name": "Wood_Lightwood_Planks"
+  },
+  {
+   "x": 7,
+   "y": 7,
+   "z": 10,
+   "name": "Wood_Redwood_Roof"
+  },
+  {
+   "x": 8,
+   "y": 7,
+   "z": 6,
+   "name": "Wood_Redwood_Roof",
+   "rotation": 2
+  },
+  {
+   "x": 8,
+   "y": 7,
+   "z": 7,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 8,
+   "y": 7,
+   "z": 9,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 8,
+   "y": 7,
+   "z": 10,
+   "name": "Wood_Redwood_Roof"
+  },
+  {
+   "x": 9,
+   "y": 7,
+   "z": 6,
+   "name": "Wood_Redwood_Roof",
+   "rotation": 2
+  },
+  {
+   "x": 9,
+   "y": 7,
+   "z": 7,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 9,
+   "y": 7,
+   "z": 9,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 9,
+   "y": 7,
+   "z": 10,
+   "name": "Wood_Redwood_Roof"
+  },
+  {
+   "x": 10,
+   "y": 7,
+   "z": 6,
+   "name": "Wood_Redwood_Roof",
+   "rotation": 2
+  },
+  {
+   "x": 10,
+   "y": 7,
+   "z": 7,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 10,
+   "y": 7,
+   "z": 9,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 10,
+   "y": 7,
+   "z": 10,
+   "name": "Wood_Redwood_Roof"
+  },
+  {
+   "x": 11,
+   "y": 7,
+   "z": 6,
+   "name": "Wood_Redwood_Roof",
+   "rotation": 2
+  },
+  {
+   "x": 11,
+   "y": 7,
+   "z": 7,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 11,
+   "y": 7,
+   "z": 9,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 11,
+   "y": 7,
+   "z": 10,
+   "name": "Wood_Redwood_Roof"
+  },
+  {
+   "x": 12,
+   "y": 7,
+   "z": 6,
+   "name": "Wood_Redwood_Roof",
+   "rotation": 2
+  },
+  {
+   "x": 12,
+   "y": 7,
+   "z": 7,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 12,
+   "y": 7,
+   "z": 8,
+   "name": "Deco_Lantern_Ceiling"
+  },
+  {
+   "x": 12,
+   "y": 7,
+   "z": 9,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 12,
+   "y": 7,
+   "z": 10,
+   "name": "Wood_Redwood_Roof"
+  },
+  {
+   "x": 13,
+   "y": 7,
+   "z": 6,
+   "name": "Wood_Redwood_Roof",
+   "rotation": 2
+  },
+  {
+   "x": 13,
+   "y": 7,
+   "z": 7,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 13,
+   "y": 7,
+   "z": 9,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 13,
+   "y": 7,
+   "z": 10,
+   "name": "Wood_Redwood_Roof"
+  },
+  {
+   "x": 14,
+   "y": 7,
+   "z": 6,
+   "name": "Wood_Redwood_Roof",
+   "rotation": 2
+  },
+  {
+   "x": 14,
+   "y": 7,
+   "z": 7,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 14,
+   "y": 7,
+   "z": 9,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 14,
+   "y": 7,
+   "z": 10,
+   "name": "Wood_Redwood_Roof"
+  },
+  {
+   "x": 15,
+   "y": 7,
+   "z": 6,
+   "name": "Wood_Redwood_Roof",
+   "rotation": 2
+  },
+  {
+   "x": 15,
+   "y": 7,
+   "z": 7,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 15,
+   "y": 7,
+   "z": 9,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 15,
+   "y": 7,
+   "z": 10,
+   "name": "Wood_Redwood_Roof"
+  },
+  {
+   "x": 16,
+   "y": 7,
+   "z": 6,
+   "name": "Wood_Redwood_Roof",
+   "rotation": 2
+  },
+  {
+   "x": 16,
+   "y": 7,
+   "z": 7,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 16,
+   "y": 7,
+   "z": 9,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 16,
+   "y": 7,
+   "z": 10,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 17,
+   "y": 7,
+   "z": 6,
+   "name": "Wood_Redwood_Roof",
+   "rotation": 2
+  },
+  {
+   "x": 17,
+   "y": 7,
+   "z": 7,
+   "name": "Wood_Lightwood_Planks"
+  },
+  {
+   "x": 17,
+   "y": 7,
+   "z": 8,
+   "name": "Furniture_Village_Window",
+   "rotation": 1
+  },
+  {
+   "x": 17,
+   "y": 7,
+   "z": 9,
+   "name": "Wood_Lightwood_Planks"
+  },
+  {
+   "x": 17,
+   "y": 7,
+   "z": 10,
+   "name": "Wood_Redwood_Roof"
+  },
+  {
+   "x": 18,
+   "y": 7,
+   "z": 6,
+   "name": "Wood_Redwood_Roof_Hollow",
+   "rotation": 2
+  },
+  {
+   "x": 18,
+   "y": 7,
+   "z": 10,
+   "name": "Wood_Redwood_Roof_Hollow"
+  },
+  {
+   "x": 23,
+   "y": 7,
+   "z": 6,
+   "name": "Metal_Iron_Decorative"
+  },
+  {
+   "x": 23,
+   "y": 7,
+   "z": 7,
+   "name": "Metal_Iron_Decorative"
+  },
+  {
+   "x": 23,
+   "y": 7,
+   "z": 8,
+   "name": "Metal_Iron_Decorative"
+  },
+  {
+   "x": 23,
+   "y": 7,
+   "z": 9,
+   "name": "Metal_Iron_Decorative"
+  },
+  {
+   "x": 24,
+   "y": 7,
+   "z": 6,
+   "name": "Metal_Iron_Decorative"
+  },
+  {
+   "x": 24,
+   "y": 7,
+   "z": 9,
+   "name": "Metal_Iron_Decorative"
+  },
+  {
+   "x": 25,
+   "y": 7,
+   "z": 6,
+   "name": "Metal_Iron_Decorative"
+  },
+  {
+   "x": 25,
+   "y": 7,
+   "z": 9,
+   "name": "Metal_Iron_Decorative"
+  },
+  {
+   "x": 26,
+   "y": 7,
+   "z": 6,
+   "name": "Metal_Iron_Decorative"
+  },
+  {
+   "x": 26,
+   "y": 7,
+   "z": 7,
+   "name": "Metal_Iron_Decorative"
+  },
+  {
+   "x": 26,
+   "y": 7,
+   "z": 8,
+   "name": "Metal_Iron_Decorative"
+  },
+  {
+   "x": 26,
+   "y": 7,
+   "z": 9,
+   "name": "Metal_Iron_Decorative"
+  },
+  {
+   "x": 6,
+   "y": 8,
+   "z": 7,
+   "name": "Wood_Redwood_Roof_Hollow",
+   "rotation": 2
+  },
+  {
+   "x": 6,
+   "y": 8,
+   "z": 9,
+   "name": "Wood_Redwood_Roof_Hollow"
+  },
+  {
+   "x": 7,
+   "y": 8,
+   "z": 7,
+   "name": "Wood_Redwood_Roof",
+   "rotation": 2
+  },
+  {
+   "x": 7,
+   "y": 8,
+   "z": 8,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 7,
+   "y": 8,
+   "z": 9,
+   "name": "Wood_Redwood_Roof"
+  },
+  {
+   "x": 8,
+   "y": 8,
+   "z": 7,
+   "name": "Wood_Redwood_Roof",
+   "rotation": 2
+  },
+  {
+   "x": 8,
+   "y": 8,
+   "z": 8,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 8,
+   "y": 8,
+   "z": 9,
+   "name": "Wood_Redwood_Roof"
+  },
+  {
+   "x": 9,
+   "y": 8,
+   "z": 7,
+   "name": "Wood_Redwood_Roof",
+   "rotation": 2
+  },
+  {
+   "x": 9,
+   "y": 8,
+   "z": 8,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 9,
+   "y": 8,
+   "z": 9,
+   "name": "Wood_Redwood_Roof"
+  },
+  {
+   "x": 10,
+   "y": 8,
+   "z": 7,
+   "name": "Wood_Redwood_Roof",
+   "rotation": 2
+  },
+  {
+   "x": 10,
+   "y": 8,
+   "z": 8,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 10,
+   "y": 8,
+   "z": 9,
+   "name": "Wood_Redwood_Roof"
+  },
+  {
+   "x": 11,
+   "y": 8,
+   "z": 7,
+   "name": "Wood_Redwood_Roof",
+   "rotation": 2
+  },
+  {
+   "x": 11,
+   "y": 8,
+   "z": 8,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 11,
+   "y": 8,
+   "z": 9,
+   "name": "Wood_Redwood_Roof"
+  },
+  {
+   "x": 12,
+   "y": 8,
+   "z": 7,
+   "name": "Wood_Redwood_Roof",
+   "rotation": 2
+  },
+  {
+   "x": 12,
+   "y": 8,
+   "z": 8,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 12,
+   "y": 8,
+   "z": 9,
+   "name": "Wood_Redwood_Roof"
+  },
+  {
+   "x": 13,
+   "y": 8,
+   "z": 7,
+   "name": "Wood_Redwood_Roof",
+   "rotation": 2
+  },
+  {
+   "x": 13,
+   "y": 8,
+   "z": 8,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 13,
+   "y": 8,
+   "z": 9,
+   "name": "Wood_Redwood_Roof"
+  },
+  {
+   "x": 14,
+   "y": 8,
+   "z": 7,
+   "name": "Wood_Redwood_Roof",
+   "rotation": 2
+  },
+  {
+   "x": 14,
+   "y": 8,
+   "z": 8,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 14,
+   "y": 8,
+   "z": 9,
+   "name": "Wood_Redwood_Roof"
+  },
+  {
+   "x": 15,
+   "y": 8,
+   "z": 7,
+   "name": "Wood_Redwood_Roof",
+   "rotation": 2
+  },
+  {
+   "x": 15,
+   "y": 8,
+   "z": 8,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 15,
+   "y": 8,
+   "z": 9,
+   "name": "Wood_Redwood_Roof"
+  },
+  {
+   "x": 16,
+   "y": 8,
+   "z": 7,
+   "name": "Wood_Redwood_Roof",
+   "rotation": 2
+  },
+  {
+   "x": 16,
+   "y": 8,
+   "z": 8,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 16,
+   "y": 8,
+   "z": 9,
+   "name": "Wood_Redwood_Roof"
+  },
+  {
+   "x": 16,
+   "y": 8,
+   "z": 10,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 17,
+   "y": 8,
+   "z": 7,
+   "name": "Wood_Redwood_Roof",
+   "rotation": 2
+  },
+  {
+   "x": 17,
+   "y": 8,
+   "z": 8,
+   "name": "Wood_Darkwood_Decorative"
+  },
+  {
+   "x": 17,
+   "y": 8,
+   "z": 9,
+   "name": "Wood_Redwood_Roof"
+  },
+  {
+   "x": 18,
+   "y": 8,
+   "z": 7,
+   "name": "Wood_Redwood_Roof_Hollow",
+   "rotation": 2
+  },
+  {
+   "x": 18,
+   "y": 8,
+   "z": 9,
+   "name": "Wood_Redwood_Roof_Hollow"
+  },
+  {
+   "x": 23,
+   "y": 8,
+   "z": 6,
+   "name": "Wood_Softwood_Planks"
+  },
+  {
+   "x": 23,
+   "y": 8,
+   "z": 7,
+   "name": "Wood_Softwood_Planks"
+  },
+  {
+   "x": 23,
+   "y": 8,
+   "z": 8,
+   "name": "Wood_Softwood_Planks"
+  },
+  {
+   "x": 23,
+   "y": 8,
+   "z": 9,
+   "name": "Wood_Softwood_Planks"
+  },
+  {
+   "x": 24,
+   "y": 8,
+   "z": 6,
+   "name": "Wood_Softwood_Planks"
+  },
+  {
+   "x": 24,
+   "y": 8,
+   "z": 7,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 24,
+   "y": 8,
+   "z": 8,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 24,
+   "y": 8,
+   "z": 9,
+   "name": "Wood_Softwood_Planks"
+  },
+  {
+   "x": 25,
+   "y": 8,
+   "z": 6,
+   "name": "Wood_Softwood_Planks"
+  },
+  {
+   "x": 25,
+   "y": 8,
+   "z": 7,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 25,
+   "y": 8,
+   "z": 8,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 25,
+   "y": 8,
+   "z": 9,
+   "name": "Wood_Softwood_Planks"
+  },
+  {
+   "x": 26,
+   "y": 8,
+   "z": 6,
+   "name": "Wood_Softwood_Planks"
+  },
+  {
+   "x": 26,
+   "y": 8,
+   "z": 7,
+   "name": "Wood_Softwood_Planks"
+  },
+  {
+   "x": 26,
+   "y": 8,
+   "z": 8,
+   "name": "Wood_Softwood_Planks"
+  },
+  {
+   "x": 26,
+   "y": 8,
+   "z": 9,
+   "name": "Wood_Softwood_Planks"
+  },
+  {
+   "x": 6,
+   "y": 9,
+   "z": 8,
+   "name": "Wood_Redwood_Roof_Flat"
+  },
+  {
+   "x": 7,
+   "y": 9,
+   "z": 8,
+   "name": "Wood_Redwood_Roof_Flat"
+  },
+  {
+   "x": 8,
+   "y": 9,
+   "z": 8,
+   "name": "Wood_Redwood_Roof_Flat"
+  },
+  {
+   "x": 9,
+   "y": 9,
+   "z": 8,
+   "name": "Wood_Redwood_Roof_Flat"
+  },
+  {
+   "x": 10,
+   "y": 9,
+   "z": 8,
+   "name": "Wood_Redwood_Roof_Flat"
+  },
+  {
+   "x": 11,
+   "y": 9,
+   "z": 8,
+   "name": "Wood_Redwood_Roof_Flat"
+  },
+  {
+   "x": 12,
+   "y": 9,
+   "z": 8,
+   "name": "Wood_Redwood_Roof_Flat"
+  },
+  {
+   "x": 13,
+   "y": 9,
+   "z": 8,
+   "name": "Wood_Redwood_Roof_Flat"
+  },
+  {
+   "x": 14,
+   "y": 9,
+   "z": 8,
+   "name": "Wood_Redwood_Roof_Flat"
+  },
+  {
+   "x": 15,
+   "y": 9,
+   "z": 8,
+   "name": "Wood_Redwood_Roof_Flat"
+  },
+  {
+   "x": 16,
+   "y": 9,
+   "z": 8,
+   "name": "Wood_Redwood_Roof_Flat"
+  },
+  {
+   "x": 16,
+   "y": 9,
+   "z": 10,
+   "name": "Rock_Stone_Brick"
+  },
+  {
+   "x": 17,
+   "y": 9,
+   "z": 8,
+   "name": "Wood_Redwood_Roof_Flat"
+  },
+  {
+   "x": 18,
+   "y": 9,
+   "z": 8,
+   "name": "Wood_Redwood_Roof_Flat"
+  },
+  {
+   "x": 22,
+   "y": 9,
+   "z": 5,
+   "name": "*Wood_Redwood_Roof_Hollow_State_Definitions_Corner_Left",
+   "rotation": 2
+  },
+  {
+   "x": 22,
+   "y": 9,
+   "z": 6,
+   "name": "Wood_Redwood_Roof_Hollow",
+   "rotation": 3
+  },
+  {
+   "x": 22,
+   "y": 9,
+   "z": 7,
+   "name": "Wood_Redwood_Roof_Hollow",
+   "rotation": 3
+  },
+  {
+   "x": 22,
+   "y": 9,
+   "z": 8,
+   "name": "Wood_Redwood_Roof_Hollow",
+   "rotation": 3
+  },
+  {
+   "x": 22,
+   "y": 9,
+   "z": 9,
+   "name": "Wood_Redwood_Roof_Hollow",
+   "rotation": 3
+  },
+  {
+   "x": 22,
+   "y": 9,
+   "z": 10,
+   "name": "*Wood_Redwood_Roof_Hollow_State_Definitions_Corner_Right"
+  },
+  {
+   "x": 23,
+   "y": 9,
+   "z": 5,
+   "name": "Wood_Redwood_Roof_Hollow",
+   "rotation": 2
+  },
+  {
+   "x": 23,
+   "y": 9,
+   "z": 6,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 23,
+   "y": 9,
+   "z": 7,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 23,
+   "y": 9,
+   "z": 8,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 23,
+   "y": 9,
+   "z": 9,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 23,
+   "y": 9,
+   "z": 10,
+   "name": "Wood_Redwood_Roof_Hollow"
+  },
+  {
+   "x": 24,
+   "y": 9,
+   "z": 5,
+   "name": "Wood_Redwood_Roof_Hollow",
+   "rotation": 2
+  },
+  {
+   "x": 24,
+   "y": 9,
+   "z": 6,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 24,
+   "y": 9,
+   "z": 7,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 24,
+   "y": 9,
+   "z": 8,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 24,
+   "y": 9,
+   "z": 9,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 24,
+   "y": 9,
+   "z": 10,
+   "name": "Wood_Redwood_Roof_Hollow"
+  },
+  {
+   "x": 25,
+   "y": 9,
+   "z": 5,
+   "name": "Wood_Redwood_Roof_Hollow",
+   "rotation": 2
+  },
+  {
+   "x": 25,
+   "y": 9,
+   "z": 6,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 25,
+   "y": 9,
+   "z": 7,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 25,
+   "y": 9,
+   "z": 8,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 25,
+   "y": 9,
+   "z": 9,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 25,
+   "y": 9,
+   "z": 10,
+   "name": "Wood_Redwood_Roof_Hollow"
+  },
+  {
+   "x": 26,
+   "y": 9,
+   "z": 5,
+   "name": "Wood_Redwood_Roof_Hollow",
+   "rotation": 2
+  },
+  {
+   "x": 26,
+   "y": 9,
+   "z": 6,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 26,
+   "y": 9,
+   "z": 7,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 26,
+   "y": 9,
+   "z": 8,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 26,
+   "y": 9,
+   "z": 9,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 26,
+   "y": 9,
+   "z": 10,
+   "name": "Wood_Redwood_Roof_Hollow"
+  },
+  {
+   "x": 27,
+   "y": 9,
+   "z": 5,
+   "name": "*Wood_Redwood_Roof_Hollow_State_Definitions_Corner_Right",
+   "rotation": 2
+  },
+  {
+   "x": 27,
+   "y": 9,
+   "z": 6,
+   "name": "Wood_Redwood_Roof_Hollow",
+   "rotation": 1
+  },
+  {
+   "x": 27,
+   "y": 9,
+   "z": 7,
+   "name": "Wood_Redwood_Roof_Hollow",
+   "rotation": 1
+  },
+  {
+   "x": 27,
+   "y": 9,
+   "z": 8,
+   "name": "Wood_Redwood_Roof_Hollow",
+   "rotation": 1
+  },
+  {
+   "x": 27,
+   "y": 9,
+   "z": 9,
+   "name": "Wood_Redwood_Roof_Hollow",
+   "rotation": 1
+  },
+  {
+   "x": 27,
+   "y": 9,
+   "z": 10,
+   "name": "*Wood_Redwood_Roof_Hollow_State_Definitions_Corner_Left"
+  },
+  {
+   "x": 16,
+   "y": 10,
+   "z": 10,
+   "name": "Rock_Stone_Brick_Decorative"
+  },
+  {
+   "x": 23,
+   "y": 10,
+   "z": 6,
+   "name": "*Wood_Redwood_Roof_State_Definitions_Corner_Left",
+   "rotation": 2
+  },
+  {
+   "x": 23,
+   "y": 10,
+   "z": 7,
+   "name": "Wood_Redwood_Roof",
+   "rotation": 3
+  },
+  {
+   "x": 23,
+   "y": 10,
+   "z": 8,
+   "name": "Wood_Redwood_Roof",
+   "rotation": 3
+  },
+  {
+   "x": 23,
+   "y": 10,
+   "z": 9,
+   "name": "*Wood_Redwood_Roof_State_Definitions_Corner_Right"
+  },
+  {
+   "x": 24,
+   "y": 10,
+   "z": 6,
+   "name": "Wood_Redwood_Roof",
+   "rotation": 2
+  },
+  {
+   "x": 24,
+   "y": 10,
+   "z": 7,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 24,
+   "y": 10,
+   "z": 8,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 24,
+   "y": 10,
+   "z": 9,
+   "name": "Wood_Redwood_Roof"
+  },
+  {
+   "x": 25,
+   "y": 10,
+   "z": 6,
+   "name": "Wood_Redwood_Roof",
+   "rotation": 2
+  },
+  {
+   "x": 25,
+   "y": 10,
+   "z": 7,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 25,
+   "y": 10,
+   "z": 8,
+   "name": "Wood_Darkwood_Planks"
+  },
+  {
+   "x": 25,
+   "y": 10,
+   "z": 9,
+   "name": "Wood_Redwood_Roof"
+  },
+  {
+   "x": 26,
+   "y": 10,
+   "z": 6,
+   "name": "*Wood_Redwood_Roof_State_Definitions_Corner_Right",
+   "rotation": 2
+  },
+  {
+   "x": 26,
+   "y": 10,
+   "z": 7,
+   "name": "Wood_Redwood_Roof",
+   "rotation": 1
+  },
+  {
+   "x": 26,
+   "y": 10,
+   "z": 8,
+   "name": "Wood_Redwood_Roof",
+   "rotation": 1
+  },
+  {
+   "x": 26,
+   "y": 10,
+   "z": 9,
+   "name": "*Wood_Redwood_Roof_State_Definitions_Corner_Left"
+  },
+  {
+   "x": 16,
+   "y": 11,
+   "z": 10,
+   "name": "Metal_Iron_Pipe_Chimney"
+  },
+  {
+   "x": 24,
+   "y": 11,
+   "z": 7,
+   "name": "Wood_Redwood_Roof_Flat"
+  },
+  {
+   "x": 24,
+   "y": 11,
+   "z": 8,
+   "name": "Wood_Redwood_Roof_Flat"
+  },
+  {
+   "x": 25,
+   "y": 11,
+   "z": 7,
+   "name": "Wood_Redwood_Roof_Flat"
+  },
+  {
+   "x": 25,
+   "y": 11,
+   "z": 8,
+   "name": "Wood_Redwood_Roof_Flat"
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Movement/Glider/Glider_Motion_Loop_01.ogg"
+      ],
+      "Volume": -1,
+      "Looping": true,
+      "RandomSettings": {
+        "MaxStartOffset": 5
+      },
+      "FadeIn": 0.9
+    }
+  ],
+  "Parent": "SFX_Attn_Loud",
+  "AudioCategory": "AudioCat_Ambient",
+  "PreventSoundInterruption": true,
+  "MaxInstance": 2,
+  "Volume": 0,
+  "StartAttenuationDistance": 45,
+  "MaxDistance": 110
+}

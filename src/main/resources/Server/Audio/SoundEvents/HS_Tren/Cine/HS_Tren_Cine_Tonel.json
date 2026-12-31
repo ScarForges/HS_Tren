@@ -1,0 +1,50 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/Ability_Wind_Strike_Slash_01_Baja3.ogg",
+        "Sounds/HS_Tren/Cine/Ability_Wind_Strike_Slash_02_Baja3.ogg",
+        "Sounds/HS_Tren/Cine/Ability_Wind_Strike_Slash_03_Baja3.ogg",
+        "Sounds/HS_Tren/Cine/Ability_Wind_Strike_Slash_04_Baja3.ogg",
+        "Sounds/HS_Tren/Cine/Ability_Wind_Strike_Slash_05_Baja3.ogg",
+        "Sounds/HS_Tren/Cine/Ability_Wind_Strike_Slash_06_Baja3.ogg"
+      ],
+      "Volume": 3,
+      "RandomSettings": {
+        "MinPitch": -1.0,
+        "MaxPitch": 1.0
+      },
+      "RoundRobinHistorySize": 1
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/NPC_Feastmaster_Whoosh_Slam_01_Baja3.ogg"
+      ],
+      "Volume": 0,
+      "RandomSettings": {
+        "MinPitch": -1.0,
+        "MaxPitch": 1.0
+      }
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/Z3_Emit_Tree_Creak_Stereo_01_Sube2.ogg",
+        "Sounds/HS_Tren/Cine/Z3_Emit_Tree_Creak_Stereo_02_Sube2.ogg",
+        "Sounds/HS_Tren/Cine/Z3_Emit_Tree_Creak_Stereo_03_Sube2.ogg",
+        "Sounds/HS_Tren/Cine/Z3_Emit_Tree_Creak_Stereo_04_Sube2.ogg",
+        "Sounds/HS_Tren/Cine/Z3_Emit_Tree_Creak_Stereo_05_Sube2.ogg"
+      ],
+      "Volume": -3,
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1
+      },
+      "RoundRobinHistorySize": 1,
+      "StartDelay": 0.1
+    }
+  ],
+  "AudioCategory": "AudioCat_SFX",
+  "PreventSoundInterruption": true,
+  "MaxInstance": 2,
+  "Volume": -2
+}

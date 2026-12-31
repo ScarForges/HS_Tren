@@ -1,0 +1,59 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/Wood_Hit_01_Baja5.ogg",
+        "Sounds/HS_Tren/Cine/Wood_Hit_02_Baja5.ogg",
+        "Sounds/HS_Tren/Cine/Wood_Hit_03_Baja5.ogg",
+        "Sounds/HS_Tren/Cine/Wood_Hit_04_Baja5.ogg",
+        "Sounds/HS_Tren/Cine/Wood_Hit_05_Baja5.ogg"
+      ],
+      "Volume": 2,
+      "RandomSettings": {
+        "MinPitch": -1.0,
+        "MaxPitch": 1.0
+      },
+      "RoundRobinHistorySize": 1
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/Wood_Break_01_Baja3.ogg"
+      ],
+      "Volume": -6,
+      "RandomSettings": {
+        "MinPitch": -1.0,
+        "MaxPitch": 1.0
+      }
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/Block_Hit_Weight_Baja3.ogg"
+      ],
+      "Volume": 10,
+      "RandomSettings": {
+        "MinPitch": -1.0,
+        "MaxPitch": 1.0
+      }
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/Debris_Dull_Metal_A_01_Baja3.ogg",
+        "Sounds/HS_Tren/Cine/Debris_Dull_Metal_A_02_Baja3.ogg",
+        "Sounds/HS_Tren/Cine/Debris_Dull_Metal_A_03_Baja3.ogg",
+        "Sounds/HS_Tren/Cine/Debris_Dull_Metal_A_04_Baja3.ogg"
+      ],
+      "Volume": -4,
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1
+      },
+      "RoundRobinHistorySize": 1,
+      "StartDelay": 0.06
+    }
+  ],
+  "Parent": "SFX_Attn_VeryLoud",
+  "AudioCategory": "AudioCat_SFX",
+  "PreventSoundInterruption": true,
+  "MaxInstance": 3,
+  "Volume": -5
+}

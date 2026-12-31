@@ -1,0 +1,19 @@
+{
+ "Model": "Items/HS_Tren/Adornos/F4_3.blockymodel",
+ "Texture": "Items/HS_Tren/Adornos/Vanilla.png",
+ "EyeHeight": 0,
+ "HitBox": {
+  "Min": {
+   "X": -8.94,
+   "Y": -3.0,
+   "Z": -5.44
+  },
+  "Max": {
+   "X": 8.23,
+   "Y": 6.0,
+   "Z": 5.44
+  }
+ },
+ "MinScale": 0.05,
+ "MaxScale": 12
+}

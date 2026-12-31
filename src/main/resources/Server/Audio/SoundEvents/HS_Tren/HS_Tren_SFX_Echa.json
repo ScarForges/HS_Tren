@@ -1,0 +1,24 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/HS_Tren/Tren/Echa_01.ogg",
+        "Sounds/HS_Tren/Tren/Echa_02.ogg",
+        "Sounds/HS_Tren/Tren/Echa_03.ogg",
+        "Sounds/HS_Tren/Tren/Echa_04.ogg"
+      ],
+      "Volume": 0,
+      "RandomSettings": {
+        "MinPitch": -1.5,
+        "MaxPitch": 1.5,
+        "MinVolume": -2.0
+      },
+      "RoundRobinHistorySize": 2
+    }
+  ],
+  "Parent": "SFX_Attn_Moderate",
+  "AudioCategory": "AudioCat_SFX",
+  "PreventSoundInterruption": true,
+  "MaxInstance": 5,
+  "Volume": -2
+}

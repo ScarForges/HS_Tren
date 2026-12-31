@@ -1,0 +1,43 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/Ability_Charged_Shot_Launch_Stereo_01_Baja3.ogg",
+        "Sounds/HS_Tren/Cine/Ability_Charged_Shot_Launch_Stereo_02_Baja3.ogg",
+        "Sounds/HS_Tren/Cine/Ability_Charged_Shot_Launch_Stereo_03_Baja3.ogg",
+        "Sounds/HS_Tren/Cine/Ability_Charged_Shot_Launch_Stereo_04_Baja3.ogg",
+        "Sounds/HS_Tren/Cine/Ability_Charged_Shot_Launch_Stereo_05_Baja3.ogg"
+      ],
+      "Volume": 1,
+      "RandomSettings": {
+        "MinPitch": -1.0,
+        "MaxPitch": 1.0
+      },
+      "RoundRobinHistorySize": 1
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/Tool_Goblin_Rocket_Boots_Stereo_01_Baja2.ogg",
+        "Sounds/HS_Tren/Cine/Tool_Goblin_Rocket_Boots_Stereo_02_Baja2.ogg",
+        "Sounds/HS_Tren/Cine/Tool_Goblin_Rocket_Boots_Stereo_03_Baja2.ogg",
+        "Sounds/HS_Tren/Cine/Tool_Goblin_Rocket_Boots_Stereo_04_Baja2.ogg"
+      ],
+      "Volume": 1,
+      "RandomSettings": {
+        "MinPitch": -1.0,
+        "MaxPitch": 1.0
+      },
+      "RoundRobinHistorySize": 1
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/Ability_Charged_Shot_Charge_Stereo_01_Sube5.ogg"
+      ],
+      "Volume": -8
+    }
+  ],
+  "AudioCategory": "AudioCat_SFX",
+  "PreventSoundInterruption": true,
+  "MaxInstance": 1,
+  "Volume": -3
+}

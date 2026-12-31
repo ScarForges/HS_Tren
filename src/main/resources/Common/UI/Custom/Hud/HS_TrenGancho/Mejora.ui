@@ -1,0 +1,25 @@
+@MejTit = LabelStyle(FontSize: 13, TextColor: #F2D48A, RenderBold: true, RenderUppercase: true, LetterSpacing: 1, VerticalAlignment: Center);
+@MejNomE = LabelStyle(FontSize: 13, TextColor: #EEF2F8, VerticalAlignment: Center);
+@MejCtaE = LabelStyle(FontSize: 13, TextColor: #EEF2F8, RenderBold: true, HorizontalAlignment: End, VerticalAlignment: Center);
+
+Group #MejRaiz {
+  Anchor: (Left: 0, Right: 0, Top: 0, Bottom: 0);
+  Group #MejPanel {
+    Anchor: (Right: 16, Top: 150, Width: 300, Height: 136);
+    Background: #0B1019(0.81);
+    Group { Anchor: (Right: 0, Top: 0, Bottom: 0, Width: 3); Background: #F2D48A; }
+    Label #MejTitulo { Anchor: (Left: 12, Top: 8, Width: 276, Height: 18); Text: ""; Style: @MejTit; }
+    Label #MejNom0 { Anchor: (Left: 12, Top: 32, Width: 180, Height: 22); Text: ""; Style: @MejNomE; }
+    Label #MejCta0 { Anchor: (Right: 34, Top: 32, Width: 80, Height: 22); Text: ""; Style: @MejCtaE; }
+    Group #MejOk0 { Anchor: (Right: 14, Top: 38, Width: 10, Height: 10); Background: #7FE08A; Visible: false; }
+    Label #MejNom1 { Anchor: (Left: 12, Top: 56, Width: 180, Height: 22); Text: ""; Style: @MejNomE; }
+    Label #MejCta1 { Anchor: (Right: 34, Top: 56, Width: 80, Height: 22); Text: ""; Style: @MejCtaE; }
+    Group #MejOk1 { Anchor: (Right: 14, Top: 62, Width: 10, Height: 10); Background: #7FE08A; Visible: false; }
+    Label #MejNom2 { Anchor: (Left: 12, Top: 80, Width: 180, Height: 22); Text: ""; Style: @MejNomE; }
+    Label #MejCta2 { Anchor: (Right: 34, Top: 80, Width: 80, Height: 22); Text: ""; Style: @MejCtaE; }
+    Group #MejOk2 { Anchor: (Right: 14, Top: 86, Width: 10, Height: 10); Background: #7FE08A; Visible: false; }
+    Label #MejNom3 { Anchor: (Left: 12, Top: 104, Width: 180, Height: 22); Text: ""; Style: @MejNomE; }
+    Label #MejCta3 { Anchor: (Right: 34, Top: 104, Width: 80, Height: 22); Text: ""; Style: @MejCtaE; }
+    Group #MejOk3 { Anchor: (Right: 14, Top: 110, Width: 10, Height: 10); Background: #7FE08A; Visible: false; }
+  }
+}

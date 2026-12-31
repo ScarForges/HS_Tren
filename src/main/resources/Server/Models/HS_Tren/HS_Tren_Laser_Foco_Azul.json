@@ -1,0 +1,23 @@
+{
+ "Model": "VFX/HS_Tren/Laser/Foco_Azul.blockymodel",
+ "Texture": "VFX/HS_Tren/Laser/Laser.png",
+ "EyeHeight": 0,
+ "HitBox": {
+  "Min": {
+   "X": -1,
+   "Y": -1,
+   "Z": -1
+  },
+  "Max": {
+   "X": 1,
+   "Y": 1,
+   "Z": 1
+  }
+ },
+ "MinScale": 0.05,
+ "MaxScale": 64,
+ "Light": {
+  "Color": "#4cf"
+ },
+ "Particles": []
+}

@@ -1,0 +1,83 @@
+{
+ "RenderMode": "BlendAdd",
+ "ParticleRotationInfluence": "Billboard",
+ "LinearFiltering": true,
+ "LightInfluence": 0,
+ "MaxConcurrentParticles": 4,
+ "ParticleLifeSpan": {
+  "Min": 0.18,
+  "Max": 0.26
+ },
+ "SpawnRate": {
+  "Min": 12,
+  "Max": 14
+ },
+ "TrailSpawnerPositionMultiplier": 0,
+ "TrailSpawnerRotationMultiplier": 0,
+ "Particle": {
+  "Texture": "Particles/Textures/Basic/Glow.png",
+  "FrameSize": {
+   "Width": 32,
+   "Height": 32
+  },
+  "ScaleRatioConstraint": "OneToOne",
+  "SoftParticles": "Enable",
+  "Animation": {
+   "0": {
+    "Color": "#c98bff",
+    "Opacity": 0,
+    "Scale": {
+     "X": {
+      "Min": 0.7,
+      "Max": 0.7
+     },
+     "Y": {
+      "Min": 0.7,
+      "Max": 0.7
+     }
+    }
+   },
+   "30": {
+    "Color": "#c98bff",
+    "Opacity": 1,
+    "Scale": {
+     "X": {
+      "Min": 1,
+      "Max": 1
+     },
+     "Y": {
+      "Min": 1,
+      "Max": 1
+     }
+    }
+   },
+   "100": {
+    "Color": "#6a3be0",
+    "Opacity": 0,
+    "Scale": {
+     "X": {
+      "Min": 1.15,
+      "Max": 1.15
+     },
+     "Y": {
+      "Min": 1.15,
+      "Max": 1.15
+     }
+    }
+   }
+  },
+  "InitialAnimationFrame": {
+   "Opacity": 0.4,
+   "Scale": {
+    "X": {
+     "Min": 4.5,
+     "Max": 5.5
+    },
+    "Y": {
+     "Min": 4.5,
+     "Max": 5.5
+    }
+   }
+  }
+ }
+}

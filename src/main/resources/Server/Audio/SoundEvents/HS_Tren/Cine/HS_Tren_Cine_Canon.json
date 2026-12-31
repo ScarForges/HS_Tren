@@ -1,0 +1,49 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/Ability_Charged_Shot_Launch_01_Corte_Sube4.ogg",
+        "Sounds/HS_Tren/Cine/Ability_Charged_Shot_Launch_02_Corte_Sube4.ogg",
+        "Sounds/HS_Tren/Cine/Ability_Charged_Shot_Launch_03_Corte_Sube4.ogg",
+        "Sounds/HS_Tren/Cine/Ability_Charged_Shot_Launch_04_Corte_Sube4.ogg",
+        "Sounds/HS_Tren/Cine/Ability_Charged_Shot_Launch_05_Corte_Sube4.ogg"
+      ],
+      "Volume": -4,
+      "RandomSettings": {
+        "MinPitch": -1.5,
+        "MaxPitch": 1.5
+      },
+      "RoundRobinHistorySize": 1
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/Weapon_Goblin_Cannon_Fire_01_Corte.ogg",
+        "Sounds/HS_Tren/Cine/Weapon_Goblin_Cannon_Fire_02_Corte.ogg",
+        "Sounds/HS_Tren/Cine/Weapon_Goblin_Cannon_Fire_03_Corte.ogg"
+      ],
+      "Volume": -9,
+      "RandomSettings": {
+        "MinPitch": -1.5,
+        "MaxPitch": 1.5
+      },
+      "RoundRobinHistorySize": 1
+    },
+    {
+      "Files": [
+        "Sounds/Blocks/Generic/Block_Hit_Weight.ogg"
+      ],
+      "Volume": -2,
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1
+      }
+    }
+  ],
+  "Parent": "SFX_Attn_VeryLoud",
+  "AudioCategory": "AudioCat_SFX",
+  "PreventSoundInterruption": false,
+  "MaxInstance": 4,
+  "Volume": -4,
+  "StartAttenuationDistance": 60,
+  "MaxDistance": 160
+}

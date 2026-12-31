@@ -1,0 +1,25 @@
+{
+ "SwitchTo": "PostColor",
+ "NoiseScale": {
+  "X": 1,
+  "Y": 100
+ },
+ "EffectDirection": "None",
+ "UseBloomOnHighlight": false,
+ "HighlightThickness": 0.35,
+ "HighlightColor": "#ffc300",
+ "LoopOption": "LoopMirror",
+ "PostColorOpacity": 0,
+ "CurveType": "QuartInOut",
+ "AnimationRange": {
+  "Y": 0.4,
+  "X": 0.37
+ },
+ "PostColor": "#c1bca1",
+ "NoiseScrollSpeed": {
+  "X": 0,
+  "Y": 0.4
+ },
+ "AnimationDuration": 0.5,
+ "UseProgessiveHighlight": false
+}

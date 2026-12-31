@@ -1,0 +1,48 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/HS_Tren/Tren/Martillo_01.ogg",
+        "Sounds/HS_Tren/Tren/Martillo_02.ogg",
+        "Sounds/HS_Tren/Tren/Martillo_03.ogg",
+        "Sounds/HS_Tren/Tren/Martillo_04.ogg"
+      ],
+      "Volume": -1,
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1
+      },
+      "RoundRobinHistorySize": 1
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Tren/Silbato_Corto_01.ogg",
+        "Sounds/HS_Tren/Tren/Silbato_Corto_02.ogg"
+      ],
+      "Volume": -3,
+      "RandomSettings": {
+        "MinPitch": -0.3,
+        "MaxPitch": 0.3
+      },
+      "StartDelay": 0.09
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Tren/Vapor_Largo_01.ogg",
+        "Sounds/HS_Tren/Tren/Vapor_Largo_02.ogg",
+        "Sounds/HS_Tren/Tren/Vapor_Largo_03.ogg"
+      ],
+      "Volume": -5,
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1
+      },
+      "RoundRobinHistorySize": 1,
+      "StartDelay": 0.06
+    }
+  ],
+  "AudioCategory": "AudioCat_SFX",
+  "PreventSoundInterruption": true,
+  "MaxInstance": 2,
+  "Volume": -2
+}

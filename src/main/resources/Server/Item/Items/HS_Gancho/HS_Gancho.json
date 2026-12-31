@@ -1,0 +1,86 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Tool_Hookshot.name",
+    "Description": "server.items.Tool_Hookshot.description"
+  },
+  "Model": "Items/Tools/Hookshot/Scrap.blockymodel",
+  "Texture": "Items/Tools/Hookshot/Scrap_Texture.png",
+  "Icon": "Icons/ItemsGenerated/Tool_Hookshot.png",
+  "DroppedItemAnimation": "Items/Animations/Dropped/Dropped_Diagonal_Left.blockyanim",
+  "PlayerAnimationsId": "Hookshot",
+  "Reticle": "DefaultMelee",
+  "Quality": "Rare",
+  "MaxStack": 1,
+  "ItemLevel": 1,
+  "Categories": [
+    "Items.Weapons"
+  ],
+  "IconProperties": {
+    "Scale": 0.4,
+    "Rotation": [
+      333,
+      64,
+      0
+    ],
+    "Translation": [
+      -18,
+      -24
+    ]
+  },
+  "Interactions": {
+    "Primary": {
+      "RequireNewClick": true,
+      "Cooldown": {
+        "Cooldown": 0.15
+      },
+      "Interactions": [
+        {
+          "Type": "Parallel",
+          "Interactions": [
+            {
+              "Interactions": [
+                {
+                  "Type": "Simple",
+                  "Effects": {
+                    "ItemAnimationId": "Shoot",
+                    "ClearAnimationOnFinish": false
+                  }
+                }
+              ]
+            },
+            {
+              "Interactions": [
+                {
+                  "Type": "HS_Gancho_Disparar"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "InteractionVars": {},
+  "Tags": {
+    "Type": [
+      "Tool"
+    ],
+    "Family": [
+      "Hookshot"
+    ]
+  },
+  "ItemSoundSetId": "ISS_Weapons_Wood",
+  "ItemAppearanceConditions": {
+    "HS_Gancho_Fuera": [
+      {
+        "Condition": [
+          0.5,
+          2
+        ],
+        "ConditionValueType": "Absolute",
+        "Model": "Items/HS_Gancho/Scrap_SinPunta.blockymodel",
+        "Texture": "Items/Tools/Hookshot/Scrap_Texture.png"
+      }
+    ]
+  }
+}

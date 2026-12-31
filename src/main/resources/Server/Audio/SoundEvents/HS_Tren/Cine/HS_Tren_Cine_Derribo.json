@@ -1,0 +1,73 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/NPC/Intelligent/Goblins/Gobliterator/NPC_Goblin_Gobliterator_Rocket_Barrage_Explosion_01.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Gobliterator/NPC_Goblin_Gobliterator_Rocket_Barrage_Explosion_02.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Gobliterator/NPC_Goblin_Gobliterator_Rocket_Barrage_Explosion_03.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Gobliterator/NPC_Goblin_Gobliterator_Rocket_Barrage_Explosion_04.ogg",
+        "Sounds/NPC/Intelligent/Goblins/Gobliterator/NPC_Goblin_Gobliterator_Rocket_Barrage_Explosion_05.ogg"
+      ],
+      "Volume": -3,
+      "RandomSettings": {
+        "MinPitch": -2,
+        "MaxPitch": 2
+      },
+      "RoundRobinHistorySize": 1
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/Debris_Dull_Metal_A_01_Baja2.ogg",
+        "Sounds/HS_Tren/Cine/Debris_Dull_Metal_A_02_Baja2.ogg",
+        "Sounds/HS_Tren/Cine/Debris_Dull_Metal_A_03_Baja2.ogg",
+        "Sounds/HS_Tren/Cine/Debris_Dull_Metal_A_04_Baja2.ogg"
+      ],
+      "Volume": -2,
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1
+      },
+      "RoundRobinHistorySize": 1,
+      "StartDelay": 0.04
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Tren/Enganche_01.ogg",
+        "Sounds/HS_Tren/Tren/Enganche_02.ogg",
+        "Sounds/HS_Tren/Tren/Enganche_03.ogg",
+        "Sounds/HS_Tren/Tren/Enganche_04.ogg"
+      ],
+      "Volume": -6,
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1
+      },
+      "RoundRobinHistorySize": 1,
+      "StartDelay": 0.1
+    }
+  ],
+  "AudioCategory": "AudioCat_SFX",
+  "PreventSoundInterruption": true,
+  "MaxInstance": 3,
+  "Volume": -1,
+  "DuckingRules": [
+    {
+      "TargetCategory": "AudioCat_Music",
+      "DuckingVolumeDb": -3,
+      "AttackMs": 60,
+      "HoldMs": 250,
+      "ReleaseMs": 500,
+      "Curve": "SCurve",
+      "ReleaseCurve": "SCurve"
+    },
+    {
+      "TargetCategory": "AudioCat_Ambient",
+      "DuckingVolumeDb": -7,
+      "AttackMs": 60,
+      "HoldMs": 300,
+      "ReleaseMs": 600,
+      "Curve": "SCurve",
+      "ReleaseCurve": "SCurve"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/Abilities/Charged_Shot/Ability_Charged_Shot_Launch_Stereo_01.ogg",
+        "Sounds/Abilities/Charged_Shot/Ability_Charged_Shot_Launch_Stereo_02.ogg",
+        "Sounds/Abilities/Charged_Shot/Ability_Charged_Shot_Launch_Stereo_03.ogg",
+        "Sounds/Abilities/Charged_Shot/Ability_Charged_Shot_Launch_Stereo_04.ogg",
+        "Sounds/Abilities/Charged_Shot/Ability_Charged_Shot_Launch_Stereo_05.ogg"
+      ],
+      "Volume": 0,
+      "RandomSettings": {
+        "MinPitch": -1.0,
+        "MaxPitch": 1.0
+      },
+      "RoundRobinHistorySize": 1
+    },
+    {
+      "Files": [
+        "Sounds/Weapons/Staff/Flame/Staff_Flame_Flamethrower_Ignite_Stereo_01.ogg",
+        "Sounds/Weapons/Staff/Flame/Staff_Flame_Flamethrower_Ignite_Stereo_02.ogg",
+        "Sounds/Weapons/Staff/Flame/Staff_Flame_Flamethrower_Ignite_Stereo_03.ogg",
+        "Sounds/Weapons/Staff/Flame/Staff_Flame_Flamethrower_Ignite_Stereo_04.ogg"
+      ],
+      "Volume": 0,
+      "RandomSettings": {
+        "MinPitch": -1.0,
+        "MaxPitch": 1.0
+      },
+      "RoundRobinHistorySize": 1
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/Portal_Teleport_Stereo_01_Sube3.ogg"
+      ],
+      "Volume": -6
+    }
+  ],
+  "AudioCategory": "AudioCat_SFX",
+  "PreventSoundInterruption": true,
+  "MaxInstance": 1,
+  "Volume": -2
+}

@@ -1,0 +1,19 @@
+{
+ "Model": "Items/HS_Gancho/Grua_Brazo.blockymodel",
+ "Texture": "Items/HS_Gancho/Grua/Grua_Brazo.png",
+ "EyeHeight": 0,
+ "HitBox": {
+  "Min": {
+   "X": -0.9,
+   "Y": 0,
+   "Z": -0.9
+  },
+  "Max": {
+   "X": 0.9,
+   "Y": 3.6,
+   "Z": 0.9
+  }
+ },
+ "MinScale": 0.05,
+ "MaxScale": 2
+}

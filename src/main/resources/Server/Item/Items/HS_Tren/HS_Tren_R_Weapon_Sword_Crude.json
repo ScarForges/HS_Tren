@@ -1,0 +1,43 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Weapon_Sword_Crude.name",
+    "Description": "server.items.Weapon_Sword_Crude.description"
+  },
+  "Variant": true,
+  "Parent": "Weapon_Sword_Crude",
+  "Recipe": {
+    "Input": [
+      {
+        "ItemId": "Rubble_Stone",
+        "Quantity": 3
+      },
+      {
+        "ItemId": "Ingredient_Stick",
+        "Quantity": 2
+      },
+      {
+        "ItemId": "Ingredient_Fibre",
+        "Quantity": 2
+      }
+    ],
+    "Output": [
+      {
+        "ItemId": "Weapon_Sword_Crude",
+        "Quantity": 1
+      }
+    ],
+    "OutputQuantity": 1,
+    "BenchRequirement": [
+      {
+        "Type": "Crafting",
+        "Id": "HS_Tren_Mesa_Taller",
+        "Categories": [
+          "HS_Tren_Supervivencia"
+        ]
+      }
+    ],
+    "TimeSeconds": 1,
+    "KnowledgeRequired": false
+  },
+  "Icon": "Icons/ItemsGenerated/Weapon_Sword_Crude.png"
+}

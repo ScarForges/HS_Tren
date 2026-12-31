@@ -1,0 +1,48 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/HS_Tren/Tren/Junta_Puente_01.ogg",
+        "Sounds/HS_Tren/Tren/Junta_Puente_02.ogg",
+        "Sounds/HS_Tren/Tren/Junta_Puente_03.ogg",
+        "Sounds/HS_Tren/Tren/Junta_Puente_04.ogg"
+      ],
+      "Volume": 0,
+      "RandomSettings": {
+        "MinPitch": -1.5,
+        "MaxPitch": 1.5
+      },
+      "RoundRobinHistorySize": 1
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/Wood_Hit_01_Baja5.ogg",
+        "Sounds/HS_Tren/Cine/Wood_Hit_02_Baja5.ogg",
+        "Sounds/HS_Tren/Cine/Wood_Hit_03_Baja5.ogg",
+        "Sounds/HS_Tren/Cine/Wood_Hit_04_Baja5.ogg",
+        "Sounds/HS_Tren/Cine/Wood_Hit_05_Baja5.ogg"
+      ],
+      "Volume": -12,
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1
+      },
+      "RoundRobinHistorySize": 1
+    },
+    {
+      "Files": [
+        "Sounds/Blocks/Generic/Block_Hit_Weight.ogg"
+      ],
+      "Volume": 3,
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1
+      }
+    }
+  ],
+  "Parent": "SFX_Attn_Moderate",
+  "AudioCategory": "AudioCat_Ambient",
+  "PreventSoundInterruption": true,
+  "MaxInstance": 6,
+  "Volume": -4
+}

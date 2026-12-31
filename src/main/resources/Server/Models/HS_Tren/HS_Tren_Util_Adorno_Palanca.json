@@ -1,0 +1,19 @@
+{
+ "Model": "Items/HS_Tren/Adornos/Palanca.blockymodel",
+ "Texture": "Items/HS_Tren/Adornos/Vanilla.png",
+ "EyeHeight": 0,
+ "HitBox": {
+  "Min": {
+   "X": -1.71,
+   "Y": -0.35,
+   "Z": -0.5
+  },
+  "Max": {
+   "X": 1.77,
+   "Y": 0.69,
+   "Z": 0.5
+  }
+ },
+ "MinScale": 0.05,
+ "MaxScale": 12
+}

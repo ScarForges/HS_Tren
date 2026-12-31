@@ -1,0 +1,18 @@
+{
+  "Model": "Items/HS_Gancho/Scrap_Centrado.blockymodel",
+  "Texture": "Items/HS_Gancho/Scrap_Texture.png",
+  "HitBox": {
+    "Min": {
+      "X": -0.4,
+      "Y": 0,
+      "Z": -0.4
+    },
+    "Max": {
+      "X": 0.4,
+      "Y": 0.4,
+      "Z": 0.4
+    }
+  },
+  "MinScale": 0.05,
+  "MaxScale": 10
+}

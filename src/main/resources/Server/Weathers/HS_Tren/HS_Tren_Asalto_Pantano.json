@@ -1,0 +1,15 @@
+{
+  "Parent": "Zone1_Swamp_Foggy",
+  "FogColors": [
+    {
+      "Hour": 0,
+      "Color": "#4a5a2a"
+    }
+  ],
+  "ColorFilters": [
+    {
+      "Hour": 0,
+      "Color": "#e0f0c8"
+    }
+  ]
+}

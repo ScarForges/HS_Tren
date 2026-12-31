@@ -1,0 +1,19 @@
+{
+ "Model": "Items/Weapons/Sword/Copper.blockymodel",
+ "Texture": "Items/Weapons/Sword/Copper_Texture.png",
+ "MinScale": 0.01,
+ "MaxScale": 10,
+ "EyeHeight": 0,
+ "HitBox": {
+  "Min": {
+   "X": -0.25,
+   "Y": 0,
+   "Z": -0.25
+  },
+  "Max": {
+   "X": 0.25,
+   "Y": 0.5,
+   "Z": 0.25
+  }
+ }
+}

@@ -1,0 +1,22 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/HS_Tren/Tren/Carbon_01.ogg",
+        "Sounds/HS_Tren/Tren/Carbon_02.ogg",
+        "Sounds/HS_Tren/Tren/Carbon_03.ogg",
+        "Sounds/HS_Tren/Tren/Carbon_04.ogg"
+      ],
+      "Volume": 0,
+      "RandomSettings": {
+        "MinPitch": -1.2,
+        "MaxPitch": 1.2
+      },
+      "RoundRobinHistorySize": 1
+    }
+  ],
+  "AudioCategory": "AudioCat_SFX",
+  "PreventSoundInterruption": true,
+  "MaxInstance": 4,
+  "Volume": 0
+}

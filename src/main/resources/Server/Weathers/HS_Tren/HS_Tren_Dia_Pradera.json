@@ -1,0 +1,156 @@
+{
+  "Parent": "Zone1_Sunny",
+  "Tags": {
+    "Zone1": [
+      "Sunny"
+    ]
+  },
+  "SkyTopColors": [
+    {
+      "Hour": 4,
+      "Color": "rgba(#3c4a86, 1.0)"
+    },
+    {
+      "Hour": 5,
+      "Color": "rgba(#5a6fb0, 1.0)"
+    },
+    {
+      "Hour": 7,
+      "Color": "rgba(#6fa8e0, 1.0)"
+    }
+  ],
+  "SkyBottomColors": [
+    {
+      "Hour": 4,
+      "Color": "rgba(#d98a78, 1.0)"
+    },
+    {
+      "Hour": 5,
+      "Color": "rgba(#ffc08f, 1.0)"
+    },
+    {
+      "Hour": 7,
+      "Color": "rgba(#ffe0bf, 1.0)"
+    }
+  ],
+  "SkySunsetColors": [
+    {
+      "Hour": 4,
+      "Color": "rgba(#d9607a, 1.0)"
+    },
+    {
+      "Hour": 5,
+      "Color": "rgba(#ff8f5e, 1.0)"
+    },
+    {
+      "Hour": 7,
+      "Color": "rgba(#ffb98a, 1.0)"
+    }
+  ],
+  "FogColors": [
+    {
+      "Hour": 4,
+      "Color": "#a98494"
+    },
+    {
+      "Hour": 5,
+      "Color": "#f2c3a2"
+    },
+    {
+      "Hour": 7,
+      "Color": "#f0dcc6"
+    }
+  ],
+  "FogDensities": [
+    {
+      "Hour": 0,
+      "Value": 0.22
+    }
+  ],
+  "FogHeightFalloffs": [
+    {
+      "Hour": 0,
+      "Value": 8.0
+    }
+  ],
+  "FogDistance": [
+    -32.0,
+    740.0
+  ],
+  "SunScales": [
+    {
+      "Hour": 0,
+      "Value": 1.7
+    }
+  ],
+  "SunColors": [
+    {
+      "Hour": 0,
+      "Color": "#ffe9c8"
+    }
+  ],
+  "SunGlowColors": [
+    {
+      "Hour": 0,
+      "Color": "rgba(#ffb46a, 1)"
+    }
+  ],
+  "SunlightColors": [
+    {
+      "Hour": 4,
+      "Color": "#b79aa8"
+    },
+    {
+      "Hour": 5,
+      "Color": "#ffd2ac"
+    },
+    {
+      "Hour": 7,
+      "Color": "#fff0d8"
+    }
+  ],
+  "SunlightDampingMultipliers": [
+    {
+      "Hour": 0,
+      "Value": 1.0
+    }
+  ],
+  "ColorFilters": [
+    {
+      "Hour": 0,
+      "Color": "#ffffff"
+    }
+  ],
+  "Clouds": [
+    {
+      "Texture": "Sky/Clouds/Light_Base.png",
+      "Colors": [
+        {
+          "Hour": 0,
+          "Color": "rgba(#ffb7a0, 0.6)"
+        }
+      ],
+      "Speeds": [
+        {
+          "Hour": 0,
+          "Value": 0.5
+        }
+      ]
+    },
+    {
+      "Texture": "Sky/Clouds/Cloud_line1.png",
+      "Colors": [
+        {
+          "Hour": 0,
+          "Color": "rgba(#ffd9c4, 0.55)"
+        }
+      ],
+      "Speeds": [
+        {
+          "Hour": 0,
+          "Value": 0.4
+        }
+      ]
+    }
+  ]
+}

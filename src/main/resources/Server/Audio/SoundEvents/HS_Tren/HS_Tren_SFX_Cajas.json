@@ -1,0 +1,52 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/HS_Tren/Tren/Lona_01.ogg",
+        "Sounds/HS_Tren/Tren/Lona_02.ogg",
+        "Sounds/HS_Tren/Tren/Lona_03.ogg"
+      ],
+      "Volume": 0,
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1,
+        "MinVolume": -2.0
+      },
+      "RoundRobinHistorySize": 2
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Tren/Cruje_01.ogg",
+        "Sounds/HS_Tren/Tren/Cruje_02.ogg",
+        "Sounds/HS_Tren/Tren/Cruje_03.ogg",
+        "Sounds/HS_Tren/Tren/Cruje_04.ogg",
+        "Sounds/HS_Tren/Tren/Cruje_05.ogg",
+        "Sounds/HS_Tren/Tren/Cruje_06.ogg"
+      ],
+      "Volume": -4,
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1,
+        "MinVolume": -2.0
+      },
+      "RoundRobinHistorySize": 2,
+      "StartDelay": 0.25
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Tren/Silbato_Lejano.ogg"
+      ],
+      "Volume": -2,
+      "RandomSettings": {
+        "MinPitch": -0.4,
+        "MaxPitch": 0.4,
+        "MinVolume": -2.0
+      },
+      "StartDelay": 0.3
+    }
+  ],
+  "AudioCategory": "AudioCat_SFX",
+  "PreventSoundInterruption": true,
+  "MaxInstance": 1,
+  "Volume": -1
+}

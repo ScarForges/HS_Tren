@@ -1,0 +1,57 @@
+plugins {
+    id 'java'
+}
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(25)
+    }
+}
+
+def findServerJar() {
+    def custom = findProperty('hytaleServerJar') ?: System.getenv('HYTALE_SERVER_JAR')
+    def home = System.getProperty('user.home')
+    def jar = 'release/package/game/latest/Server/HytaleServer.jar'
+    def options = [
+        custom,
+        "$projectDir/libs/HytaleServer.jar",
+        "$home/AppData/Roaming/Hytale/install/$jar",
+        "$home/Library/Application Support/Hytale/install/$jar",
+        "$home/.local/share/Hytale/install/$jar",
+    ].findAll().collect { file(it) }
+    def found = options.find { it.exists() }
+    if (!found) {
+        throw new GradleException('HytaleServer.jar not found. Use -PhytaleServerJar=<path> or copy it to libs/.')
+    }
+    return found
+}
+
+dependencies {
+    compileOnly files(findServerJar())
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.release = 25
+    options.compilerArgs << '-Xlint:-removal'
+}
+
+processResources {
+    inputs.property('version', project.version)
+    from 'README.md'
+    filesMatching('manifest.json') {
+        expand(version: project.version)
+    }
+    doLast {
+        fileTree(destinationDir) {
+            include '**/*.json', '**/*.blockymodel', '**/*.blockyanim', '**/*.particlesystem', '**/*.particlespawner'
+        }.each { f ->
+            f.setText(f.getText('UTF-8').replaceAll(/("(?:[^"\\]++|\\.)*+")|\s+/) { all, text -> text ?: '' }, 'UTF-8')
+        }
+    }
+}
+
+jar {
+    preserveFileTimestamps = false
+    reproducibleFileOrder = true
+}

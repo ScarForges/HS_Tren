@@ -1,0 +1,67 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/NPC/Intelligent/Goblins/Gobliterator/NPC_Goblin_Gobliterator_Intro_Impact_Stereo_01.ogg"
+      ],
+      "Volume": 0
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/NPC_Goblin_Gobliterator_Stage_3_Horn_Stereo_Sube2.ogg"
+      ],
+      "Volume": -5,
+      "StartDelay": 0.4
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/Ability_Charged_Shot_Crack_Stereo_01_Baja4.ogg",
+        "Sounds/HS_Tren/Cine/Ability_Charged_Shot_Crack_Stereo_02_Baja4.ogg",
+        "Sounds/HS_Tren/Cine/Ability_Charged_Shot_Crack_Stereo_03_Baja4.ogg",
+        "Sounds/HS_Tren/Cine/Ability_Charged_Shot_Crack_Stereo_04_Baja4.ogg"
+      ],
+      "Volume": 0,
+      "RandomSettings": {
+        "MinPitch": -1.0,
+        "MaxPitch": 1.0
+      },
+      "RoundRobinHistorySize": 1
+    },
+    {
+      "Files": [
+        "Sounds/Environments/Global/Weather/Emitters/Thunder_Stereo_05.ogg",
+        "Sounds/Environments/Global/Weather/Emitters/Thunder_Stereo_04.ogg"
+      ],
+      "Volume": -5,
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1
+      },
+      "StartDelay": 0.3
+    }
+  ],
+  "AudioCategory": "AudioCat_SFX",
+  "PreventSoundInterruption": true,
+  "MaxInstance": 1,
+  "Volume": -1,
+  "DuckingRules": [
+    {
+      "TargetCategory": "AudioCat_Music",
+      "DuckingVolumeDb": -3,
+      "AttackMs": 60,
+      "HoldMs": 250,
+      "ReleaseMs": 500,
+      "Curve": "SCurve",
+      "ReleaseCurve": "SCurve"
+    },
+    {
+      "TargetCategory": "AudioCat_Ambient",
+      "DuckingVolumeDb": -7,
+      "AttackMs": 60,
+      "HoldMs": 300,
+      "ReleaseMs": 600,
+      "Curve": "SCurve",
+      "ReleaseCurve": "SCurve"
+    }
+  ]
+}

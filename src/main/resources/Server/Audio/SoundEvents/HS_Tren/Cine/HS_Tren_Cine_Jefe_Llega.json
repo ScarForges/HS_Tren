@@ -1,0 +1,60 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/NPC/Intelligent/Goblins/Gobliterator/NPC_Goblin_Gobliterator_Stage_3_Horn_Stereo.ogg"
+      ],
+      "Volume": 0
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/NPC_Void_Dragon_Roar_CS_01_Baja3.ogg"
+      ],
+      "Volume": -7,
+      "StartDelay": 0.2
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/NPC_Goblin_Gobliterator_Intro_Impact_Stereo_01_Baja2.ogg"
+      ],
+      "Volume": 1,
+      "StartDelay": 0.85
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/Thunder_Stereo_05_Baja2.ogg",
+        "Sounds/HS_Tren/Cine/Thunder_Stereo_04_Baja2.ogg"
+      ],
+      "Volume": -4,
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1
+      },
+      "StartDelay": 0.85
+    }
+  ],
+  "AudioCategory": "AudioCat_SFX",
+  "PreventSoundInterruption": true,
+  "MaxInstance": 1,
+  "Volume": -4,
+  "DuckingRules": [
+    {
+      "TargetCategory": "AudioCat_Music",
+      "DuckingVolumeDb": -3,
+      "AttackMs": 60,
+      "HoldMs": 250,
+      "ReleaseMs": 500,
+      "Curve": "SCurve",
+      "ReleaseCurve": "SCurve"
+    },
+    {
+      "TargetCategory": "AudioCat_Ambient",
+      "DuckingVolumeDb": -7,
+      "AttackMs": 60,
+      "HoldMs": 300,
+      "ReleaseMs": 600,
+      "Curve": "SCurve",
+      "ReleaseCurve": "SCurve"
+    }
+  ]
+}

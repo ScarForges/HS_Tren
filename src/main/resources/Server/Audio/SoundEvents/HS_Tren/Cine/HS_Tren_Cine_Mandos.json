@@ -1,0 +1,59 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/Weapon_Goblin_Cannon_Charge_01_Sube3.ogg"
+      ],
+      "Volume": -2
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/Staff_Flame_Flamethrower_Ignite_Stereo_01_Baja2.ogg",
+        "Sounds/HS_Tren/Cine/Staff_Flame_Flamethrower_Ignite_Stereo_02_Baja2.ogg",
+        "Sounds/HS_Tren/Cine/Staff_Flame_Flamethrower_Ignite_Stereo_03_Baja2.ogg",
+        "Sounds/HS_Tren/Cine/Staff_Flame_Flamethrower_Ignite_Stereo_04_Baja2.ogg"
+      ],
+      "Volume": 0,
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1
+      },
+      "RoundRobinHistorySize": 1,
+      "StartDelay": 1.4
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/Ability_ChainHook_Hit_01_Baja2.ogg",
+        "Sounds/HS_Tren/Cine/Ability_ChainHook_Hit_02_Baja2.ogg",
+        "Sounds/HS_Tren/Cine/Ability_ChainHook_Hit_03_Baja2.ogg",
+        "Sounds/HS_Tren/Cine/Ability_ChainHook_Hit_04_Baja2.ogg"
+      ],
+      "Volume": 2,
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1
+      },
+      "RoundRobinHistorySize": 1,
+      "StartDelay": 2.75
+    },
+    {
+      "Files": [
+        "Sounds/Debris/Metal/Debris_Dull_Metal_A_01.ogg",
+        "Sounds/Debris/Metal/Debris_Dull_Metal_A_02.ogg",
+        "Sounds/Debris/Metal/Debris_Dull_Metal_A_03.ogg",
+        "Sounds/Debris/Metal/Debris_Dull_Metal_A_04.ogg"
+      ],
+      "Volume": -2,
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1
+      },
+      "RoundRobinHistorySize": 1,
+      "StartDelay": 2.8
+    }
+  ],
+  "AudioCategory": "AudioCat_SFX",
+  "PreventSoundInterruption": true,
+  "MaxInstance": 1,
+  "Volume": 0
+}

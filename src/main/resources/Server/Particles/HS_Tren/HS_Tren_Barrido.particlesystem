@@ -1,0 +1,25 @@
+{
+  "Spawners": [
+    {
+      "SpawnerId": "Block_Build_Generic_Dust_Spawner"
+    },
+    {
+      "SpawnerId": "Explosion_Medium_Sparks_Out"
+    },
+    {
+      "SpawnerId": "Block_Treasure_Glitter",
+      "LifeSpan": {
+        "Min": 1.0,
+        "Max": 1.0
+      },
+      "PositionOffset": {
+        "Y": 0.5
+      }
+    },
+    {
+      "SpawnerId": "Upgrade_Star_Burst",
+      "StartDelay": 0.1
+    }
+  ],
+  "CullDistance": 110
+}

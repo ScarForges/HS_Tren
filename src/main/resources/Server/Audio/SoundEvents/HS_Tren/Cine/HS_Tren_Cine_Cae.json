@@ -1,0 +1,58 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/NPC/Intelligent/Goblins/Gobliterator/NPC_Goblin_Gobliterator_Intro_Impact_01.ogg"
+      ],
+      "Volume": -2,
+      "RandomSettings": {
+        "MinPitch": -1.0,
+        "MaxPitch": 1.0
+      }
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/Debris_Dull_Metal_A_01_Baja3.ogg",
+        "Sounds/HS_Tren/Cine/Debris_Dull_Metal_A_02_Baja3.ogg",
+        "Sounds/HS_Tren/Cine/Debris_Dull_Metal_A_03_Baja3.ogg",
+        "Sounds/HS_Tren/Cine/Debris_Dull_Metal_A_04_Baja3.ogg"
+      ],
+      "Volume": 2,
+      "RandomSettings": {
+        "MinPitch": -1.0,
+        "MaxPitch": 1.0
+      },
+      "RoundRobinHistorySize": 1
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/Block_Hit_Weight_Baja6.ogg"
+      ],
+      "Volume": 4,
+      "RandomSettings": {
+        "MinPitch": -1.0,
+        "MaxPitch": 1.0
+      }
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/Ability_ChainHook_Hit_01_Baja3.ogg",
+        "Sounds/HS_Tren/Cine/Ability_ChainHook_Hit_02_Baja3.ogg",
+        "Sounds/HS_Tren/Cine/Ability_ChainHook_Hit_03_Baja3.ogg",
+        "Sounds/HS_Tren/Cine/Ability_ChainHook_Hit_04_Baja3.ogg"
+      ],
+      "Volume": -4,
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1
+      },
+      "RoundRobinHistorySize": 1,
+      "StartDelay": 0.08
+    }
+  ],
+  "Parent": "SFX_Attn_Loud",
+  "AudioCategory": "AudioCat_SFX",
+  "PreventSoundInterruption": true,
+  "MaxInstance": 6,
+  "Volume": -3
+}

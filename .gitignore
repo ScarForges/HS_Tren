@@ -1,0 +1,9 @@
+.gradle/
+build/
+libs/
+.idea/
+.vscode/
+*.iml
+desktop.ini
+Thumbs.db
+.DS_Store

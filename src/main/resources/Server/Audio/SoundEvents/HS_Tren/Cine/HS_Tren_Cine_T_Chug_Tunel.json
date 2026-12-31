@@ -1,0 +1,94 @@
+{
+  "Layers": [
+    {
+      "Files": [
+        "Sounds/HS_Tren/HS_Tren_Chug_01.ogg",
+        "Sounds/HS_Tren/HS_Tren_Chug_02.ogg",
+        "Sounds/HS_Tren/HS_Tren_Chug_03.ogg",
+        "Sounds/HS_Tren/HS_Tren_Chug_04.ogg"
+      ],
+      "Volume": 8,
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1
+      },
+      "RoundRobinHistorySize": 1
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/HS_Tren_Chug_01_Baja2.ogg",
+        "Sounds/HS_Tren/Cine/HS_Tren_Chug_02_Baja2.ogg",
+        "Sounds/HS_Tren/Cine/HS_Tren_Chug_03_Baja2.ogg",
+        "Sounds/HS_Tren/Cine/HS_Tren_Chug_04_Baja2.ogg"
+      ],
+      "Volume": 0,
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1
+      },
+      "RoundRobinHistorySize": 1,
+      "StartDelay": 0.16
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/HS_Tren_Chug_01_Baja4.ogg",
+        "Sounds/HS_Tren/Cine/HS_Tren_Chug_02_Baja4.ogg",
+        "Sounds/HS_Tren/Cine/HS_Tren_Chug_03_Baja4.ogg",
+        "Sounds/HS_Tren/Cine/HS_Tren_Chug_04_Baja4.ogg"
+      ],
+      "Volume": -6,
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1
+      },
+      "RoundRobinHistorySize": 1,
+      "StartDelay": 0.32
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Tren/Bufido_01.ogg",
+        "Sounds/HS_Tren/Tren/Bufido_02.ogg",
+        "Sounds/HS_Tren/Tren/Bufido_03.ogg",
+        "Sounds/HS_Tren/Tren/Bufido_04.ogg"
+      ],
+      "Volume": -5,
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1
+      },
+      "RoundRobinHistorySize": 1
+    },
+    {
+      "Files": [
+        "Sounds/HS_Tren/Cine/Bufido_01_Baja3.ogg",
+        "Sounds/HS_Tren/Cine/Bufido_02_Baja3.ogg",
+        "Sounds/HS_Tren/Cine/Bufido_03_Baja3.ogg",
+        "Sounds/HS_Tren/Cine/Bufido_04_Baja3.ogg"
+      ],
+      "Volume": -13,
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1
+      },
+      "RoundRobinHistorySize": 1,
+      "StartDelay": 0.19
+    },
+    {
+      "Files": [
+        "Sounds/Blocks/Generic/Block_Hit_Weight.ogg"
+      ],
+      "Volume": 1,
+      "RandomSettings": {
+        "MinPitch": -1,
+        "MaxPitch": 1
+      }
+    }
+  ],
+  "Parent": "SFX_Attn_Loud",
+  "AudioCategory": "AudioCat_Ambient",
+  "PreventSoundInterruption": true,
+  "MaxInstance": 3,
+  "Volume": 0,
+  "StartAttenuationDistance": 20,
+  "MaxDistance": 75
+}
