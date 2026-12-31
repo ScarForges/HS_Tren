@@ -107,7 +107,7 @@ final class Pasajeros {
         } catch (Throwable fallo) {
             if (!aviso) {
                 aviso = true;
-                LOG.log(Level.WARNING, "[HS_Tren] Pasajeros: fallo (se sigue)", fallo);
+                LOG.log(Level.WARNING, "[OffTheRails] Pasajeros: fallo (se sigue)", fallo);
             }
         }
     }

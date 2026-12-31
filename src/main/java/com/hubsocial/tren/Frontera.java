@@ -204,7 +204,7 @@ final class Frontera {
         frente = Math.max(frente, fr);
         ext[k] = calcular(k, s, fr);
         fijo[k] = true;
-        Registro.R.info("[HS_Tren] Frontera " + k + " fijada: tramo alargado " + ext[k] + " bloques (sierra en x "
+        Registro.R.info("[OffTheRails] Frontera " + k + " fijada: tramo alargado " + ext[k] + " bloques (sierra en x "
                 + (int) (Tramos.FV[k] + s + ext[k]) + ", generado hasta " + maxGen + ")");
         return true;
     }

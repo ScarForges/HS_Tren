@@ -19,21 +19,20 @@ final class ComandoGancho extends AbstractPlayerCommand {
     static final String PERMISO = "hs.tren.admin";
 
     ComandoGancho() {
-        super("gancho", "Pruebas del gancho y los montones del tren");
+        super("gancho", "Grapple admin tools");
         requirePermission(PERMISO);
         addSubCommand(new Dar());
         addSubCommand(new Monton());
-        addSubCommand(new Ajuste("alcance", "Multiplicador de alcance (mejora; 1 = base)", 0));
-        addSubCommand(new Ajuste("velocidad", "Multiplicador de velocidad (mejora; 1 = base)", 1));
-        addSubCommand(new Ajuste("items", "Items por tiron (mejora; 1 = base)", 2));
-        addSubCommand(new Prueba());
+        addSubCommand(new Ajuste("alcance", "Range multiplier (1 = base)", 0));
+        addSubCommand(new Ajuste("velocidad", "Speed multiplier (1 = base)", 1));
+        addSubCommand(new Ajuste("items", "Items per pull (1 = base)", 2));
         addSubCommand(new DarMesa());
         addSubCommand(new NivelCmd());
         addSubCommand(new CombustibleCmd());
         addSubCommand(new CalderaCmd());
         addSubCommand(new ModeloCmd());
         addSubCommand(new CajasCmd());
-        addSubCommand(new DarBloque("mapa", "Te da la mesa de seleccion de mapa", Mapa.BLOQUE, "[Mapa] Toma la mesa de mapa"));
+        addSubCommand(new DarBloque("mapa", "Get the map table", Mapa.BLOQUE, "[Map] Here is the map table"));
         addSubCommand(new TrenCmd());
         addSubCommand(new RotuloCmd());
         addSubCommand(new ElegirCmd());
@@ -42,27 +41,27 @@ final class ComandoGancho extends AbstractPlayerCommand {
 
     static final class TurboCmd extends AbstractPlayerCommand {
         TurboCmd() {
-            super("turbo", "Arranca ya el turbo del tren");
+            super("turbo", "Start the train turbo");
             requirePermission(PERMISO);
         }
 
         @Override
         protected void execute(CommandContext ctx, Store<EntityStore> store, Ref<EntityStore> ref, PlayerRef pr, World world) {
             world.execute(() -> Inventos.llenar(world));
-            ctx.sendMessage(Message.raw("[Gancho] Turbo (en cuanto el tren vaya a cielo abierto)."));
+            ctx.sendMessage(Message.raw("[Grapple] Turbo (as soon as the train is in the open)."));
         }
     }
 
     static final class ElegirCmd extends AbstractPlayerCommand {
         ElegirCmd() {
-            super("elegir", "Salen ya las tres mejoras para elegir una");
+            super("elegir", "Offer the three upgrades to pick from");
             requirePermission(PERMISO);
         }
 
         @Override
         protected void execute(CommandContext ctx, Store<EntityStore> store, Ref<EntityStore> ref, PlayerRef pr, World world) {
             Eleccion.pedida = true;
-            ctx.sendMessage(Message.raw("[Gancho] Elige 1 de 3 (F en una)."));
+            ctx.sendMessage(Message.raw("[Grapple] Pick 1 of 3 (F on one)."));
         }
     }
 
@@ -71,7 +70,7 @@ final class ComandoGancho extends AbstractPlayerCommand {
         private final RequiredArg<Integer> nivel;
 
         TrenCmd() {
-            super("tren", "Fija el nivel de una mejora del tren (motor, caldera, carga, grua, mirador, blindaje)");
+            super("tren", "Set the level of a train upgrade");
             requirePermission(PERMISO);
             rama = withRequiredArg("rama", "motor|caldera|carga|grua|mirador|blindaje|vagones", ArgTypes.STRING);
             nivel = withRequiredArg("nivel", "0-5", ArgTypes.INTEGER);
@@ -92,7 +91,7 @@ final class ComandoGancho extends AbstractPlayerCommand {
                 }
             }
             if (r == null) {
-                ctx.sendMessage(Message.raw("[Gancho] Usa /gancho tren <" + ids + "> <nivel>"));
+                ctx.sendMessage(Message.raw("[Grapple] Usage: /gancho tren <" + ids + "> <level>"));
                 return;
             }
             int n = Math.max(0, Math.min(r.maximo(), nivel.get(ctx)));
@@ -101,22 +100,22 @@ final class ComandoGancho extends AbstractPlayerCommand {
                 MejorasTren.fijar(rr, n);
                 Inventos.estrenar(world, rr);
             });
-            ctx.sendMessage(Message.raw("[Gancho] " + Pulido.conTilde(r.nombre()) + " del tren: nivel " + n + " de " + r.maximo()
-                    + " (" + (n == 0 ? "sin mejorar" : r.niveles().get(n).nombre()) + ")"));
+            ctx.sendMessage(Message.raw("[Grapple] " + r.id() + ": level " + n + " of " + r.maximo()
+                    + " (" + (n == 0 ? "base" : T.resolver(MejorasTren.nivelT(r, n), pr)) + ")"));
         }
     }
 
     static final class RotuloCmd extends AbstractPlayerCommand {
         RotuloCmd() {
-            super("rotulo", "Invierte el giro de los carteles planos de las mesas (en caliente)");
+            super("rotulo", "Flip the flat bench signs");
             requirePermission(PERMISO);
         }
 
         @Override
         protected void execute(CommandContext ctx, Store<EntityStore> store, Ref<EntityStore> ref, PlayerRef pr, World world) {
             int s = Pulido.invertirRotulo();
-            ctx.sendMessage(Message.raw("[Gancho] Carteles planos con giro " + (s > 0 ? "+1 (el de serie)" : "-1 (invertido)")
-                    + ": vale para los que se abran desde ahora (cierra y vuelve a abrir la mesa)."));
+            ctx.sendMessage(Message.raw("[Grapple] Flat signs turned " + (s > 0 ? "+1 (default)" : "-1 (inverted)")
+                    + ": close and reopen the bench to see it."));
         }
     }
 
@@ -124,7 +123,7 @@ final class ComandoGancho extends AbstractPlayerCommand {
         private final RequiredArg<String> ya;
 
         CajasCmd() {
-            super("cajas", "Lanza ya el evento de cajas en paracaidas");
+            super("cajas", "Drop the parachute crates now");
             requirePermission(PERMISO);
             ya = withRequiredArg("ya", "ya", ArgTypes.STRING);
         }
@@ -132,7 +131,7 @@ final class ComandoGancho extends AbstractPlayerCommand {
         @Override
         protected void execute(CommandContext ctx, Store<EntityStore> store, Ref<EntityStore> ref, PlayerRef pr, World world) {
             if (!"ya".equalsIgnoreCase(ya.get(ctx).trim())) {
-                ctx.sendMessage(Message.raw("[Gancho] Usa /gancho cajas ya"));
+                ctx.sendMessage(Message.raw("[Grapple] Usage: /gancho cajas ya"));
                 return;
             }
             AccesoTren.Estado t = AccesoTren.de(world);
@@ -143,7 +142,7 @@ final class ComandoGancho extends AbstractPlayerCommand {
                 Vector3d p = store.getComponent(ref, TransformComponent.getComponentType()).getPosition();
                 n = Cajas.lanzar(world, p.x - 12, (int) Math.floor(p.z), (int) Math.floor(p.y), true);
             }
-            ctx.sendMessage(Message.raw("[Gancho] Cajas en paracaidas: " + n + (t != null ? " junto al tren" : " junto a ti (no hay tren)")));
+            ctx.sendMessage(Message.raw("[Grapple] Parachute crates: " + n + (t != null ? " by the train" : " next to you (no train)")));
         }
     }
 
@@ -151,7 +150,7 @@ final class ComandoGancho extends AbstractPlayerCommand {
         private final RequiredArg<String> v;
 
         ModeloCmd() {
-            super("modelo", "Variante visual del gancho: a (garras) o b (punta de arpon)");
+            super("modelo", "Grapple look: a (claws) or b (harpoon tip)");
             requirePermission(PERMISO);
             v = withRequiredArg("variante", "a|b", ArgTypes.STRING);
         }
@@ -160,12 +159,12 @@ final class ComandoGancho extends AbstractPlayerCommand {
         protected void execute(CommandContext ctx, Store<EntityStore> store, Ref<EntityStore> ref, PlayerRef pr, World world) {
             String x = v.get(ctx).trim().toLowerCase();
             if (!x.equals("a") && !x.equals("b")) {
-                ctx.sendMessage(Message.raw("[Gancho] Usa /gancho modelo a|b"));
+                ctx.sendMessage(Message.raw("[Grapple] Usage: /gancho modelo a|b"));
                 return;
             }
             Variante.b = x.equals("b");
             int n = Variante.cambiarInventario(store, ref);
-            ctx.sendMessage(Message.raw("[Gancho] Modelo " + x + (Variante.b ? " (punta de arpon)" : " (garras)") + "; ganchos cambiados en tu inventario: " + n));
+            ctx.sendMessage(Message.raw("[Grapple] Model " + x + (Variante.b ? " (harpoon tip)" : " (claws)") + "; grapples changed in your inventory: " + n));
         }
     }
 
@@ -173,7 +172,7 @@ final class ComandoGancho extends AbstractPlayerCommand {
         private final RequiredArg<Integer> n;
 
         CombustibleCmd() {
-            super("combustible", "Fija el combustible del tren (0-100 %)");
+            super("combustible", "Set the train fuel (0-100 %)");
             requirePermission(PERMISO);
             n = withRequiredArg("n", "0-100", ArgTypes.INTEGER);
         }
@@ -181,14 +180,14 @@ final class ComandoGancho extends AbstractPlayerCommand {
         @Override
         protected void execute(CommandContext ctx, Store<EntityStore> store, Ref<EntityStore> ref, PlayerRef pr, World world) {
             Combustible.fijar(n.get(ctx));
-            ctx.sendMessage(Message.raw("[Caldera] Combustible " + Math.round(Combustible.nivel) + " %"
-                    + (Combustible.nivel <= 0 ? " (el tren se para; a los " + (int) Combustible.GRACIA_S + " s se pierde)" : "")));
+            ctx.sendMessage(Message.raw("[Boiler] Fuel " + Math.round(Combustible.nivel) + " %"
+                    + (Combustible.nivel <= 0 ? " (the train stops; the run is lost after " + (int) Combustible.GRACIA_S + " s)" : "")));
         }
     }
 
     static final class CalderaCmd extends AbstractPlayerCommand {
         CalderaCmd() {
-            super("caldera", "Estado de la caldera del tren y te da una para probar");
+            super("caldera", "Boiler status, and get one");
             requirePermission(PERMISO);
         }
 
@@ -196,31 +195,31 @@ final class ComandoGancho extends AbstractPlayerCommand {
         protected void execute(CommandContext ctx, Store<EntityStore> store, Ref<EntityStore> ref, PlayerRef pr, World world) {
             Vector3d c = TrenMesa.esquinaCaldera(world);
             var tx = InventoryComponent.getCombined(store, ref, InventoryComponent.HOTBAR_FIRST).addItemStack(new ItemStack(Caldera.BLOQUE, 1));
-            ctx.sendMessage(Message.raw("[Caldera] Combustible " + Math.round(Combustible.nivel) + " %, sin combustible "
-                    + Math.round(Combustible.sinCombustible) + " s; caldera del tren "
-                    + (c == null ? "no hay tren aqui" : "en " + Mesa.p3(c)) + "; " + (tx.succeeded() ? "toma una caldera" : "inventario lleno")));
+            ctx.sendMessage(Message.raw("[Boiler] Fuel " + Math.round(Combustible.nivel) + " %, out of fuel "
+                    + Math.round(Combustible.sinCombustible) + " s; train boiler "
+                    + (c == null ? "no train here" : "at " + Mesa.p3(c)) + "; " + (tx.succeeded() ? "here is a boiler" : "inventory full")));
         }
     }
 
     @Override
     protected void execute(CommandContext ctx, Store<EntityStore> store, Ref<EntityStore> ref, PlayerRef pr, World world) {
-        ctx.sendMessage(Message.raw("HS_TrenGancho " + ModuloGancho.VERSION + ": alcance " + Ajustes.alcanceReal() + " b, ida "
-                + Ajustes.velIdaReal() + " b/s, vuelta " + Ajustes.velVueltaReal() + " b/s, " + Ajustes.itemsPorTiron
-                + " por tiron; montones aqui: " + Montones.vivos(world) + "; tren " + (AccesoTren.de(world) != null ? "si" : "no")
-                + ". /gancho dar | monton palos|rocas | alcance n | velocidad n | items n | dar mesatren | mapa | mesa | nivel n | combustible n | caldera | autoprueba"));
+        ctx.sendMessage(Message.raw("Off The Rails " + ModuloGancho.VERSION + ": range " + Ajustes.alcanceReal() + " b, out "
+                + Ajustes.velIdaReal() + " b/s, back " + Ajustes.velVueltaReal() + " b/s, " + Ajustes.itemsPorTiron
+                + " per pull; piles here: " + Montones.vivos(world) + "; train " + (AccesoTren.de(world) != null ? "yes" : "no")
+                + ". /gancho dar | monton palos|rocas | alcance n | velocidad n | items n | dar mesatren | mapa | mesa | nivel n | combustible n | caldera"));
     }
 
     static final class Dar extends AbstractPlayerCommand {
         Dar() {
-            super("dar", "Te da el gancho");
+            super("dar", "Get the grapple");
             requirePermission(PERMISO);
-            addSubCommand(new DarBloque("mesatren", "Te da la mesa de mejora del tren", MesaTren.BLOQUE, "[Tren] Toma la mesa del tren"));
+            addSubCommand(new DarBloque("mesatren", "Get the train upgrade bench", MesaTren.BLOQUE, "[Train] Here is the train bench"));
         }
 
         @Override
         protected void execute(CommandContext ctx, Store<EntityStore> store, Ref<EntityStore> ref, PlayerRef pr, World world) {
             var tx = InventoryComponent.getCombined(store, ref, InventoryComponent.HOTBAR_FIRST).addItemStack(new ItemStack(Variante.item(), 1));
-            ctx.sendMessage(Message.raw(tx.succeeded() ? "[Gancho] Toma el gancho" : "[Gancho] Inventario lleno"));
+            ctx.sendMessage(Message.raw(tx.succeeded() ? "[Grapple] Here is the grapple" : "[Grapple] Inventory full"));
         }
     }
 
@@ -237,20 +236,20 @@ final class ComandoGancho extends AbstractPlayerCommand {
         @Override
         protected void execute(CommandContext ctx, Store<EntityStore> store, Ref<EntityStore> ref, PlayerRef pr, World world) {
             var tx = InventoryComponent.getCombined(store, ref, InventoryComponent.HOTBAR_FIRST).addItemStack(new ItemStack(item, 1));
-            ctx.sendMessage(Message.raw(tx.succeeded() ? ok : "[Gancho] Inventario lleno"));
+            ctx.sendMessage(Message.raw(tx.succeeded() ? ok : "[Grapple] Inventory full"));
         }
     }
 
     static final class DarMesa extends AbstractPlayerCommand {
         DarMesa() {
-            super("mesa", "Te da la mesa de mejora del gancho");
+            super("mesa", "Get the grapple upgrade bench");
             requirePermission(PERMISO);
         }
 
         @Override
         protected void execute(CommandContext ctx, Store<EntityStore> store, Ref<EntityStore> ref, PlayerRef pr, World world) {
             var tx = InventoryComponent.getCombined(store, ref, InventoryComponent.HOTBAR_FIRST).addItemStack(new ItemStack(Mesa.BLOQUE, 1));
-            ctx.sendMessage(Message.raw(tx.succeeded() ? "[Gancho] Toma la mesa de mejora" : "[Gancho] Inventario lleno"));
+            ctx.sendMessage(Message.raw(tx.succeeded() ? "[Grapple] Here is the upgrade bench" : "[Grapple] Inventory full"));
         }
     }
 
@@ -258,7 +257,7 @@ final class ComandoGancho extends AbstractPlayerCommand {
         private final RequiredArg<Integer> n;
 
         NivelCmd() {
-            super("nivel", "Fija tu nivel de gancho (0-" + Mejoras.MAXIMO + ")");
+            super("nivel", "Set your grapple level (0-" + Mejoras.MAXIMO + ")");
             requirePermission(PERMISO);
             n = withRequiredArg("n", "0-" + Mejoras.MAXIMO, ArgTypes.INTEGER);
             addUsageVariant(new NivelOtro());
@@ -275,10 +274,10 @@ final class ComandoGancho extends AbstractPlayerCommand {
         private final RequiredArg<PlayerRef> jugador;
 
         NivelOtro() {
-            super("Fija el nivel de gancho de un jugador (0-" + Mejoras.MAXIMO + ")");
+            super("Set a player's grapple level (0-" + Mejoras.MAXIMO + ")");
             requirePermission(PERMISO);
             n = withRequiredArg("n", "0-" + Mejoras.MAXIMO, ArgTypes.INTEGER);
-            jugador = withRequiredArg("jugador", "jugador conectado", ArgTypes.PLAYER_REF);
+            jugador = withRequiredArg("jugador", "online player", ArgTypes.PLAYER_REF);
         }
 
         @Override
@@ -289,13 +288,13 @@ final class ComandoGancho extends AbstractPlayerCommand {
 
     static void fijarNivel(CommandContext ctx, PlayerRef quien, int pedido) {
         if (quien == null) {
-            ctx.sendMessage(Message.raw("[Gancho] No encuentro a ese jugador"));
+            ctx.sendMessage(Message.raw("[Grapple] Player not found"));
             return;
         }
         int v = Math.max(0, Math.min(Mejoras.MAXIMO, pedido));
         Mejoras.fijar(quien.getUuid(), v);
-        String txt = "[Gancho] " + quien.getUsername() + ": nivel " + v + ", alcance "
-                + String.format(java.util.Locale.ROOT, "%.1f", Ajustes.alcanceDe(quien.getUuid())) + " b, " + Ajustes.itemsDe(quien.getUuid()) + " por tiron";
+        String txt = "[Grapple] " + quien.getUsername() + ": level " + v + ", range "
+                + String.format(java.util.Locale.ROOT, "%.1f", Ajustes.alcanceDe(quien.getUuid())) + " b, " + Ajustes.itemsDe(quien.getUuid()) + " per pull";
         ctx.sendMessage(Message.raw(txt));
     }
 
@@ -303,7 +302,7 @@ final class ComandoGancho extends AbstractPlayerCommand {
         private final RequiredArg<String> tipo;
 
         Monton() {
-            super("monton", "Pone un monton a 10 bloques (en +X): palos, rocas, un material (cobre, savia, piel_ligera...) o todos en fila");
+            super("monton", "Place a pile 10 blocks away: sticks, rocks, a material or all of them");
             requirePermission(PERMISO);
             tipo = withRequiredArg("tipo", "palos | rocas | material | todos", ArgTypes.STRING);
         }
@@ -324,17 +323,17 @@ final class ComandoGancho extends AbstractPlayerCommand {
                         hechos++;
                     }
                 }
-                ctx.sendMessage(Message.raw("[Gancho] " + hechos + " de " + i + " montones de material puestos"));
+                ctx.sendMessage(Message.raw("[Grapple] " + hechos + " of " + i + " piles placed"));
                 return;
             }
             Materiales.Material mat = Materiales.porClave(que);
             if (mat != null) {
                 Montones.Monton h = Montones.crear(world, Montones.Tipo.BIOMA, new Montones.Carga(mat.item(), 1, 3), x, z, y + 12, y - 12, false);
-                ctx.sendMessage(Message.raw(h == null || h == Montones.SIN_CARGAR ? "[Gancho] No hay suelo ahi"
-                        : "[Gancho] Monton de " + mat.clave() + " en " + x + "," + z + " (" + h.tirones + " tirones)"));
+                ctx.sendMessage(Message.raw(h == null || h == Montones.SIN_CARGAR ? "[Grapple] No ground there"
+                        : "[Grapple] Pile of " + mat.clave() + " at " + x + "," + z + " (" + h.tirones + " pulls)"));
                 return;
             }
-            ctx.sendMessage(Message.raw("[Gancho] No conozco ese material. Prueba: todos, " + String.join(", ",
+            ctx.sendMessage(Message.raw("[Grapple] Unknown material. Try: todos, " + String.join(", ",
                     Materiales.POR_ITEM.values().stream().map(Materiales.Material::clave).toList())));
         }
     }
@@ -354,7 +353,7 @@ final class ComandoGancho extends AbstractPlayerCommand {
         protected void execute(CommandContext ctx, Store<EntityStore> store, Ref<EntityStore> ref, PlayerRef pr, World world) {
             double v = valor.get(ctx);
             if (!Double.isFinite(v) || v <= 0) {
-                ctx.sendMessage(Message.raw("[Gancho] Valor no valido"));
+                ctx.sendMessage(Message.raw("[Grapple] Invalid value"));
                 return;
             }
             switch (cual) {
@@ -362,25 +361,8 @@ final class ComandoGancho extends AbstractPlayerCommand {
                 case 1 -> Ajustes.multVelocidad = Math.min(5, v);
                 default -> Ajustes.itemsPorTiron = (int) Math.max(1, Math.min(20, v));
             }
-            ctx.sendMessage(Message.raw("[Gancho] alcance " + Ajustes.alcanceReal() + " b, ida " + Ajustes.velIdaReal()
-                    + " b/s, vuelta " + Ajustes.velVueltaReal() + " b/s, " + Ajustes.itemsPorTiron + " por tiron"));
-        }
-    }
-
-    static final class Prueba extends AbstractPlayerCommand {
-        Prueba() {
-            super("autoprueba", "Monton + maniqui que dispara el gancho aqui al lado; resultado en el chat y el log");
-            requirePermission(PERMISO);
-        }
-
-        @Override
-        protected void execute(CommandContext ctx, Store<EntityStore> store, Ref<EntityStore> ref, PlayerRef pr, World world) {
-            TransformComponent tc = store.getComponent(ref, TransformComponent.getComponentType());
-            Vector3d p = tc.getPosition();
-            Autoprueba.lanzar(world, (int) Math.floor(p.x) + 3, (int) Math.floor(p.z) + 6, s -> {
-                Bloques.log(s);
-                pr.sendMessage(Message.raw(s));
-            });
+            ctx.sendMessage(Message.raw("[Grapple] range " + Ajustes.alcanceReal() + " b, out " + Ajustes.velIdaReal()
+                    + " b/s, back " + Ajustes.velVueltaReal() + " b/s, " + Ajustes.itemsPorTiron + " per pull"));
         }
     }
 }

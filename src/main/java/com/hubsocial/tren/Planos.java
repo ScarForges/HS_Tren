@@ -152,7 +152,7 @@ final class Planos {
         ultimo = System.currentTimeMillis();
         forzadoHasta = 0;
         if (n > 0) {
-            LOG.log(Level.INFO, "[HS_Tren] Corte " + c.nombre() + " a " + n + " jugador(es)" + (c.pegado() ? " (pegado al tren)" : ""));
+            LOG.log(Level.INFO, "[OffTheRails] Corte " + c.nombre() + " a " + n + " jugador(es)" + (c.pegado() ? " (pegado al tren)" : ""));
         }
         return n;
     }
@@ -539,7 +539,7 @@ final class Planos {
         if (n > 0) {
             ultimo = ahora;
             Vector3d c = ruta[0];
-            LOG.log(Level.INFO, "[HS_Tren] Plano " + tipo + " a " + n + " jugador(es) desde " + (int) c.x + "," + (int) c.y + "," + (int) c.z
+            LOG.log(Level.INFO, "[OffTheRails] Plano " + tipo + " a " + n + " jugador(es) desde " + (int) c.x + "," + (int) c.y + "," + (int) c.z
                     + (entidad >= 0 ? " (pegado al tren)" : ""));
         }
         return n;
@@ -746,7 +746,7 @@ final class Planos {
             }
         } catch (Throwable fallo) {
             CON_BANDAS.remove(pr.getUuid());
-            LOG.log(Level.WARNING, "[HS_Tren] Bandas de cine: no se pudieron " + (poner ? "poner" : "quitar"), fallo);
+            LOG.log(Level.WARNING, "[OffTheRails] Bandas de cine: no se pudieron " + (poner ? "poner" : "quitar"), fallo);
         }
     }
 

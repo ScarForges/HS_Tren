@@ -233,7 +233,7 @@ final class Serpiente {
             reintento -= dt;
             if (roto && fase != Fase.NADA) {
                 ultimoFallo = "un trozo desaparecio";
-                LOG.log(Level.WARNING, "[HS_Tren] Serpiente: un trozo desaparecio; el tren vuelve a ser uno");
+                LOG.log(Level.WARNING, "[OffTheRails] Serpiente: un trozo desaparecio; el tren vuelve a ser uno");
                 deshacerYa(j, true);
                 return;
             }
@@ -249,7 +249,7 @@ final class Serpiente {
                     if (obrar(j.tren, false)) {
                         cambiar(Fase.ACTIVA);
                         formadas++;
-                        LOG.log(Level.INFO, "[HS_Tren] Serpiente: " + TROZOS.size() + " trozos sueltos (desde x " + (corte - (int) Diseno.PIVOTE_X)
+                        LOG.log(Level.INFO, "[OffTheRails] Serpiente: " + TROZOS.size() + " trozos sueltos (desde x " + (corte - (int) Diseno.PIVOTE_X)
                                 + ")");
                     }
                 }
@@ -278,14 +278,14 @@ final class Serpiente {
                         limpiar();
                         deshechas++;
                         reintento = 3;
-                        LOG.log(Level.INFO, "[HS_Tren] Serpiente: el tren vuelve a ser uno");
+                        LOG.log(Level.INFO, "[OffTheRails] Serpiente: el tren vuelve a ser uno");
                     }
                 }
             }
         } catch (Throwable fallo) {
             if (!aviso) {
                 aviso = true;
-                LOG.log(Level.WARNING, "[HS_Tren] Serpiente: fallo; el tren vuelve a ser uno", fallo);
+                LOG.log(Level.WARNING, "[OffTheRails] Serpiente: fallo; el tren vuelve a ser uno", fallo);
             }
             ultimoFallo = String.valueOf(fallo);
             try {
@@ -510,7 +510,7 @@ final class Serpiente {
         }
         for (Cofre c : COFRES) {
             if (c.seQueda) {
-                LOG.log(Level.WARNING, "[HS_Tren] Serpiente: un cofre de la cola se queda en su sitio (no se pudo pasar lo de dentro)");
+                LOG.log(Level.WARNING, "[OffTheRails] Serpiente: un cofre de la cola se queda en su sitio (no se pudo pasar lo de dentro)");
                 quitarDeObra(c.gx, c.y, c.z);
                 Ref<ChunkStore> sec = c.t.seg.chunkGrid.getChunkSectionReferenceAtBlock(c.t.lx(c.gx), c.y, c.z);
                 if (sec != null && sec.isValid()) {
@@ -578,7 +578,7 @@ final class Serpiente {
             } catch (Throwable fallo) {
                 if (!aviso) {
                     aviso = true;
-                    LOG.log(Level.WARNING, "[HS_Tren] Serpiente: no se pudo " + (poner ? "poner" : "quitar") + " un bloque", fallo);
+                    LOG.log(Level.WARNING, "[OffTheRails] Serpiente: no se pudo " + (poner ? "poner" : "quitar") + " un bloque", fallo);
                 }
             }
         }
@@ -636,11 +636,11 @@ final class Serpiente {
                     }
                 }
                 if (!devolverCofres()) {
-                    LOG.log(Level.WARNING, "[HS_Tren] Serpiente: lo de algun cofre de la cola no pudo volver a su sitio");
+                    LOG.log(Level.WARNING, "[OffTheRails] Serpiente: lo de algun cofre de la cola no pudo volver a su sitio");
                 }
             }
         } catch (Throwable fallo) {
-            LOG.log(Level.WARNING, "[HS_Tren] Serpiente: no se pudo recomponer el tren", fallo);
+            LOG.log(Level.WARNING, "[OffTheRails] Serpiente: no se pudo recomponer el tren", fallo);
         } finally {
             quitarTrozos();
             limpiar();
@@ -652,7 +652,7 @@ final class Serpiente {
     private static void abortar(Juego j, String porque) {
         abortadas++;
         ultimoFallo = porque;
-        LOG.log(Level.WARNING, "[HS_Tren] Serpiente: " + porque + "; el tren sigue entero");
+        LOG.log(Level.WARNING, "[OffTheRails] Serpiente: " + porque + "; el tren sigue entero");
         deshacerYa(j, true);
         reintento = REINTENTO_S;
     }
@@ -664,7 +664,7 @@ final class Serpiente {
                     tr.seg.quitar();
                 }
             } catch (Throwable fallo) {
-                LOG.log(Level.WARNING, "[HS_Tren] Serpiente: no se pudo quitar un trozo", fallo);
+                LOG.log(Level.WARNING, "[OffTheRails] Serpiente: no se pudo quitar un trozo", fallo);
             }
         }
     }
@@ -881,7 +881,7 @@ final class Serpiente {
         try {
             return resumen0();
         } catch (RuntimeException cambiando) {
-            return fase.name().toLowerCase() + " (cambiando)";
+            return fase.name().toLowerCase() + " (changing)";
         }
     }
 
@@ -889,16 +889,16 @@ final class Serpiente {
         StringBuilder sb = new StringBuilder();
         sb.append(activo ? "on" : "off").append(", ").append(fase.name().toLowerCase());
         if (fase != Fase.NADA) {
-            sb.append(", ").append(TROZOS.size()).append(" trozos desde x ").append(corte - (int) Diseno.PIVOTE_X);
+            sb.append(", ").append(TROZOS.size()).append(" pieces from x ").append(corte - (int) Diseno.PIVOTE_X);
             for (Trozo tr : TROZOS) {
                 sb.append(String.format(" [%d..%d dy %.1f dz %.1f]", tr.gx0 - (int) Diseno.PIVOTE_X, tr.gx1 - (int) Diseno.PIVOTE_X, tr.dy, tr.dz));
             }
-            sb.append(", ").append(COFRES.size()).append(" cofres");
+            sb.append(", ").append(COFRES.size()).append(" chests");
         }
-        sb.append("; formadas ").append(formadas).append(", deshechas ").append(deshechas).append(", abortadas ").append(abortadas)
-                .append(", cofres movidos ").append(cofresMovidos);
+        sb.append("; formed ").append(formadas).append(", undone ").append(deshechas).append(", aborted ").append(abortadas)
+                .append(", chests moved ").append(cofresMovidos);
         if (!ultimoFallo.isEmpty()) {
-            sb.append("; ultimo fallo: ").append(ultimoFallo);
+            sb.append("; last error: ").append(ultimoFallo);
         }
         return sb.toString();
     }

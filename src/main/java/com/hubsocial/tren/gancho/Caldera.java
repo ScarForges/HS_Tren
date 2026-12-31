@@ -208,7 +208,7 @@ final class Caldera {
             luego(s.mundo, 90, es -> Pulido.particulas(es, Pulido.FX_CHISPAS, new Vector3d(g.x, g.y + 0.25, g.z)));
         } catch (Throwable t) {
             falloEfecto = String.valueOf(t);
-            Bloques.aviso("[HS_TrenGancho] Efecto de la caldera", t);
+            Bloques.aviso("[OffTheRails] Efecto de la caldera", t);
         }
         respirar(s);
     }
@@ -394,7 +394,7 @@ final class Caldera {
             efectos++;
         } catch (Throwable t) {
             falloEfecto = String.valueOf(t);
-            Bloques.aviso("[HS_TrenGancho] Efecto de la caldera", t);
+            Bloques.aviso("[OffTheRails] Efecto de la caldera", t);
         }
     }
 

@@ -164,7 +164,7 @@ final class Partida {
                 mundo = w;
                 activo = j;
                 enViaje.clear();
-                LOG.log(Level.INFO, "[HS_Tren] Cinematica acto listo en " + w.getName() + " tramo=" + (tt + 1) + " x=" + (int) arr.x + " fase=" + Fases.actual);
+                LOG.log(Level.INFO, "[OffTheRails] Cinematica acto listo en " + w.getName() + " tramo=" + (tt + 1) + " x=" + (int) arr.x + " fase=" + Fases.actual);
                 for (PlayerRef pr : Universe.get().getPlayers()) {
                     llevarAlTren(pr, null);
                 }
@@ -180,11 +180,11 @@ final class Partida {
                     retirarMundo(mundoAnterior, 0);
                 }
             } catch (Throwable fallo) {
-                LOG.log(Level.SEVERE, "[HS_Tren] Cinematica: no se pudo preparar el acto", fallo);
+                LOG.log(Level.SEVERE, "[OffTheRails] Cinematica: no se pudo preparar el acto", fallo);
                 Cinematica.parar();
             }
         })))).exceptionally(fallo -> {
-            LOG.log(Level.SEVERE, "[HS_Tren] Cinematica: no se pudo crear el mundo del acto", fallo);
+            LOG.log(Level.SEVERE, "[OffTheRails] Cinematica: no se pudo crear el mundo del acto", fallo);
             Cinematica.parar();
             return null;
         });
@@ -267,7 +267,7 @@ final class Partida {
         }
         Mundos.Reserva r = Mundos.tomar(ruta, arr.x);
         if (r != null) {
-            LOG.log(Level.INFO, "[HS_Tren] Partida " + n + ": usa el mundo preparado de antemano");
+            LOG.log(Level.INFO, "[OffTheRails] Partida " + n + ": usa el mundo preparado de antemano");
         }
         (r != null ? r.mundo : Mundos.crear(ruta)).thenAccept(w -> w.execute(() -> (r != null ? r.anclas : Anclas.preparar(w, arr.x))
                 .thenAccept(anc -> Anclas.cuandoListo(w, anc, arr, () -> {
@@ -284,7 +284,7 @@ final class Partida {
                 Juego.PARTIDAS.put(w, j);
                 mundo = w;
                 activo = j;
-                LOG.log(Level.INFO, "[HS_Tren] Partida " + n + " en " + w.getName() + " (" + ruta + ")" + (prueba ? " · prueba del despegue" : ""));
+                LOG.log(Level.INFO, "[OffTheRails] Partida " + n + " en " + w.getName() + " (" + ruta + ")" + (prueba ? " · prueba del despegue" : ""));
                 for (PlayerRef pr : Universe.get().getPlayers()) {
                     if (!Antesala.dentro(pr.getUuid())) {
                         llevarAlTren(pr, null);
@@ -292,12 +292,12 @@ final class Partida {
                 }
                 Antesala.listo();
             } catch (Throwable fallo) {
-                LOG.log(Level.SEVERE, "[HS_Tren] No se pudo crear el tren", fallo);
+                LOG.log(Level.SEVERE, "[OffTheRails] No se pudo crear el tren", fallo);
                 iniciada = false;
                 Antesala.cerrarTodas();
             }
         })))).exceptionally(fallo -> {
-            LOG.log(Level.SEVERE, "[HS_Tren] No se pudo crear el mundo de la partida (¿falta el WorldStructure " + ruta + "?)", fallo);
+            LOG.log(Level.SEVERE, "[OffTheRails] No se pudo crear el mundo de la partida (¿falta el WorldStructure " + ruta + "?)", fallo);
             iniciada = false;
             Antesala.cerrarTodas();
             return null;
@@ -306,7 +306,7 @@ final class Partida {
 
     void llevarAlTren(PlayerRef pr, Vector3d relativo) {
         StackTraceElement[] pila = Thread.currentThread().getStackTrace();
-        LOG.log(Level.INFO, "[HS_Tren][traza] llevarAlTren " + pr.getUsername() + " relativo=" + relativo + " desde "
+        LOG.log(Level.INFO, "[OffTheRails][traza] llevarAlTren " + pr.getUsername() + " relativo=" + relativo + " desde "
                 + (pila.length > 2 ? pila[2].getMethodName() + ":" + pila[2].getLineNumber() : "?"));
         Juego j = activo;
         if (j == null) {
@@ -370,9 +370,9 @@ final class Partida {
                     return;
                 }
                 Universe.get().removeWorldAsync(w.getName());
-                LOG.log(Level.INFO, "[HS_Tren] Mundo de partida retirado: " + w.getName());
+                LOG.log(Level.INFO, "[OffTheRails] Mundo de partida retirado: " + w.getName());
             } catch (Throwable fallo) {
-                LOG.log(Level.WARNING, "[HS_Tren] No se pudo retirar " + w.getName(), fallo);
+                LOG.log(Level.WARNING, "[OffTheRails] No se pudo retirar " + w.getName(), fallo);
             }
         }, CompletableFuture.delayedExecutor(20, TimeUnit.SECONDS));
     }
@@ -406,7 +406,7 @@ final class Partida {
             return f.getInt(null);
         } catch (Throwable fallo) {
             sinGancho = true;
-            LOG.log(Level.WARNING, "[HS_Tren] No se pudo leer Cajas.recogidas de HS_TrenGancho (el resumen va sin cajas)", fallo);
+            LOG.log(Level.WARNING, "[OffTheRails] No se pudo leer Cajas.recogidas de HS_TrenGancho (el resumen va sin cajas)", fallo);
             return -1;
         }
     }

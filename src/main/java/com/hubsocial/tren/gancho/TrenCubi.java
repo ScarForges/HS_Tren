@@ -30,9 +30,9 @@ final class TrenCubi {
                     .getDeclaredMethod("enganchar", World.class, org.joml.Vector3d.class, double.class));
             fMuelles = Class.forName("com.hubsocial.tren.Salto", true, cl).getDeclaredField("extra");
             fMuelles.setAccessible(true);
-            Bloques.log("[HS_TrenGancho] momentos y saltos de HS_Tren enlazados");
+            Bloques.log("[OffTheRails] momentos y saltos de HS_Tren enlazados");
         } catch (Throwable t) {
-            Bloques.log("[HS_TrenGancho] HS_Tren sin momentos (version vieja): " + t);
+            Bloques.log("[OffTheRails] HS_Tren sin momentos (version vieja): " + t);
         }
     }
 
@@ -42,7 +42,7 @@ final class TrenCubi {
             return mEnganchar == null ? null : (Object[]) mEnganchar.invoke(null, w, p, radio);
         } catch (Throwable t) {
             mEnganchar = null;
-            Bloques.aviso("[HS_TrenGancho] Momentos.enganchar", t);
+            Bloques.aviso("[OffTheRails] Momentos.enganchar", t);
             return null;
         }
     }
@@ -76,18 +76,18 @@ final class TrenCubi {
             try {
                 mVagones = abrir(cVen.getDeclaredMethod("vagones", int.class));
             } catch (NoSuchMethodException viejo) {
-                Bloques.log("[HS_TrenGancho] HS_Tren sin fases (version vieja): Vagones no cambia el tren");
+                Bloques.log("[OffTheRails] HS_Tren sin fases (version vieja): Vagones no cambia el tren");
             }
-            Bloques.log("[HS_TrenGancho] Cubi y rotulos de HS_Tren enlazados");
+            Bloques.log("[OffTheRails] Cubi y rotulos de HS_Tren enlazados");
         } catch (Throwable t) {
-            Bloques.log("[HS_TrenGancho] HS_Tren sin Cubi/rotulos (version vieja): " + t);
+            Bloques.log("[OffTheRails] HS_Tren sin Cubi/rotulos (version vieja): " + t);
         }
         try {
             ClassLoader cl = AccesoTren.cargadorTren();
             Class<?> cAsa = Class.forName("com.hubsocial.tren.Asaltos", true, cl);
             mArponear = abrir(cAsa.getDeclaredMethod("arponear", World.class, Ref.class, double.class, double.class, double.class));
         } catch (Throwable t) {
-            Bloques.log("[HS_TrenGancho] HS_Tren sin Asaltos.arponear (version vieja): el arpon solo aturde: " + t);
+            Bloques.log("[OffTheRails] HS_Tren sin Asaltos.arponear (version vieja): el arpon solo aturde: " + t);
         }
         try {
             ClassLoader cl = AccesoTren.cargadorTren();
@@ -95,7 +95,7 @@ final class TrenCubi {
             mLineas = abrir(cTex.getDeclaredMethod("lineas", String.class));
             mLineasSinTope = abrir(cTex.getDeclaredMethod("lineasSinTope", String.class));
         } catch (Throwable t) {
-            Bloques.log("[HS_TrenGancho] HS_Tren sin Texto.lineasSinTope (version vieja): carteles medidos a ojo: " + t);
+            Bloques.log("[OffTheRails] HS_Tren sin Texto.lineasSinTope (version vieja): carteles medidos a ojo: " + t);
         }
     }
 
@@ -108,7 +108,7 @@ final class TrenCubi {
         try {
             return (Boolean) m.invoke(null, w, presa, x, z, segundos);
         } catch (Throwable t) {
-            Bloques.aviso("[HS_TrenGancho] Asaltos.arponear", t);
+            Bloques.aviso("[OffTheRails] Asaltos.arponear", t);
             return false;
         }
     }
@@ -130,7 +130,7 @@ final class TrenCubi {
         try {
             return (int) m.invoke(null, texto);
         } catch (Throwable t) {
-            Bloques.aviso("[HS_TrenGancho] Texto.lineas", t);
+            Bloques.aviso("[OffTheRails] Texto.lineas", t);
             return -1;
         }
     }
@@ -142,9 +142,9 @@ final class TrenCubi {
             Method m = abrir(cSis.getDeclaredMethod("registrarArrastre", java.util.function.BiConsumer.class));
             java.util.function.BiConsumer<com.hypixel.hytale.component.Store<EntityStore>, double[]> f = Gancho::alArrastreTren;
             m.invoke(null, f);
-            Bloques.log("[HS_TrenGancho] gancho enlazado al tick del tren");
+            Bloques.log("[OffTheRails] gancho enlazado al tick del tren");
         } catch (Throwable t) {
-            Bloques.log("[HS_TrenGancho] HS_Tren sin registrarArrastre (version vieja): el gancho va en su propio tick: " + t);
+            Bloques.log("[OffTheRails] HS_Tren sin registrarArrastre (version vieja): el gancho va en su propio tick: " + t);
         }
         try {
             ClassLoader cl = AccesoTren.cargadorTren();
@@ -153,7 +153,7 @@ final class TrenCubi {
             java.util.function.IntFunction<String> f = MejorasTren::abiertosEn;
             m.invoke(null, f);
         } catch (Throwable t) {
-            Bloques.log("[HS_TrenGancho] HS_Tren sin Cubi.registrarMejoras (version vieja): " + t);
+            Bloques.log("[OffTheRails] HS_Tren sin Cubi.registrarMejoras (version vieja): " + t);
         }
     }
 
@@ -170,7 +170,7 @@ final class TrenCubi {
         try {
             mEvento.invoke(null, w, clave);
         } catch (Throwable t) {
-            Bloques.aviso("[HS_TrenGancho] Cubi.evento " + clave, t);
+            Bloques.aviso("[OffTheRails] Cubi.evento " + clave, t);
             mEvento = null;
         }
     }
@@ -183,7 +183,7 @@ final class TrenCubi {
         try {
             mRegistrar.invoke(null, clave, texto, x, z, alto);
         } catch (Throwable t) {
-            Bloques.aviso("[HS_TrenGancho] Rotulos.registrar", t);
+            Bloques.aviso("[OffTheRails] Rotulos.registrar", t);
             mRegistrar = null;
         }
     }
@@ -206,7 +206,7 @@ final class TrenCubi {
         try {
             return (Model) mModeloMesa.invoke(null, texto);
         } catch (Throwable t) {
-            Bloques.aviso("[HS_TrenGancho] Rotulos.modeloMesa", t);
+            Bloques.aviso("[OffTheRails] Rotulos.modeloMesa", t);
             mModeloMesa = null;
             return null;
         }
@@ -220,7 +220,7 @@ final class TrenCubi {
         try {
             mVagones.invoke(null, nivel);
         } catch (Throwable t) {
-            Bloques.aviso("[HS_TrenGancho] Ventajas.vagones", t);
+            Bloques.aviso("[OffTheRails] Ventajas.vagones", t);
             mVagones = null;
         }
     }
@@ -233,7 +233,7 @@ final class TrenCubi {
         try {
             mVentajas.invoke(null, mirador, carga);
         } catch (Throwable t) {
-            Bloques.aviso("[HS_TrenGancho] Ventajas.fijar", t);
+            Bloques.aviso("[OffTheRails] Ventajas.fijar", t);
             mVentajas = null;
         }
     }

@@ -12,14 +12,11 @@ final class ReinicioMejoras {
         }
         int antes = partida;
         partida = numero;
-        if (Ajustes.sabotaje()) {
-            return false;
-        }
         Mejoras.reiniciarTodo();
         MejorasTren.reiniciarTodo();
         Eleccion.reiniciar();
         Gancho.limpiarPendientes();
-        Bloques.log("[HS_TrenGancho] partida " + antes + " -> " + numero + ": mejoras del tren y del gancho a nivel 0");
+        Bloques.log("[OffTheRails] partida " + antes + " -> " + numero + ": mejoras del tren y del gancho a nivel 0");
         return true;
     }
 }

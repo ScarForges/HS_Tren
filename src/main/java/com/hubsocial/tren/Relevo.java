@@ -51,7 +51,7 @@ final class Relevo {
         sigFx = 0;
         sigMartillo = 0;
         pedida = false;
-        LOG.log(Level.INFO, "[HS_Tren] Relevo: fase " + Fases.actual + " -> " + fase + " en el tunel " + tunel);
+        LOG.log(Level.INFO, "[OffTheRails] Relevo: fase " + Fases.actual + " -> " + fase + " en el tunel " + tunel);
         cambiar(Paso.ENTRA);
         Efectos.silbato(tren, j.mundo);
         Escena.suena(j, "Carga", 0.8f, 1f);
@@ -134,7 +134,7 @@ final class Relevo {
                 }
             }
         } catch (Throwable fallo) {
-            LOG.log(Level.WARNING, "[HS_Tren] Relevo: fallo (se corta la secuencia)", fallo);
+            LOG.log(Level.WARNING, "[OffTheRails] Relevo: fallo (se corta la secuencia)", fallo);
             acabar(j, p, st);
         }
     }
@@ -158,7 +158,7 @@ final class Relevo {
             paso = null;
             tren = null;
         }
-        LOG.log(Level.INFO, "[HS_Tren] Relevo: acabado en " + String.format(java.util.Locale.ROOT, "%.1f", reloj) + " s, fase " + Fases.actual);
+        LOG.log(Level.INFO, "[OffTheRails] Relevo: acabado en " + String.format(java.util.Locale.ROOT, "%.1f", reloj) + " s, fase " + Fases.actual);
     }
 
     static void olvidar(Tren t) {

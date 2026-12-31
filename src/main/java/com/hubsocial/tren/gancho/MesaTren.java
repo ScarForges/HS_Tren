@@ -35,7 +35,7 @@ final class MesaTren {
             rechazos++;
             return "[Tren] " + Pulido.conTilde(r.nombre()) + ": aún te falta material";
         }
-        if (!Ajustes.sabotaje() && !inv.gastar(coste)) {
+        if (!inv.gastar(coste)) {
             rechazos++;
             return "[Tren] " + Pulido.conTilde(r.nombre()) + ": aún te falta material";
         }
@@ -45,7 +45,7 @@ final class MesaTren {
             return "[Tren] " + Pulido.conTilde(r.nombre()) + " " + (MejorasTren.nivel(r) + 1) + ": paso " + MejorasTren.paso(r) + " de "
                     + MejorasTren.PASOS;
         }
-        Bloques.log("[HS_TrenGancho] mesa del tren: " + r.nombre() + " nivel " + MejorasTren.nivel(r) + " (" + sig.nombre() + ")");
+        Bloques.log("[OffTheRails] mesa del tren: " + r.nombre() + " nivel " + MejorasTren.nivel(r) + " (" + sig.nombre() + ")");
         return "[Tren] ¡" + Pulido.conTilde(r.nombre()) + " " + MejorasTren.nivel(r) + "! " + sig.nombre();
     }
 

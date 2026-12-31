@@ -74,7 +74,7 @@ final class Jornada {
         } catch (Throwable fallo) {
             if (!aviso) {
                 aviso = true;
-                Registro.R.log(Level.WARNING, "[HS_Tren] Jornada: no se pudo poner la hora del tren", fallo);
+                Registro.R.log(Level.WARNING, "[OffTheRails] Jornada: no se pudo poner la hora del tren", fallo);
             }
         }
     }

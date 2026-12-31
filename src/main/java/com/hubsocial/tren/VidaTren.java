@@ -137,7 +137,7 @@ final class VidaTren {
         temblor("Impact_Strong");
         if (vidas <= 0) {
             perdida = true;
-            LOG.log(Level.INFO, "[HS_Tren] El tren ha caido sin vidas: derrota");
+            LOG.log(Level.INFO, "[OffTheRails] El tren ha caido sin vidas: derrota");
             Partida.P.derrota(T.r("hstren.derrota.tren"));
             return;
         }
@@ -154,7 +154,7 @@ final class VidaTren {
         Acoso.despejar(j);
         j.asaltos.limpiar();
         j.momentos.limpiar();
-        LOG.log(Level.INFO, "[HS_Tren] El tren ha caido: quedan " + vidas + " vidas");
+        LOG.log(Level.INFO, "[OffTheRails] El tren ha caido: quedan " + vidas + " vidas");
     }
 
     private Vector3d cabina() {
@@ -197,8 +197,8 @@ final class VidaTren {
     }
 
     String resumen() {
-        return (activo ? "on" : "off") + "; vida " + Math.round(vida) + "/" + (int) MAX + ", vidas " + vidas + "/" + VIDAS
-                + (perdida ? " (perdida)" : "") + "; golpes " + golpes + ", caidas " + caidas + ", esquivados " + esquivados + ", daño anulado a jugadores "
+        return (activo ? "on" : "off") + "; health " + Math.round(vida) + "/" + (int) MAX + ", lives " + vidas + "/" + VIDAS
+                + (perdida ? " (lost)" : "") + "; hits " + golpes + ", falls " + caidas + ", dodged " + esquivados + ", player damage blocked "
                 + anulados;
     }
 

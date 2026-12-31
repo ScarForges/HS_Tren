@@ -92,7 +92,7 @@ final class Tren {
         try {
             t.asegurarSueltos();
         } catch (Throwable fallo) {
-            Registro.R.log(Level.WARNING, "[HS_Tren] No se pudieron poner los vagones (se reintenta)", fallo);
+            Registro.R.log(Level.WARNING, "[OffTheRails] No se pudieron poner los vagones (se reintenta)", fallo);
         }
         precargarFases();
         return t;
@@ -106,11 +106,11 @@ final class Tren {
                     Diseno.forma(n);
                 }
             }).exceptionally(fallo -> {
-                Registro.R.log(Level.WARNING, "[HS_Tren] No se pudieron leer antes los trenes de las fases (se leen al llegar)", fallo);
+                Registro.R.log(Level.WARNING, "[OffTheRails] No se pudieron leer antes los trenes de las fases (se leen al llegar)", fallo);
                 return null;
             });
         } catch (RuntimeException fallo) {
-            Registro.R.log(Level.WARNING, "[HS_Tren] No se pudo leer antes el tren de la fase", fallo);
+            Registro.R.log(Level.WARNING, "[OffTheRails] No se pudo leer antes el tren de la fase", fallo);
         }
     }
 
@@ -144,7 +144,7 @@ final class Tren {
                 if (v.portador.isValid()) {
                     v.quitar();
                 } else {
-                    Registro.R.log(Level.WARNING, "[HS_Tren] Vagones: el vagon " + s + " desaparecio; se vuelve a poner");
+                    Registro.R.log(Level.WARNING, "[OffTheRails] Vagones: el vagon " + s + " desaparecio; se vuelve a poner");
                 }
                 sueltos[s] = null;
                 v = null;
@@ -216,7 +216,7 @@ final class Tren {
         if (choque != null) {
             he.addComponent(HitboxCollision.getComponentType(), new HitboxCollision(choque));
         } else {
-            Registro.R.log(Level.WARNING, "[HS_Tren] Falta HitboxCollision ChunkGridCollision: el suelo del tren no sera pisable");
+            Registro.R.log(Level.WARNING, "[OffTheRails] Falta HitboxCollision ChunkGridCollision: el suelo del tren no sera pisable");
         }
         he.ensureComponent(EntityStore.REGISTRY.getNonSerializedComponentType());
         @SuppressWarnings("removal")
@@ -244,7 +244,7 @@ final class Tren {
                 try {
                     v.quitar();
                 } catch (Throwable fallo) {
-                    Registro.R.log(Level.WARNING, "[HS_Tren] No se pudo quitar un vagon", fallo);
+                    Registro.R.log(Level.WARNING, "[OffTheRails] No se pudo quitar un vagon", fallo);
                 }
             }
         }
@@ -341,7 +341,7 @@ final class Tren {
         try {
             asegurarSueltos();
         } catch (Throwable fallo) {
-            Registro.R.log(Level.WARNING, "[HS_Tren] Cambio de fase: no se pudieron poner los vagones (se reintenta)", fallo);
+            Registro.R.log(Level.WARNING, "[OffTheRails] Cambio de fase: no se pudieron poner los vagones (se reintenta)", fallo);
         }
         for (int vs = 0; vs < Vagones.N; vs++) {
         ChunkGrid gv = vs == slot ? chunkGrid : sueltos[vs] == null ? null : sueltos[vs].chunkGrid;
@@ -458,7 +458,7 @@ final class Tren {
                 continue;
             }
             BlockOperations.setBlock(g, sec, x, y, z, id, BlockType.getAssetMap().getAsset(id), f.rot()[k], f.fill()[k], 4);
-            Registro.R.log(Level.INFO, "[HS_Tren] Cambio de fase: faltaba " + BlockType.getAssetMap().getAsset(id).getId() + " y se ha vuelto a poner");
+            Registro.R.log(Level.INFO, "[OffTheRails] Cambio de fase: faltaba " + BlockType.getAssetMap().getAsset(id).getId() + " y se ha vuelto a poner");
         }
     }
 
@@ -514,7 +514,7 @@ final class Tren {
             } catch (Throwable fallo) {
                 if (!avisoCambio) {
                     avisoCambio = true;
-                    Registro.R.log(Level.WARNING, "[HS_Tren] Cambio de fase: no se pudo poner un bloque en el tren", fallo);
+                    Registro.R.log(Level.WARNING, "[OffTheRails] Cambio de fase: no se pudo poner un bloque en el tren", fallo);
                 }
             }
         }
@@ -563,7 +563,7 @@ final class Tren {
             } catch (Throwable fallo) {
                 if (!avisoMesa) {
                     avisoMesa = true;
-                    Registro.R.log(Level.WARNING, "[HS_Tren] No se pudo poner la mesa " + m.bloque() + " en el tren", fallo);
+                    Registro.R.log(Level.WARNING, "[OffTheRails] No se pudo poner la mesa " + m.bloque() + " en el tren", fallo);
                 }
             }
             it.remove();

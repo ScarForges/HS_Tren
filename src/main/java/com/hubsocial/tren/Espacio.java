@@ -98,7 +98,7 @@ final class Espacio {
             CON_SALTO.remove(pr.getUuid());
             if (!aviso) {
                 aviso = true;
-                Registro.R.log(Level.WARNING, "[HS_Tren] Espacio: no se pudo cambiar el salto", fallo);
+                Registro.R.log(Level.WARNING, "[OffTheRails] Espacio: no se pudo cambiar el salto", fallo);
             }
         }
     }

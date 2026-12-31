@@ -667,13 +667,13 @@ final class Acoso {
     private static void aviso(Throwable fallo) {
         if (!avisoFallo) {
             avisoFallo = true;
-            LOG.log(Level.WARNING, "[HS_Tren] Acoso: fallo (se sigue)", fallo);
+            LOG.log(Level.WARNING, "[OffTheRails] Acoso: fallo (se sigue)", fallo);
         }
     }
 
     static String resumen() {
-        return (activo ? "on" : "off") + "; " + (ataque == null ? "sin ataque, pedidos " + COLA.size()
-                : "en curso: " + ataque.getClass().getSimpleName()) + "; Megagobliterator " + (cameo != null && cameo.viva() ? "a la vista (" + dados + " impactos)" : "no")
-                + "; andanadas " + andanadas + ", cohetes " + cohetes + ", rayos " + rayos + "; golpes " + impactos + ", esquivados " + esquivados;
+        return (activo ? "on" : "off") + "; " + (ataque == null ? "no attack, queued " + COLA.size()
+                : "running: " + ataque.getClass().getSimpleName()) + "; Megagobliterator " + (cameo != null && cameo.viva() ? "in sight (" + dados + " hits)" : "no")
+                + "; volleys " + andanadas + ", rockets " + cohetes + ", beams " + rayos + "; hits " + impactos + ", dodged " + esquivados;
     }
 }

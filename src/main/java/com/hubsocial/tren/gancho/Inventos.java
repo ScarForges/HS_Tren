@@ -125,7 +125,7 @@ final class Inventos {
             return TREN.get(n).invoke(null, a);
         } catch (ClassNotFoundException viejo) {
             sinTren = true;
-            Bloques.log("[HS_TrenGancho] HS_Tren sin Enlace (version vieja): los inventos trabajan a medias");
+            Bloques.log("[OffTheRails] HS_Tren sin Enlace (version vieja): los inventos trabajan a medias");
         } catch (Throwable t) {
             Pulido.aviso1("enlace-" + n, "Enlace." + n + ": " + (t.getCause() == null ? t : t.getCause()));
         }

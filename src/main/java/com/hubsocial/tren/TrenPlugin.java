@@ -39,18 +39,18 @@ public final class TrenPlugin extends JavaPlugin {
         try {
             getEntityStoreRegistry().registerSystem(new VidaTren.Inmortal());
         } catch (Throwable fallo) {
-            LOG.log(Level.WARNING, "[HS_Tren] Filtro de daño de la nave no aceptado: los jugadores podran morir en la nave", fallo);
+            LOG.log(Level.WARNING, "[OffTheRails] Filtro de daño de la nave no aceptado: los jugadores podran morir en la nave", fallo);
         }
         try {
             getEntityStoreRegistry().registerSystem(new Jefe.Escudo());
         } catch (Throwable fallo) {
-            LOG.log(Level.WARNING, "[HS_Tren] Filtro de escudo del jefe no aceptado", fallo);
+            LOG.log(Level.WARNING, "[OffTheRails] Filtro de escudo del jefe no aceptado", fallo);
         }
         try {
             getEntityStoreRegistry().registerSystem(new Privadas());
             Privadas.activo = true;
         } catch (Throwable fallo) {
-            LOG.log(Level.WARNING, "[HS_Tren] Filtro de visibilidad no aceptado: el menu de Cubi lo veran todos", fallo);
+            LOG.log(Level.WARNING, "[OffTheRails] Filtro de visibilidad no aceptado: el menu de Cubi lo veran todos", fallo);
         }
         getEventRegistry().registerGlobal(PlayerReadyEvent.class, TrenPlugin::alEntrar);
         getEventRegistry().registerGlobal(PlayerDisconnectEvent.class, TrenPlugin::alSalir);
@@ -59,7 +59,7 @@ public final class TrenPlugin extends JavaPlugin {
         try {
             getEventRegistry().register(PlayerMouseButtonEvent.class, Nave::clic);
         } catch (Throwable fallo) {
-            LOG.log(Level.WARNING, "[HS_Tren] Sin clics de raton: la nave disparara sola al apuntar", fallo);
+            LOG.log(Level.WARNING, "[OffTheRails] Sin clics de raton: la nave disparara sola al apuntar", fallo);
         }
         getEventRegistry().register(AllWorldsLoadedEvent.class, e -> CompletableFuture.delayedExecutor(5, TimeUnit.SECONDS).execute(() -> {
             if (!Partida.P.iniciada) {
@@ -71,18 +71,6 @@ public final class TrenPlugin extends JavaPlugin {
             }
         }));
         com.hubsocial.tren.gancho.ModuloGancho.setup(this);
-        if ("1".equals(System.getProperty("hs.tren.sonda"))) {
-            try {
-                getEntityStoreRegistry().registerSystem((com.hypixel.hytale.component.system.ISystem<com.hypixel.hytale.server.core.universe.world.storage.EntityStore>)
-                        Class.forName("com.hubsocial.tren.EspiaBorrado").getDeclaredConstructor().newInstance());
-                var m = Class.forName("com.hubsocial.tren.SondaTren").getDeclaredMethod("lanzar");
-                m.setAccessible(true);
-                m.invoke(null);
-                LOG.info("[HS_Tren] sonda de banco lanzada");
-            } catch (Throwable fallo) {
-                LOG.log(Level.WARNING, "[HS_Tren] -Dhs.tren.sonda=1 pero no hay sonda en este jar", fallo);
-            }
-        }
     }
 
     private int marcaDespegue() {
@@ -98,12 +86,12 @@ public final class TrenPlugin extends JavaPlugin {
                 if (f != null && java.nio.file.Files.isRegularFile(f)) {
                     java.util.regex.Matcher m = java.util.regex.Pattern.compile("fase\\s*=\\s*(\\d)").matcher(java.nio.file.Files.readString(f));
                     int fase = Math.max(1, Math.min(5, m.find() ? Integer.parseInt(m.group(1)) : Despegue.FASE_PRUEBA));
-                    LOG.log(Level.INFO, "[HS_Tren] Mundo de prueba del salto al Espacio (" + f + "): cada partida empieza antes de la rampa con el tren de la fase " + fase);
+                    LOG.log(Level.INFO, "[OffTheRails] Mundo de prueba del salto al Espacio (" + f + "): cada partida empieza antes de la rampa con el tren de la fase " + fase);
                     return fase;
                 }
             }
         } catch (Throwable fallo) {
-            LOG.log(Level.WARNING, "[HS_Tren] No se pudo leer la marca del mundo de prueba del despegue", fallo);
+            LOG.log(Level.WARNING, "[OffTheRails] No se pudo leer la marca del mundo de prueba del despegue", fallo);
         }
         return 0;
     }
@@ -148,7 +136,7 @@ public final class TrenPlugin extends JavaPlugin {
                     pa.llevarAlTren(pr, null);
                 }
             } catch (Throwable fallo) {
-                LOG.log(Level.WARNING, "[HS_Tren] Fallo al entrar en " + mundo.getName(), fallo);
+                LOG.log(Level.WARNING, "[OffTheRails] Fallo al entrar en " + mundo.getName(), fallo);
             }
         });
     }

@@ -6,7 +6,7 @@ The train is made of blocks and you can walk around on it while it moves. Hook m
 
 ## How to play
 
-Put the jar from `release` in the `mods` folder of a new world and join. The train starts on its own.
+Put [OffTheRails-0.50.5.jar](release/OffTheRails-0.50.5.jar) in the `mods` folder of a new world and join. The train starts on its own.
 
 - `F` to use the boiler, the lever and the benches
 - Click to throw the grapple

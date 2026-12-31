@@ -161,10 +161,10 @@ final class Inclina {
             pruebaPaso = paso;
             boolean cabeza = j.tren.portador != null && j.tren.portador.isValid()
                     && st.getComponent(j.tren.portador, HeadRotation.getComponentType()) != null;
-            String txt = "[Tren] PRUEBA DE GIRO " + (paso + 1) + "/6: " + (paso < 3 ? "CUERPO" : "CABEZA") + " del portador, eje "
-                    + EJES[paso % 3] + ", " + Math.round(Math.toDegrees(PRUEBA_ANG)) + " grados durante " + (int) PRUEBA_GIRADO
-                    + " s. ¿Gira el tren?" + (paso >= 3 && !cabeza ? " (OJO: el portador no tiene cabeza)" : "");
-            Registro.R.log(Level.INFO, "[HS_Tren] " + txt);
+            String txt = "[Train] TURN TEST " + (paso + 1) + "/6: " + (paso < 3 ? "BODY" : "HEAD") + " axis "
+                    + EJES[paso % 3] + ", " + Math.round(Math.toDegrees(PRUEBA_ANG)) + " degrees for " + (int) PRUEBA_GIRADO
+                    + " s" + (paso >= 3 && !cabeza ? " (no head)" : "");
+            Registro.R.log(Level.INFO, "[OffTheRails] " + txt);
             try {
                 for (PlayerRef pr : Universe.get().getPlayers()) {
                     pr.sendMessage(Message.raw(txt));
@@ -216,8 +216,8 @@ final class Inclina {
     }
 
     static String resumen() {
-        return "los grids giran: " + (giran ? "on" : "off") + "; cabeza alabeo " + grados(alabeo) + ", guiñada " + grados(guinada) + ", cabeceo " + grados(cabeceo)
-                + "; giros mandados " + aplicados + (reloj < pruebaHasta ? " (PRUEBA)" : "");
+        return "grids turn: " + (giran ? "on" : "off") + "; head roll " + grados(alabeo) + ", yaw " + grados(guinada) + ", pitch " + grados(cabeceo)
+                + "; turns sent " + aplicados + (reloj < pruebaHasta ? " (TEST)" : "");
     }
 
     private static String grados(double r) {

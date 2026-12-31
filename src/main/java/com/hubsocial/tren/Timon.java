@@ -107,9 +107,9 @@ final class Timon {
         basePitch = crudoPitch;
         vuelta = Math.abs(Nave.angulo(crudoYaw - yaw)) > Math.PI / 2;
         alReves = vuelta && Math.abs(-crudoPitch - pitch) < Math.abs(crudoPitch - pitch);
-        Registro.R.log(Level.INFO, String.format(Locale.ROOT, "[HS_Tren] Timon de %s: camara %d a %.2f/%.2f, la mirada llega %.2f/%.2f por %s%s%s",
-                pr.getUsername(), vista, yaw, pitch, crudoYaw, crudoPitch, porRed ? "la red" : "la cabeza", vuelta ? ", dada la vuelta" : "",
-                alReves ? " y al reves" : ""));
+        Registro.R.log(Level.INFO, String.format(Locale.ROOT, "[OffTheRails] Timon de %s: camara %d a %.2f/%.2f, la mirada llega %.2f/%.2f por %s%s%s",
+                pr.getUsername(), vista, yaw, pitch, crudoYaw, crudoPitch, porRed ? "la red" : "la cabeza", vuelta ? ", turned" : "",
+                alReves ? ", inverted" : ""));
     }
 
     private double cuenta() {
@@ -219,7 +219,7 @@ final class Timon {
     }
 
     synchronized String resumen() {
-        return String.format(Locale.ROOT, "camara %d%s, mirada %.2f/%.2f (llega %.2f/%.2f, %d por la red%s%s%s)", vista, vista != ORBITA ? "" : cautiva ? " via B" : " via A", yaw, pitch, crudoYaw, crudoPitch,
-                llegadas, movida ? ", se mueve" : ", QUIETA", vuelta ? ", dada la vuelta" : "", alReves ? " y al reves" : "");
+        return String.format(Locale.ROOT, "camera %d%s, look %.2f/%.2f (received %.2f/%.2f, %d packets%s%s%s)", vista, vista != ORBITA ? "" : cautiva ? " via B" : " via A", yaw, pitch, crudoYaw, crudoPitch,
+                llegadas, movida ? ", moving" : ", still", vuelta ? ", turned" : "", alReves ? ", inverted" : "");
     }
 }

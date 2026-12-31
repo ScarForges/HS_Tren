@@ -178,7 +178,7 @@ final class GlobosGoblin {
         } catch (Throwable fallo) {
             if (!avisoFallo) {
                 avisoFallo = true;
-                LOG.log(Level.WARNING, "[HS_Tren] Globos goblin: fallo (se sigue)", fallo);
+                LOG.log(Level.WARNING, "[OffTheRails] Globos goblin: fallo (se sigue)", fallo);
             }
         }
     }
@@ -284,7 +284,7 @@ final class GlobosGoblin {
         if (m == null) {
             if (!avisoModelo) {
                 avisoModelo = true;
-                LOG.log(Level.WARNING, "[HS_Tren] Voladores: falta el modelo " + MODELOS[tipo] + " (no salen)");
+                LOG.log(Level.WARNING, "[OffTheRails] Voladores: falta el modelo " + MODELOS[tipo] + " (no salen)");
             }
             return null;
         }
@@ -472,7 +472,7 @@ final class GlobosGoblin {
     }
 
     static String resumen() {
-        return (activo ? "on" : "off") + "; en vuelo " + VIVOS.size() + "; salidos " + salidos + ", derribados " + caidos + ", bombas " + bombas
-                + "; rocas " + ROCAS.size() + ", choques " + choques;
+        return (activo ? "on" : "off") + "; flying " + VIVOS.size() + "; spawned " + salidos + ", shot down " + caidos + ", bombs " + bombas
+                + "; rocks " + ROCAS.size() + ", hits " + choques;
     }
 }

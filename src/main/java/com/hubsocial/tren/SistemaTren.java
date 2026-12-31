@@ -31,13 +31,13 @@ final class SistemaTren extends TickingSystem<EntityStore> {
             Tren tren = j.tren;
             if (!tren.portador.isValid()) {
                 Juego.PARTIDAS.remove(mundo, j);
-                LOG.log(Level.WARNING, "[HS_Tren] El tren de " + mundo.getName() + " desaparecio: partida nueva");
+                LOG.log(Level.WARNING, "[OffTheRails] El tren de " + mundo.getName() + " desaparecio: partida nueva");
                 j.retirado = true;
                 mundo.execute(() -> {
                     try {
                         j.terminar();
                     } catch (Throwable fallo) {
-                        LOG.log(Level.WARNING, "[HS_Tren] No se pudo limpiar la partida sin tren", fallo);
+                        LOG.log(Level.WARNING, "[OffTheRails] No se pudo limpiar la partida sin tren", fallo);
                     }
                 });
                 Partida pa = Partida.P;
@@ -114,7 +114,7 @@ final class SistemaTren extends TickingSystem<EntityStore> {
                     } catch (Throwable fallo) {
                         if (!avisadoExtra) {
                             avisadoExtra = true;
-                            LOG.log(Level.WARNING, "[HS_Tren] Fallo en el arrastre de HS_TrenGancho", fallo);
+                            LOG.log(Level.WARNING, "[OffTheRails] Fallo en el arrastre de HS_TrenGancho", fallo);
                         }
                     }
                 }
@@ -174,7 +174,7 @@ final class SistemaTren extends TickingSystem<EntityStore> {
     private void avisar(Throwable fallo) {
         if (!avisadoFallo) {
             avisadoFallo = true;
-            LOG.log(Level.WARNING, "[HS_Tren] Fallo en el tick del tren", fallo);
+            LOG.log(Level.WARNING, "[OffTheRails] Fallo en el tick del tren", fallo);
         }
     }
 }

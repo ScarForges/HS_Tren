@@ -51,9 +51,5 @@ final class Ajustes {
 
     static volatile float escalaCarga = 3.0f;
 
-    static boolean sabotaje() {
-        return "1".equals(System.getProperty("hs.gancho.sabotaje"));
-    }
-
-    static volatile boolean traza = "1".equals(System.getProperty("hs.gancho.autoprueba"));
+    static volatile boolean traza = "1".equals(System.getProperty("hs.gancho.traza"));
 }

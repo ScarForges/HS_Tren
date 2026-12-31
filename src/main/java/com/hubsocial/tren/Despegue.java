@@ -147,7 +147,7 @@ final class Despegue {
         abordo(j, p, st);
         tren.salto.escala = 1;
         hechos++;
-        LOG.log(Level.INFO, "[HS_Tren] Despegue: empieza la secuencia con el frente en x=" + (int) fr + " a " + String.format("%.1f", v) + " b/s");
+        LOG.log(Level.INFO, "[OffTheRails] Despegue: empieza la secuencia con el frente en x=" + (int) fr + " a " + String.format("%.1f", v) + " b/s");
         Efectos.turbo(tren, j.mundo);
         sigTraca = 0;
         latidos = 0;
@@ -272,7 +272,7 @@ final class Despegue {
                 }
             }
         } catch (Throwable fallo) {
-            LOG.log(Level.WARNING, "[HS_Tren] Despegue: fallo (se corta la secuencia)", fallo);
+            LOG.log(Level.WARNING, "[OffTheRails] Despegue: fallo (se corta la secuencia)", fallo);
             acabar(j);
         }
     }
@@ -293,7 +293,7 @@ final class Despegue {
                 t.salto.soltarGuion();
             }
         }
-        LOG.log(Level.INFO, "[HS_Tren] Despegue: secuencia acabada (" + (int) reloj + " s, " + rescatados + " rescates en total)");
+        LOG.log(Level.INFO, "[OffTheRails] Despegue: secuencia acabada (" + (int) reloj + " s, " + rescatados + " rescates en total)");
     }
 
     static void olvidar(Tren t) {
@@ -395,7 +395,7 @@ final class Despegue {
             }
         };
         if (Planos.corte(j, st, c) == 0 && n == 1) {
-            LOG.log(Level.INFO, "[HS_Tren] Despegue: nadie a bordo para los planos (la secuencia sigue igual)");
+            LOG.log(Level.INFO, "[OffTheRails] Despegue: nadie a bordo para los planos (la secuencia sigue igual)");
         }
     }
 
@@ -510,7 +510,7 @@ final class Despegue {
     }
 
     static String resumen() {
-        return "despegues=" + hechos + " cortes=" + cortes + " rescates=" + rescatados + (paso != null ? " EN CURSO (" + paso + ", corte " + corte + ")" : "")
-                + " · mundo de prueba=" + (marca > 0 ? "si (fase " + marca + ")" : "no");
+        return "launches=" + hechos + " cuts=" + cortes + " rescues=" + rescatados + (paso != null ? " RUNNING (" + paso + ", cut " + corte + ")" : "")
+                + " · test world=" + (marca > 0 ? "yes (stage " + marca + ")" : "no");
     }
 }

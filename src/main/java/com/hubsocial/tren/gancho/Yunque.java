@@ -291,7 +291,7 @@ final class Yunque {
         e.oleada = 0;
         sonidoVar(st, Pulido.SND_COGER, punto(e, LARGO_MARTILLO, TABLERO + 0.4, 0.05), 0.35f, 1.25f);
         TrenCubi.evento(e.w, h == GANCHO ? "mesa_gancho" : "mejora:" + ID[h]);
-        Bloques.log("[HS_TrenGancho] mesa: " + pr.getUsername() + " mejora " + ID[h] + " (" + T.es(antes.ahora()) + " -> " + T.es(antes.luego()) + ")");
+        Bloques.log("[OffTheRails] mesa: " + pr.getUsername() + " mejora " + ID[h] + " (" + T.es(antes.ahora()) + " -> " + T.es(antes.luego()) + ")");
     }
 
     static List<Taller.Ficha> fichas(Escena e, Store<EntityStore> st, PlayerRef pr) {

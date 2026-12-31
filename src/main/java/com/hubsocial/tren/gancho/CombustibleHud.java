@@ -81,7 +81,7 @@ final class CombustibleHud {
                 }
                 ULTIMO.put(pr.getUuid(), k);
             } catch (Throwable t) {
-                Bloques.aviso("[HS_TrenGancho] HUD de combustible: no se pudo mostrar", t);
+                Bloques.aviso("[OffTheRails] HUD de combustible: no se pudo mostrar", t);
             }
         }
     }

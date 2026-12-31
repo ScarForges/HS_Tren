@@ -351,7 +351,7 @@ final class MejorasTren {
                 }
             }
         } catch (IOException e) {
-            Bloques.aviso("[HS_TrenGancho] No se pudieron leer las mejoras del tren", e);
+            Bloques.aviso("[OffTheRails] No se pudieron leer las mejoras del tren", e);
         }
     }
 
@@ -372,7 +372,7 @@ final class MejorasTren {
             out.close();
             Files.move(tmp, f, java.nio.file.StandardCopyOption.REPLACE_EXISTING);
         } catch (IOException e) {
-            Bloques.aviso("[HS_TrenGancho] No se pudieron guardar las mejoras del tren", e);
+            Bloques.aviso("[OffTheRails] No se pudieron guardar las mejoras del tren", e);
         }
     }
 }

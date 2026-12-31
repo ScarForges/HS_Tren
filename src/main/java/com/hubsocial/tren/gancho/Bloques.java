@@ -35,7 +35,7 @@ final class Bloques {
         return IDS.computeIfAbsent(nombre, n -> {
             int i = BlockType.getAssetMap().getIndex(n);
             if (i <= 0) {
-                aviso("[HS_TrenGancho] El bloque " + n + " no existe", null);
+                aviso("[OffTheRails] El bloque " + n + " no existe", null);
                 return 0;
             }
             return i;

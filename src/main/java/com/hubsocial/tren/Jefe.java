@@ -463,7 +463,7 @@ final class Jefe {
                 try {
                     e.accion().accept(this);
                 } catch (Throwable fallo) {
-                    LOG.log(Level.WARNING, "[HS_Tren] Jefe: fallo en un ataque", fallo);
+                    LOG.log(Level.WARNING, "[OffTheRails] Jefe: fallo en un ataque", fallo);
                 }
             }
         }
@@ -517,7 +517,7 @@ final class Jefe {
     private void apuntar() {
         int[] n = {tocados, criticos, cogidos, devueltos, esquivados, j.vidaTren.recibidos()};
         if (vuelta > 0 && reloj - actoT > 0.2) {
-            LOG.log(Level.INFO, String.format(java.util.Locale.ROOT, "[HS_Tren] Jefe: fase %d vuelta %d %s: %.1f s; vida %.1f -> %.1f %%; cañonazos %d (%d al pecho),"
+            LOG.log(Level.INFO, String.format(java.util.Locale.ROOT, "[OffTheRails] Jefe: fase %d vuelta %d %s: %.1f s; vida %.1f -> %.1f %%; cañonazos %d (%d al pecho),"
                             + " dorados cogidos %d, devueltos %d; esquivados %d, golpes al tren %d; fase %.0f s, ayuda x%.1f", fase, vuelta, duelo != null ? "DUELO" : acto,
                     reloj - actoT, actoVida * 100, vidaFrac * 100, n[0] - actoCuenta[0], n[1] - actoCuenta[1], n[2] - actoCuenta[2], n[3] - actoCuenta[3],
                     n[4] - actoCuenta[4], n[5] - actoCuenta[5], tFase, ayuda()));
@@ -713,7 +713,7 @@ final class Jefe {
     }
 
     private void reventon() {
-        LOG.log(Level.INFO, "[HS_Tren] Jefe: fase " + fase + " a los " + Math.round(tFase) + " s: le revienta un cohete suyo y pasa");
+        LOG.log(Level.INFO, "[OffTheRails] Jefe: fase " + fase + " a los " + Math.round(tFase) + " s: le revienta un cohete suyo y pasa");
         particula(Tiros.P_BARRIL, mundoDe(boca(99)), 1.6f);
         escalon();
         ponerVida(finFase());
@@ -1193,7 +1193,7 @@ final class Jefe {
         duelo = new Duelo();
         cargarDuelo(store);
         j.titularTodos(T.r("hstren.jefe.duelo"), T.r("hstren.jefe.duelo.sub"));
-        LOG.log(Level.INFO, "[HS_Tren] Jefe: choque de rayos");
+        LOG.log(Level.INFO, "[OffTheRails] Jefe: choque de rayos");
     }
 
     private void cargarDuelo(Store<EntityStore> store) {
@@ -1508,7 +1508,7 @@ final class Jefe {
                 store.putComponent(ref, ModelComponent.getComponentType(), new ModelComponent(m));
             }
         } catch (Throwable fallo) {
-            LOG.log(Level.WARNING, "[HS_Tren] Jefe: no se pudo cambiar su modelo", fallo);
+            LOG.log(Level.WARNING, "[OffTheRails] Jefe: no se pudo cambiar su modelo", fallo);
         }
     }
 
@@ -1593,7 +1593,7 @@ final class Jefe {
                 pr.getPacketHandler().writeNoCache(new UpdateBossBar(id, Message.raw(texto).getFormattedMessage(), false, dura, prog));
                 barraUltima.put(u, k);
             } catch (Throwable fallo) {
-                LOG.log(Level.WARNING, "[HS_Tren] Jefe: no se pudo mandar la barra de jefe", fallo);
+                LOG.log(Level.WARNING, "[OffTheRails] Jefe: no se pudo mandar la barra de jefe", fallo);
             }
         }
     }
@@ -1646,7 +1646,7 @@ final class Jefe {
         Entidades.efecto(st, ref, FX_AVERIA, false);
         entrar(Acto.ESQUIVA, true);
         guionSig = reloj + 3.5;
-        LOG.log(Level.INFO, "[HS_Tren] " + NOMBRE + ": el tren cayo en la fase " + fase + "; sigue con " + Math.round(vidaFrac * 100) + " % de vida");
+        LOG.log(Level.INFO, "[OffTheRails] " + NOMBRE + ": el tren cayo en la fase " + fase + "; sigue con " + Math.round(vidaFrac * 100) + " % de vida");
     }
 
     private void ponerVida(double frac) {
@@ -1659,7 +1659,7 @@ final class Jefe {
                 vidaFrac = (float) frac;
             }
         } catch (Throwable fallo) {
-            LOG.log(Level.WARNING, "[HS_Tren] Jefe: no se pudo poner su vida", fallo);
+            LOG.log(Level.WARNING, "[OffTheRails] Jefe: no se pudo poner su vida", fallo);
         }
     }
 
@@ -1678,10 +1678,10 @@ final class Jefe {
             int idx = npc == null ? -1 : npc.getIndex(ROL);
             if (idx < 0) {
                 if (intentos++ == 0) {
-                    LOG.log(Level.WARNING, "[HS_Tren] Jefe: no existe el rol " + ROL);
+                    LOG.log(Level.WARNING, "[OffTheRails] Jefe: no existe el rol " + ROL);
                 }
                 if (++sinRol >= SIN_ROL_MAX) {
-                    LOG.log(Level.SEVERE, "[HS_Tren] Jefe: sin el rol " + ROL + " no hay combate: se da la partida por ganada");
+                    LOG.log(Level.SEVERE, "[OffTheRails] Jefe: sin el rol " + ROL + " no hay combate: se da la partida por ganada");
                     victoria(store);
                 }
                 return;
@@ -1719,10 +1719,10 @@ final class Jefe {
             } else {
                 Aros.a2(j, S_CUERNO, 1f, 1f);
             }
-            LOG.log(Level.INFO, "[HS_Tren] Jefe: " + ROL + " aparece en " + j.mundo.getName() + " (fase " + fase + ")");
+            LOG.log(Level.INFO, "[OffTheRails] Jefe: " + ROL + " aparece en " + j.mundo.getName() + " (fase " + fase + ")");
         } catch (Throwable fallo) {
             if (intentos++ == 0) {
-                LOG.log(Level.WARNING, "[HS_Tren] Jefe: no se pudo crear " + ROL, fallo);
+                LOG.log(Level.WARNING, "[OffTheRails] Jefe: no se pudo crear " + ROL, fallo);
             }
             sinAparecer(store);
         }
@@ -1730,7 +1730,7 @@ final class Jefe {
 
     private void sinAparecer(Store<EntityStore> store) {
         if (++sinRol >= SIN_ROL_MAX) {
-            LOG.log(Level.SEVERE, "[HS_Tren] Jefe: " + ROL + " no aparece: se da la partida por ganada");
+            LOG.log(Level.SEVERE, "[OffTheRails] Jefe: " + ROL + " no aparece: se da la partida por ganada");
             victoria(store);
         }
     }
@@ -1750,10 +1750,10 @@ final class Jefe {
             }
             preparado = true;
             EntityStatValue v = m.get(hp);
-            LOG.log(Level.INFO, "[HS_Tren] " + NOMBRE + ": " + Math.round(v.getMax()) + " de vida (" + jugadores() + " a bordo)");
+            LOG.log(Level.INFO, "[OffTheRails] " + NOMBRE + ": " + Math.round(v.getMax()) + " de vida (" + jugadores() + " a bordo)");
         } catch (Throwable fallo) {
             preparado = true;
-            LOG.log(Level.WARNING, "[HS_Tren] Jefe: no se pudo escalar la vida", fallo);
+            LOG.log(Level.WARNING, "[OffTheRails] Jefe: no se pudo escalar la vida", fallo);
         }
     }
 
@@ -1864,7 +1864,7 @@ final class Jefe {
             }
             return true;
         } catch (Throwable fallo) {
-            LOG.log(Level.WARNING, "[HS_Tren] Jefe: no se le pudo dañar", fallo);
+            LOG.log(Level.WARNING, "[OffTheRails] Jefe: no se le pudo dañar", fallo);
             return false;
         }
     }
@@ -2047,7 +2047,7 @@ final class Jefe {
                 World w = st.getExternalData().getWorld();
                 if (!Juego.PARTIDAS.containsKey(w)) {
                     if (esPalanca) {
-                        LOG.info("[HS_Tren] palanca: F en " + bid + " fuera de partida (" + (w == null ? "?" : w.getName()) + ") -> nada");
+                        LOG.info("[OffTheRails] palanca: F en " + bid + " fuera de partida (" + (w == null ? "?" : w.getName()) + ") -> nada");
                     }
                     return;
                 }
@@ -2064,14 +2064,14 @@ final class Jefe {
                             jg.jefe.usarCanon(pr, ref);
                         } else {
                             String res = jg.turbo(pr);
-                            LOG.info("[HS_Tren] palanca: " + pr.getUsername() + " -> " + res);
+                            LOG.info("[OffTheRails] palanca: " + pr.getUsername() + " -> " + res);
                         }
                     } else if (!esCanon) {
-                        LOG.info("[HS_Tren] palanca: " + pr.getUsername() + " -> sin partida o jugador no valido");
+                        LOG.info("[OffTheRails] palanca: " + pr.getUsername() + " -> sin partida o jugador no valido");
                     }
                 });
             } catch (Throwable fallo) {
-                LOG.log(Level.WARNING, "[HS_Tren] Fallo al usar el cañon o la palanca", fallo);
+                LOG.log(Level.WARNING, "[OffTheRails] Fallo al usar el cañon o la palanca", fallo);
             }
         }
     }
@@ -2128,7 +2128,7 @@ final class Jefe {
                 store.removeEntity(e, RemoveReason.REMOVE);
             }
         } catch (Throwable fallo) {
-            LOG.log(Level.WARNING, "[HS_Tren] Jefe: no se pudo quitar", fallo);
+            LOG.log(Level.WARNING, "[OffTheRails] Jefe: no se pudo quitar", fallo);
         }
         Efectos.botin(j.tren, j.mundo);
         j.asaltos.limpiar();
@@ -2143,7 +2143,7 @@ final class Jefe {
         }
         botin(store);
         Partida.P.reiniciarEn(REINICIO_VICTORIA, Partida.P.numero);
-        LOG.log(Level.INFO, "[HS_Tren] Jefe derrotado en " + j.mundo.getName() + ": nota " + nota + ", " + v.recibidos() + " golpes, "
+        LOG.log(Level.INFO, "[OffTheRails] Jefe derrotado en " + j.mundo.getName() + ": nota " + nota + ", " + v.recibidos() + " golpes, "
                 + v.perdidas() + " vidas, " + cogidos + " cohetes cogidos, " + devueltos + " devueltos, " + esquivados + " esquivados");
     }
 
@@ -2172,7 +2172,7 @@ final class Jefe {
                     }
                 }
             } catch (Throwable fallo) {
-                LOG.log(Level.WARNING, "[HS_Tren] Jefe: no se pudo dar el botin a " + pr.getUsername(), fallo);
+                LOG.log(Level.WARNING, "[OffTheRails] Jefe: no se pudo dar el botin a " + pr.getUsername(), fallo);
             }
             j.tituloLuego(pr, T.r("hstren.premio.jefe"), sb.length() == 0 ? T.r("hstren.premio.lleno") : sb.toString(), BOTIN_TRAS);
         }
@@ -2222,7 +2222,7 @@ final class Jefe {
             try {
                 ref.getStore().removeEntity(ref, RemoveReason.REMOVE);
             } catch (Throwable fallo) {
-                LOG.log(Level.WARNING, "[HS_Tren] Jefe: no se pudo quitar", fallo);
+                LOG.log(Level.WARNING, "[OffTheRails] Jefe: no se pudo quitar", fallo);
             }
         }
         ref = null;
@@ -2313,7 +2313,7 @@ final class Jefe {
         int i = SONIDOS.computeIfAbsent(id, n -> {
             int k = SoundEvent.getAssetMap().getIndex(n);
             if (k < 0) {
-                LOG.log(Level.WARNING, "[HS_Tren] Jefe: falta el sonido " + n);
+                LOG.log(Level.WARNING, "[OffTheRails] Jefe: falta el sonido " + n);
             }
             return k;
         });

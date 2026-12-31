@@ -78,7 +78,7 @@ final class NaveHud {
                     try {
                         hm.hideHudComponents(pr, antes.toArray(new HudComponent[0]));
                     } catch (Throwable fallo) {
-                        LOG.log(Level.WARNING, "[HS_Tren] HUD de la nave: no se pudo ocultar el HUD vanilla", fallo);
+                        LOG.log(Level.WARNING, "[OffTheRails] HUD de la nave: no se pudo ocultar el HUD vanilla", fallo);
                     }
                 }
             }
@@ -95,7 +95,7 @@ final class NaveHud {
             }
             ULTIMO.put(u, v);
         } catch (Throwable fallo) {
-            Registro.R.log(Level.WARNING, "[HS_Tren] HUD de la nave: no se pudo actualizar", fallo);
+            Registro.R.log(Level.WARNING, "[OffTheRails] HUD de la nave: no se pudo actualizar", fallo);
         }
     }
 
@@ -124,17 +124,17 @@ final class NaveHud {
                     hm.removeCustomHud(pr, KEY);
                 }
             } catch (Throwable fallo) {
-                LOG.log(Level.WARNING, "[HS_Tren] HUD de la nave: no se pudo quitar", fallo);
+                LOG.log(Level.WARNING, "[OffTheRails] HUD de la nave: no se pudo quitar", fallo);
             }
             if (antes != null && !antes.isEmpty()) {
                 try {
                     hm.showHudComponents(pr, antes.toArray(new HudComponent[0]));
                 } catch (Throwable fallo) {
-                    LOG.log(Level.WARNING, "[HS_Tren] HUD de la nave: no se pudo devolver el HUD vanilla", fallo);
+                    LOG.log(Level.WARNING, "[OffTheRails] HUD de la nave: no se pudo devolver el HUD vanilla", fallo);
                 }
             }
         } catch (Throwable fallo) {
-            LOG.log(Level.WARNING, "[HS_Tren] HUD de la nave: fallo al quitar", fallo);
+            LOG.log(Level.WARNING, "[OffTheRails] HUD de la nave: fallo al quitar", fallo);
         }
     }
 

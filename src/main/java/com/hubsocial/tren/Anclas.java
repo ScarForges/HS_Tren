@@ -58,7 +58,7 @@ final class Anclas {
             var cs = mundo.getChunkStore();
             var g = cs.getStore().getResource(ChunkStore.SAVE_RESOURCE);
             Runtime r = Runtime.getRuntime();
-            Registro.R.info("[HS_Tren] cargado en x " + (int) x + ": " + cs.getLoadedChunksCount() + " columnas, " + ancladas.size() + " anclas, guardando "
+            Registro.R.info("[OffTheRails] cargado en x " + (int) x + ": " + cs.getLoadedChunksCount() + " columnas, " + ancladas.size() + " anclas, guardando "
                     + g.getInFlightSaveCount() + "/" + g.getMaxInFlightSaves() + ", cola " + g.getQueueDepth() + ", secciones por guardar "
                     + g.getDirtySectionsBacklog() + ", detras " + detras + " columnas (" + olvidadas + " secciones sin guardar), memoria " + (r.totalMemory() - r.freeMemory() >> 20) + " MB");
         } catch (Throwable sinDatos) {
@@ -115,7 +115,7 @@ final class Anclas {
             detras = n;
         } catch (Throwable fallo) {
             olvidoEn = ahora + 60_000;
-            Registro.R.log(java.util.logging.Level.WARNING, "[HS_Tren] No se pudo soltar lo de detras del tren", fallo);
+            Registro.R.log(java.util.logging.Level.WARNING, "[OffTheRails] No se pudo soltar lo de detras del tren", fallo);
         }
     }
 
@@ -326,13 +326,13 @@ final class Anclas {
             a.actualizar(x);
             if (System.currentTimeMillis() > aviso[0]) {
                 aviso[0] += 30_000;
-                Registro.R.info("[HS_Tren] Preparando " + w.getName() + " (" + (System.currentTimeMillis() - inicio) / 1000 + " s): "
+                Registro.R.info("[OffTheRails] Preparando " + w.getName() + " (" + (System.currentTimeMillis() - inicio) / 1000 + " s): "
                         + a.ancladas.size() + " anclas, faltan " + a.pedidas);
             }
             progreso = a.ancladasArranque(x) + "/6";
             if (a.anclada(x) && a.anclada(x + 32) && a.anclada(x - 32) || System.currentTimeMillis() > fin) {
                 a.arranque = false;
-                Registro.R.info("[HS_Tren] " + w.getName() + " listo para el tren en " + (System.currentTimeMillis() - inicio) / 1000 + " s");
+                Registro.R.info("[OffTheRails] " + w.getName() + " listo para el tren en " + (System.currentTimeMillis() - inicio) / 1000 + " s");
                 a.mantener(x);
                 listo.complete(a);
             } else {

@@ -62,7 +62,7 @@ final class Cinematica {
             long s = (System.currentTimeMillis() - t0) / 1000;
             if (listos >= total || s >= PREPARA_MAX_S) {
                 avisar(T.t("hstren.cine.listo", "listos", listos, "total", total, "s", s));
-                Registro.R.log(Level.INFO, "[HS_Tren] Cinematica: escenarios " + listos + "/" + total + " en " + s + " s");
+                Registro.R.log(Level.INFO, "[OffTheRails] Cinematica: escenarios " + listos + "/" + total + " en " + s + " s");
                 synchronized (Cinematica.class) {
                     if (gen != generacion || !preparando) {
                         return;
@@ -133,7 +133,7 @@ final class Cinematica {
         Acto a = ACTOS[idx];
         viejo = Partida.P.activo;
         esperandoCambio = true;
-        Registro.R.log(Level.INFO, "[HS_Tren] Cinematica acto " + (idx + 1) + "/" + ACTOS.length + ": " + T.es(a.titulo));
+        Registro.R.log(Level.INFO, "[OffTheRails] Cinematica acto " + (idx + 1) + "/" + ACTOS.length + ": " + T.es(a.titulo));
         Partida.P.cambiarActoCinematica(a.tramo, a.x, a.fase);
     }
 

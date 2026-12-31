@@ -71,7 +71,7 @@ final class Ambiente {
                     MIOS.add(l[i]);
                 }
                 if (!id.equals(l[i])) {
-                    Registro.R.log(Level.WARNING, "[HS_Tren] Ambiente: falta el clima " + id + " (va " + l[i] + ")");
+                    Registro.R.log(Level.WARNING, "[OffTheRails] Ambiente: falta el clima " + id + " (va " + l[i] + ")");
                 }
             }
             ELEGIDO[n] = l;
@@ -145,7 +145,7 @@ final class Ambiente {
         } catch (Throwable fallo) {
             if (!aviso) {
                 aviso = true;
-                Registro.R.log(Level.WARNING, "[HS_Tren] Ambiente: no se pudo poner el clima del bioma", fallo);
+                Registro.R.log(Level.WARNING, "[OffTheRails] Ambiente: no se pudo poner el clima del bioma", fallo);
             }
         }
     }

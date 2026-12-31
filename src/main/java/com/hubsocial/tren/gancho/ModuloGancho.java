@@ -28,13 +28,8 @@ public final class ModuloGancho {
         MejorasTren.cargar(mod.getDataDirectory());
         boolean tren = AccesoTren.preparar();
         boolean mesaTren = TrenMesa.preparar();
-        Bloques.log("[HS_TrenGancho] " + VERSION + " ACTIVO (montones junto a la via + gancho HS_Gancho + caldera y combustible del tren + mesa de mejora HS_Gancho_Mesa (niveles 0-" + Mejoras.MAXIMO + "); tren leido="
-                + tren + "; mesa en el tren=" + mesaTren + (Ajustes.sabotaje() ? "; SABOTAJE" : "") + ")");
-        if ("1".equals(System.getProperty("hs.gancho.autoprueba"))) {
-            Thread t = new Thread(ModuloGancho::autopruebaBanco, "HS_TrenGancho-banco");
-            t.setDaemon(true);
-            t.start();
-        }
+        Bloques.log("[OffTheRails] " + VERSION + " ACTIVO (montones junto a la via + gancho HS_Gancho + caldera y combustible del tren + mesa de mejora HS_Gancho_Mesa (niveles 0-" + Mejoras.MAXIMO + "); tren leido="
+                + tren + "; mesa en el tren=" + mesaTren + ")");
     }
 
     public static void start() {
@@ -66,23 +61,5 @@ public final class ModuloGancho {
 
     public static void cajaFuera(World w, Object caja) {
         Cajas.quitar(w, (Cajas.Caja) caja);
-    }
-
-    private static void autopruebaBanco() {
-        try {
-            for (int i = 0; i < 120; i++) {
-                Thread.sleep(1000);
-                Universe u = Universe.get();
-                World w = u == null ? null : u.getDefaultWorld();
-                if (w != null && i >= 15) {
-                    Bloques.log("[HS_TrenGancho] autoprueba de banco en " + w.getName());
-                    Autoprueba.lanzar(w, 0, 0, Bloques::log);
-                    return;
-                }
-            }
-            Bloques.log("AUTOPRUEBA gancho FALLA: no hay mundo por defecto");
-        } catch (InterruptedException ignorado) {
-            Thread.currentThread().interrupt();
-        }
     }
 }

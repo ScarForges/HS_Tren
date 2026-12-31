@@ -108,7 +108,7 @@ final class Musica {
         } catch (Throwable fallo) {
             if (!aviso) {
                 aviso = true;
-                Registro.R.log(Level.WARNING, "[HS_Tren] Musica: no se pudo poner (sigue la del juego)", fallo);
+                Registro.R.log(Level.WARNING, "[OffTheRails] Musica: no se pudo poner (sigue la del juego)", fallo);
             }
         }
     }

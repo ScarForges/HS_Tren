@@ -65,7 +65,7 @@ final class Escena {
                 try {
                     n.que().accept(j);
                 } catch (Throwable fallo) {
-                    Registro.R.log(Level.WARNING, "[HS_Tren] Escena: fallo en una nota del guion", fallo);
+                    Registro.R.log(Level.WARNING, "[OffTheRails] Escena: fallo en una nota del guion", fallo);
                 }
             }
         }

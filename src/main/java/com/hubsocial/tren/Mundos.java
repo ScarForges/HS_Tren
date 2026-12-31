@@ -47,7 +47,7 @@ final class Mundos {
             mapa.setViewRadiusMax(MAPA_RADIO);
             c.setWorldMapConfig(mapa);
         } catch (Throwable t) {
-            LOG.log(java.util.logging.Level.WARNING, "[HS_Tren] Sin tope de radio del mapa: " + t);
+            LOG.log(java.util.logging.Level.WARNING, "[OffTheRails] Sin tope de radio del mapa: " + t);
         }
         return u.makeWorld(nombre, u.validateWorldPath(nombre), c).thenApply(w -> {
             GenEstirado.instalar(w);
@@ -152,10 +152,10 @@ final class Mundos {
                     }
                 }));
             });
-            LOG.info("[HS_Tren] Preparando de antemano el mundo de la partida siguiente: " + nombre + " (x " + (int) x + ")");
+            LOG.info("[OffTheRails] Preparando de antemano el mundo de la partida siguiente: " + nombre + " (x " + (int) x + ")");
             return new Reserva(estructura, x, fw, fa);
         } catch (Throwable fallo) {
-            LOG.log(Level.WARNING, "[HS_Tren] No se pudo reservar el mundo de la partida siguiente", fallo);
+            LOG.log(Level.WARNING, "[OffTheRails] No se pudo reservar el mundo de la partida siguiente", fallo);
             return null;
         }
     }

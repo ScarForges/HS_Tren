@@ -64,10 +64,10 @@ final class AccesoTren {
                 fTapia = null;
             }
             listo = true;
-            Bloques.log("[HS_TrenGancho] acceso al tren OK (Juego.PARTIDAS, tren, via, estado)");
+            Bloques.log("[OffTheRails] acceso al tren OK (Juego.PARTIDAS, tren, via, estado)");
         } catch (Throwable t) {
             fallido = true;
-            Bloques.aviso("[HS_TrenGancho] No se pudo leer HS_Tren por reflexion: los montones de la via quedan apagados", t);
+            Bloques.aviso("[OffTheRails] No se pudo leer HS_Tren por reflexion: los montones de la via quedan apagados", t);
         }
         return listo;
     }
@@ -147,7 +147,7 @@ final class AccesoTren {
             return (int) m.invoke(null, x);
         } catch (Throwable t) {
             mEstacion = null;
-            Bloques.aviso("[HS_TrenGancho] Via.estacionDe de HS_Tren", t);
+            Bloques.aviso("[OffTheRails] Via.estacionDe de HS_Tren", t);
             return Integer.MIN_VALUE;
         }
     }
@@ -199,7 +199,7 @@ final class AccesoTren {
         try {
             return (boolean) m.invoke(null, w, pr);
         } catch (Throwable t) {
-            Bloques.aviso("[HS_TrenGancho] Vitrina.abrirGancho de HS_Tren", t);
+            Bloques.aviso("[OffTheRails] Vitrina.abrirGancho de HS_Tren", t);
             return false;
         }
     }
@@ -236,7 +236,7 @@ final class AccesoTren {
         try {
             return (Object[]) m.invoke(null, itemId);
         } catch (Throwable t) {
-            Bloques.aviso("[HS_TrenGancho] Vitrina.armaGancho de HS_Tren", t);
+            Bloques.aviso("[OffTheRails] Vitrina.armaGancho de HS_Tren", t);
             return null;
         }
     }
@@ -250,7 +250,7 @@ final class AccesoTren {
         try {
             m.invoke(null, w, pr, antes, sig);
         } catch (Throwable t) {
-            Bloques.aviso("[HS_TrenGancho] Vitrina.armaMejorada de HS_Tren", t);
+            Bloques.aviso("[OffTheRails] Vitrina.armaMejorada de HS_Tren", t);
         }
     }
 
@@ -285,7 +285,7 @@ final class AccesoTren {
         try {
             return (Object[]) m.invoke(null, w, pr);
         } catch (Throwable t) {
-            Bloques.aviso("[HS_TrenGancho] Vitrina.armadura de HS_Tren", t);
+            Bloques.aviso("[OffTheRails] Vitrina.armadura de HS_Tren", t);
             return null;
         }
     }
@@ -299,7 +299,7 @@ final class AccesoTren {
         try {
             return String.valueOf(m.invoke(null, w, pr));
         } catch (Throwable t) {
-            Bloques.aviso("[HS_TrenGancho] Vitrina.mejorarArmadura de HS_Tren", t);
+            Bloques.aviso("[OffTheRails] Vitrina.mejorarArmadura de HS_Tren", t);
             return "error";
         }
     }

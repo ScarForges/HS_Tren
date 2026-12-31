@@ -25,7 +25,7 @@ final class SistemaGancho extends TickingSystem<EntityStore> {
         } catch (Throwable fallo) {
             if (!avisado) {
                 avisado = true;
-                Bloques.aviso("[HS_TrenGancho] Fallo al pegar la mesa al tren", fallo);
+                Bloques.aviso("[OffTheRails] Fallo al pegar la mesa al tren", fallo);
             }
         }
         try {
@@ -33,7 +33,7 @@ final class SistemaGancho extends TickingSystem<EntityStore> {
         } catch (Throwable fallo) {
             if (!avisado) {
                 avisado = true;
-                Bloques.aviso("[HS_TrenGancho] Fallo al mover el gancho", fallo);
+                Bloques.aviso("[OffTheRails] Fallo al mover el gancho", fallo);
             }
         }
         Pend p = pend.computeIfAbsent(w, k -> new Pend());
@@ -113,7 +113,7 @@ final class SistemaGancho extends TickingSystem<EntityStore> {
             } catch (Throwable fallo) {
                 if (!avisado) {
                     avisado = true;
-                    Bloques.aviso("[HS_TrenGancho] Fallo en el tick del gancho", fallo);
+                    Bloques.aviso("[OffTheRails] Fallo en el tick del gancho", fallo);
                 }
             }
         });

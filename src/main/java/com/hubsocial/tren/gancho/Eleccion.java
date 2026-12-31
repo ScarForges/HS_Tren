@@ -418,7 +418,7 @@ final class Eleccion {
         Pulido.particulas(st, Pulido.FX_CHISPAS, q);
         Pulido.sonido3d(st, Pulido.SND_ENTREGA, q);
         Pulido.sonido3d(st, Pulido.SND_ENCAJE, q);
-        Bloques.log("[HS_TrenGancho] elegida: " + c.nombre() + " (" + c.efecto() + "), lleva " + n(c.id()));
+        Bloques.log("[OffTheRails] elegida: " + c.nombre() + " (" + c.efecto() + "), lleva " + n(c.id()));
     }
 
     static void arrastrar(Store<EntityStore> st, World w, Vector3d piv) {

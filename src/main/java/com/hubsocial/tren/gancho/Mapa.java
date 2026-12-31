@@ -182,11 +182,11 @@ final class Mapa {
                 pedidosNave = null;
             }
             numeroVisto = fNumero.getInt(partida);
-            Bloques.log("[HS_TrenGancho] mapa: " + n + " tramos en HS_Tren: " + String.join(", ", nombres()));
+            Bloques.log("[OffTheRails] mapa: " + n + " tramos en HS_Tren: " + String.join(", ", nombres()));
             return true;
         } catch (Throwable t) {
             fallo = String.valueOf(t);
-            Bloques.aviso("[HS_TrenGancho] No se pudieron leer los tramos de HS_Tren", t);
+            Bloques.aviso("[OffTheRails] No se pudieron leer los tramos de HS_Tren", t);
             return false;
         }
     }

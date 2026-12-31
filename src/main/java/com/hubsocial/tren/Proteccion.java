@@ -151,7 +151,7 @@ final class Proteccion {
                 Long ult = traza.get(pr.getUuid());
                 if (ult == null || ahora - ult > 3000) {
                     traza.put(pr.getUuid(), ahora);
-                    Registro.R.log(java.util.logging.Level.INFO, "[HS_Tren][traza] zona segura: anulado dano " + c.getId() + " a " + pr.getUsername());
+                    Registro.R.log(java.util.logging.Level.INFO, "[OffTheRails][traza] zona segura: anulado dano " + c.getId() + " a " + pr.getUsername());
                 }
             } catch (Throwable e) {
                 Entidades.aviso1("prot-sindano", "Proteccion del tren (sin dano): " + e);

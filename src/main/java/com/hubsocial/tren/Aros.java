@@ -160,7 +160,7 @@ final class Aros {
                 }
                 x0 = cab;
                 pausa = false;
-                LOG.log(Level.INFO, "[HS_Tren] Vuelo: empieza el recorrido en x=" + (int) cab);
+                LOG.log(Level.INFO, "[OffTheRails] Vuelo: empieza el recorrido en x=" + (int) cab);
             } else if (pausa || Math.abs(cab - x0 - avance) > 60) {
                 pausa = false;
                 VIVOS.clear();
@@ -196,7 +196,7 @@ final class Aros {
             }
             derribos(j, st);
             if (avance >= FIN || dura >= FIN_S) {
-                LOG.log(Level.INFO, "[HS_Tren] Vuelo: fin del recorrido a los " + (int) dura + " s; " + resumen());
+                LOG.log(Level.INFO, "[OffTheRails] Vuelo: fin del recorrido a los " + (int) dura + " s; " + resumen());
                 VIVOS.clear();
                 pa.entregado.merge(AROS, META_AROS, Math::max);
                 j.encargoCumplido();
@@ -207,7 +207,7 @@ final class Aros {
         } catch (Throwable fallo) {
             if (!avisoFallo) {
                 avisoFallo = true;
-                LOG.log(Level.WARNING, "[HS_Tren] Aros: fallo (se sigue)", fallo);
+                LOG.log(Level.WARNING, "[OffTheRails] Aros: fallo (se sigue)", fallo);
             }
         }
     }
@@ -436,8 +436,8 @@ final class Aros {
     }
 
     static String resumen() {
-        return (activo ? "on" : "off") + "; aros " + Partida.P.entregado.getOrDefault(AROS, 0) + "/" + META_AROS + "; recorrido "
-                + (Double.isNaN(x0) ? "sin empezar" : (int) avance + "/" + (int) FIN + " b en " + (int) dura + " s") + "; vivos " + VIVOS.size()
-                + ", cogidos " + cogidos + ", fallados " + fallados + ", combo " + combo + " (mejor " + mejorCombo + "), derribos " + derribos;
+        return (activo ? "on" : "off") + "; rings " + Partida.P.entregado.getOrDefault(AROS, 0) + "/" + META_AROS + "; route "
+                + (Double.isNaN(x0) ? "not started" : (int) avance + "/" + (int) FIN + " b in " + (int) dura + " s") + "; alive " + VIVOS.size()
+                + ", taken " + cogidos + ", missed " + fallados + ", combo " + combo + " (best " + mejorCombo + "), kills " + derribos;
     }
 }

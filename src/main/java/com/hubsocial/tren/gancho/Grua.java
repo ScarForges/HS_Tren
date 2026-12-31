@@ -215,7 +215,7 @@ final class Grua {
         if (b.ref == null) {
             if (!avisadoModelo) {
                 avisadoModelo = true;
-                Bloques.aviso("[HS_TrenGancho] Grua sin brazo (" + Modelos.ultimoFallo + "): tiron directo", null);
+                Bloques.aviso("[OffTheRails] Grua sin brazo (" + Modelos.ultimoFallo + "): tiron directo", null);
             }
             BRAZOS.remove(w);
             return null;
@@ -389,7 +389,7 @@ final class Grua {
                 World w = st.getExternalData().getWorld();
                 w.execute(() -> recoger(w, pr, ref));
             } catch (Throwable t) {
-                Bloques.aviso("[HS_TrenGancho] Fallo al usar el deposito de la grua", t);
+                Bloques.aviso("[OffTheRails] Fallo al usar el deposito de la grua", t);
             }
         }
     }

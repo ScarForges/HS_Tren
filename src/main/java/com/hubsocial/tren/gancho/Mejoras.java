@@ -122,7 +122,7 @@ final class Mejoras {
                 }
             }
         } catch (IOException e) {
-            Bloques.aviso("[HS_TrenGancho] No se pudieron leer las mejoras", e);
+            Bloques.aviso("[OffTheRails] No se pudieron leer las mejoras", e);
         }
     }
 
@@ -138,7 +138,7 @@ final class Mejoras {
         try (OutputStream out = Files.newOutputStream(tmp)) {
             p.store(out, "HS_TrenGancho: nivel del gancho por jugador (UUID=nivel)");
         } catch (IOException e) {
-            Bloques.aviso("[HS_TrenGancho] No se pudieron guardar las mejoras", e);
+            Bloques.aviso("[OffTheRails] No se pudieron guardar las mejoras", e);
             return;
         }
         try {
@@ -147,7 +147,7 @@ final class Mejoras {
             try {
                 Files.move(tmp, f, java.nio.file.StandardCopyOption.REPLACE_EXISTING);
             } catch (IOException e2) {
-                Bloques.aviso("[HS_TrenGancho] No se pudieron guardar las mejoras", e2);
+                Bloques.aviso("[OffTheRails] No se pudieron guardar las mejoras", e2);
             }
         }
     }

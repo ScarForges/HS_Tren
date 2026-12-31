@@ -97,7 +97,7 @@ final class Combustible {
                     }
                 }
             } catch (Throwable t) {
-                Bloques.aviso("[HS_TrenGancho] caldera: fallo al encender/apagar", t);
+                Bloques.aviso("[OffTheRails] caldera: fallo al encender/apagar", t);
             }
         }
         return encendida;
@@ -184,7 +184,7 @@ final class Combustible {
                     r.accept(es);
                 }
             } catch (Throwable x) {
-                Bloques.aviso("[HS_TrenGancho] combustible: efecto de aviso", x);
+                Bloques.aviso("[OffTheRails] combustible: efecto de aviso", x);
             }
         });
         if (ms <= 0) {
@@ -214,7 +214,7 @@ final class Combustible {
     }
 
     private static void celebrar(World w) {
-        Bloques.log("[HS_TrenGancho] combustible: recuperado desde casi vacio");
+        Bloques.log("[OffTheRails] combustible: recuperado desde casi vacio");
         enMundo(w, 0, es -> {
             Vector3d c = TrenMesa.esquinaCaldera(w);
             if (c == null) {
@@ -243,9 +243,7 @@ final class Combustible {
         if (nivel >= 100) {
             return false;
         }
-        if (!Ajustes.sabotaje()) {
-            nivel = Math.min(100, nivel + POR_PALO / MejorasTren.multDeposito());
-        }
+        nivel = Math.min(100, nivel + POR_PALO / MejorasTren.multDeposito());
         return true;
     }
 
@@ -324,10 +322,10 @@ final class Combustible {
                 fRitmo = null;
             }
             listo = true;
-            Bloques.log("[HS_TrenGancho] combustible: acceso al tren OK (Partida.P, velocidadForzada, reiniciar)");
+            Bloques.log("[OffTheRails] combustible: acceso al tren OK (Partida.P, velocidadForzada, reiniciar)");
         } catch (Throwable t) {
             fallido = true;
-            Bloques.aviso("[HS_TrenGancho] combustible: no se pudo leer HS_Tren (el tren no gasta combustible)", t);
+            Bloques.aviso("[OffTheRails] combustible: no se pudo leer HS_Tren (el tren no gasta combustible)", t);
         }
         return listo;
     }
@@ -364,7 +362,7 @@ final class Combustible {
             avisosNivel(m);
             aplicarMotor(j);
         } catch (Throwable t) {
-            Bloques.aviso("[HS_TrenGancho] combustible: fallo en el paso", t);
+            Bloques.aviso("[OffTheRails] combustible: fallo en el paso", t);
         }
     }
 
@@ -411,7 +409,7 @@ final class Combustible {
                 aplicarMotor(j);
             }
         } catch (Throwable t) {
-            Bloques.aviso("[HS_TrenGancho] combustible: turbo", t);
+            Bloques.aviso("[OffTheRails] combustible: turbo", t);
         }
     }
 
@@ -446,10 +444,10 @@ final class Combustible {
             try {
                 Class<?> c = Class.forName("com.hubsocial.tren.Asaltos", true, AccesoTren.cargadorTren());
                 mDanoAsaltos = abrir(c.getDeclaredMethod("tomarDanoCaldera"));
-                Bloques.log("[HS_TrenGancho] combustible: asaltos de HS_Tren enlazados (los saboteadores queman combustible)");
+                Bloques.log("[OffTheRails] combustible: asaltos de HS_Tren enlazados (los saboteadores queman combustible)");
             } catch (Throwable t) {
                 mDanoAsaltos = null;
-                Bloques.log("[HS_TrenGancho] combustible: HS_Tren sin asaltos (version vieja); la caldera no recibe dano");
+                Bloques.log("[OffTheRails] combustible: HS_Tren sin asaltos (version vieja); la caldera no recibe dano");
             }
         }
         if (mDanoAsaltos == null) {
@@ -458,7 +456,7 @@ final class Combustible {
         try {
             mDanoAsaltos.invoke(null);
         } catch (Throwable t) {
-            Bloques.aviso("[HS_TrenGancho] combustible: fallo al leer el dano de los asaltos", t);
+            Bloques.aviso("[OffTheRails] combustible: fallo al leer el dano de los asaltos", t);
             mDanoAsaltos = null;
         }
     }
@@ -501,7 +499,7 @@ final class Combustible {
                     vfGuardada = vf == 0 ? -1 : vf;
                     fVelForzada.setDouble(j, 0);
                 } catch (Throwable t) {
-                    Bloques.aviso("[HS_TrenGancho] combustible: no se pudo parar el tren", t);
+                    Bloques.aviso("[OffTheRails] combustible: no se pudo parar el tren", t);
                 }
             }
 
@@ -512,7 +510,7 @@ final class Combustible {
                         fVelForzada.setDouble(j, vfGuardada);
                     }
                 } catch (Throwable t) {
-                    Bloques.aviso("[HS_TrenGancho] combustible: no se pudo reanudar el tren", t);
+                    Bloques.aviso("[OffTheRails] combustible: no se pudo reanudar el tren", t);
                 }
             }
 
@@ -521,7 +519,7 @@ final class Combustible {
                 try {
                     mTitular.invoke(j, titulo, sub);
                 } catch (Throwable t) {
-                    Bloques.aviso("[HS_TrenGancho] combustible: aviso", t);
+                    Bloques.aviso("[OffTheRails] combustible: aviso", t);
                 }
             }
 
@@ -530,14 +528,14 @@ final class Combustible {
                 try {
                     mTitularPeq.invoke(j, titulo, sub);
                 } catch (Throwable t) {
-                    Bloques.aviso("[HS_TrenGancho] combustible: aviso", t);
+                    Bloques.aviso("[OffTheRails] combustible: aviso", t);
                 }
             }
         };
     }
 
     private static void perderDeVerdad() {
-        Bloques.log("[HS_TrenGancho] combustible: 20 s sin combustible -> se pierde la partida (Partida.reiniciar)");
+        Bloques.log("[OffTheRails] combustible: 20 s sin combustible -> se pierde la partida (Partida.reiniciar)");
         java.util.concurrent.CompletableFuture.runAsync(() -> {
             try {
                 if (mDerrota != null) {
@@ -546,7 +544,7 @@ final class Combustible {
                 }
                 mReiniciar.invoke(partidaP);
             } catch (Throwable t) {
-                Bloques.aviso("[HS_TrenGancho] combustible: no se pudo terminar la partida", t);
+                Bloques.aviso("[OffTheRails] combustible: no se pudo terminar la partida", t);
             }
         });
     }

@@ -104,7 +104,7 @@ final class Barranco {
         }
         if (System.currentTimeMillis() - ultimoLog > 2000) {
             ultimoLog = System.currentTimeMillis();
-            Registro.R.info("[HS_Tren] Barranco en x " + c0 + " (ancho " + n + "): " + (a + b + 1) + " franjas, hondo hasta y " + fondo(c0, 0));
+            Registro.R.info("[OffTheRails] Barranco en x " + c0 + " (ancho " + n + "): " + (a + b + 1) + " franjas, hondo hasta y " + fondo(c0, 0));
         }
     }
 

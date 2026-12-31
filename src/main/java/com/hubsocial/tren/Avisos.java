@@ -154,7 +154,7 @@ public final class Avisos {
         } catch (Throwable e) {
             if (!fallo) {
                 fallo = true;
-                LOG.log(Level.WARNING, "[HS_Tren] Avisos: no se pudo mandar un rotulo", e);
+                LOG.log(Level.WARNING, "[OffTheRails] Avisos: no se pudo mandar un rotulo", e);
             }
         }
         if (!q.cola.isEmpty()) {

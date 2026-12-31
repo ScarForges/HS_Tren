@@ -62,7 +62,7 @@ final class Efectos {
         return IDX.computeIfAbsent(nombre, n -> {
             int i = SoundEvent.getAssetMap().getIndex(n);
             if (i < 0) {
-                LOG.log(Level.WARNING, "[HS_Tren] Falta el sonido " + n);
+                LOG.log(Level.WARNING, "[OffTheRails] Falta el sonido " + n);
             }
             return i;
         });
@@ -155,7 +155,7 @@ final class Efectos {
             ARRANCADO.put(mundo, ahora);
             sonar(tren, mundo.getEntityStore().getStore(), ARRANQUE, 1f, variar(1f, 0.04));
         } catch (Throwable fallo) {
-            LOG.log(Level.WARNING, "[HS_Tren] arranque", fallo);
+            LOG.log(Level.WARNING, "[OffTheRails] arranque", fallo);
         }
     }
 
@@ -165,7 +165,7 @@ final class Efectos {
                 SoundUtil.playSoundEvent2dToWorld(mundo, nombre, SoundCategory.Music);
             }
         } catch (Throwable fallo) {
-            LOG.log(Level.WARNING, "[HS_Tren] jingle " + nombre, fallo);
+            LOG.log(Level.WARNING, "[OffTheRails] jingle " + nombre, fallo);
         }
     }
 
@@ -173,7 +173,7 @@ final class Efectos {
         try {
             sonar(tren, mundo.getEntityStore().getStore(), nombre);
         } catch (Throwable fallo) {
-            LOG.log(Level.WARNING, "[HS_Tren] sonido " + nombre, fallo);
+            LOG.log(Level.WARNING, "[OffTheRails] sonido " + nombre, fallo);
         }
     }
 
@@ -190,7 +190,7 @@ final class Efectos {
             sonar(tren, mundo.getEntityStore().getStore(), SILBATO, 1f, variar(1f, 0.035));
             SILBANDO.put(mundo, ahora + SILBATO_MS);
         } catch (Throwable fallo) {
-            LOG.log(Level.WARNING, "[HS_Tren] silbato", fallo);
+            LOG.log(Level.WARNING, "[OffTheRails] silbato", fallo);
         }
     }
 
@@ -221,7 +221,7 @@ final class Efectos {
             }
             fx(mundo, P_VAPOR, Vagones.enTren(tren, p, ch[0] + 0.5, Enlace.chimeneaMas + ch[1] + 1.4, cz), 2.0f);
         } catch (Throwable fallo) {
-            LOG.log(Level.WARNING, "[HS_Tren] turbo", fallo);
+            LOG.log(Level.WARNING, "[OffTheRails] turbo", fallo);
         }
     }
 
@@ -236,7 +236,7 @@ final class Efectos {
             fx(mundo, P_SILBATO, boca, 1.3f);
             fx(mundo, P_CHISPAS, boca, 1.0f);
         } catch (Throwable fallo) {
-            LOG.log(Level.WARNING, "[HS_Tren] turboListo", fallo);
+            LOG.log(Level.WARNING, "[OffTheRails] turboListo", fallo);
         }
     }
 
@@ -271,7 +271,7 @@ final class Efectos {
             ParticleUtil.spawnParticleEffect(id, donde, 0f, 0f, 0f, escala, dura(id), store);
         } catch (Throwable fallo) {
             if (IDX.putIfAbsent("fx:" + id, -1) == null) {
-                LOG.log(Level.WARNING, "[HS_Tren] particula " + id, fallo);
+                LOG.log(Level.WARNING, "[OffTheRails] particula " + id, fallo);
             }
         }
     }
@@ -289,7 +289,7 @@ final class Efectos {
             }
             en(store, Escena.CINE + "T_Voladura", boca, 1f, 1f);
         } catch (Throwable fallo) {
-            LOG.log(Level.WARNING, "[HS_Tren] voladura", fallo);
+            LOG.log(Level.WARNING, "[OffTheRails] voladura", fallo);
         }
     }
 
@@ -523,11 +523,11 @@ final class Efectos {
             }
         } catch (Throwable fallo) {
             if (fallos++ == 0) {
-                LOG.log(Level.WARNING, "[HS_Tren] efectos del tren: fallo (se reintenta)", fallo);
+                LOG.log(Level.WARNING, "[OffTheRails] efectos del tren: fallo (se reintenta)", fallo);
             }
             if (fallos >= FALLOS_MAX) {
                 apagado = true;
-                LOG.log(Level.WARNING, "[HS_Tren] efectos del tren desactivados tras " + fallos + " fallos", fallo);
+                LOG.log(Level.WARNING, "[OffTheRails] efectos del tren desactivados tras " + fallos + " fallos", fallo);
             }
         }
     }
@@ -551,7 +551,7 @@ final class Efectos {
             luzOn = on;
             if (!avisoLuz) {
                 avisoLuz = true;
-                LOG.log(Level.WARNING, "[HS_Tren] el faro del tren no se pudo encender", fallo);
+                LOG.log(Level.WARNING, "[OffTheRails] el faro del tren no se pudo encender", fallo);
             }
         }
     }

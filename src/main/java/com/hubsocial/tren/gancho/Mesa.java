@@ -428,7 +428,7 @@ final class Mesa {
         try {
             s.pr.getPacketHandler().writeNoCache(p);
         } catch (Throwable t) {
-            Bloques.aviso("[HS_TrenGancho] No se pudo mandar la camara", t);
+            Bloques.aviso("[OffTheRails] No se pudo mandar la camara", t);
         }
     }
 
@@ -825,7 +825,7 @@ final class Mesa {
                     com.hypixel.hytale.server.core.modules.entity.teleport.Teleport.createForPlayer(s.mundo, new Vector3d(p),
                             tc != null ? tc.getRotation() : new com.hypixel.hytale.math.vector.Rotation3f(0f, 0f, 0f)));
         } catch (Throwable t) {
-            Bloques.aviso("[HS_TrenGancho] No se pudo devolver al jugador", t);
+            Bloques.aviso("[OffTheRails] No se pudo devolver al jugador", t);
         }
     }
 
@@ -965,14 +965,14 @@ final class Mesa {
                                 ? T.r("hsgancho.mesa.armaTitulo", "nombre", T.r("server.items." + s.arma.antes + ".name"))
                                 : T.r("hsgancho.rotulo.mesaGancho"), s.pr), T.resolver(T.r("hsgancho.mesa.salir"), s.pr), false);
             } catch (Throwable t) {
-                Bloques.aviso("[HS_TrenGancho] Aviso de salida", t);
+                Bloques.aviso("[OffTheRails] Aviso de salida", t);
             }
             sonidoMesa(s, true);
             s.reloj = HytaleServer.get().getTaskScheduler().scheduleAtFixedRate(() -> w.execute(() -> {
                 try {
                     paso(s);
                 } catch (Throwable t) {
-                    Bloques.aviso("[HS_TrenGancho] Fallo en la camara de la mesa", t);
+                    Bloques.aviso("[OffTheRails] Fallo en la camara de la mesa", t);
                     terminar(s);
                 }
             }), 0, PASO_MS, TimeUnit.MILLISECONDS);
@@ -1015,7 +1015,7 @@ final class Mesa {
             Object[] d = AccesoTren.armaGancho(mano.getItemId());
             return d == null ? null : new Arma(d, slot);
         } catch (Throwable t) {
-            Bloques.aviso("[HS_TrenGancho] Arma en la mano", t);
+            Bloques.aviso("[OffTheRails] Arma en la mano", t);
             return null;
         }
     }
@@ -1086,18 +1086,18 @@ final class Mesa {
             var tx = hb.getInventory().setItemStackForSlot(a.ranura, new ItemStack(a.sig, 1));
             cambiada = tx != null && tx.succeeded();
         } catch (Throwable t) {
-            Bloques.aviso("[HS_TrenGancho] No se pudo cambiar el arma", t);
+            Bloques.aviso("[OffTheRails] No se pudo cambiar el arma", t);
         }
         if (!cambiada) {
             decir(s, T.r("hsgancho.chat.sinMateriales"));
             ponerPiezas(s, st);
             return;
         }
-        if (Ajustes.sabotaje() || !s.inv.gastar(a.coste)) {
+        if (!s.inv.gastar(a.coste)) {
             try {
                 hb.getInventory().setItemStackForSlot(a.ranura, viejo);
             } catch (Throwable t) {
-                Bloques.aviso("[HS_TrenGancho] No se pudo devolver el arma", t);
+                Bloques.aviso("[OffTheRails] No se pudo devolver el arma", t);
             }
             decir(s, T.r("hsgancho.chat.sinMateriales"));
             ponerPiezas(s, st);
@@ -1105,7 +1105,7 @@ final class Mesa {
         }
         subidas++;
         String antes = a.antes, sig = a.sig;
-        Bloques.log("[HS_TrenGancho] mesa: " + (s.pr == null ? "?" : s.pr.getUsername()) + " mejora " + antes + " -> " + sig);
+        Bloques.log("[OffTheRails] mesa: " + (s.pr == null ? "?" : s.pr.getUsername()) + " mejora " + antes + " -> " + sig);
         s.ceremoniaDesde = AHORA.getAsLong();
         ponerModeloArma(s, st, a.modeloSig, a.escalaSig);
         efectoMejora(s, st);
@@ -1182,7 +1182,7 @@ final class Mesa {
             efectos++;
         } catch (Throwable t) {
             falloEfecto = String.valueOf(t);
-            Bloques.aviso("[HS_TrenGancho] Efecto de mejora", t);
+            Bloques.aviso("[OffTheRails] Efecto de mejora", t);
         }
     }
 
@@ -1367,12 +1367,10 @@ final class Mesa {
             ponerPiezas(s, st);
             return;
         }
-        if (!Ajustes.sabotaje()) {
-            Mejoras.fijar(s.dueno, Mejoras.nivel(s.dueno) + 1);
-            subidas++;
-            Gancho.estrenar(s.dueno);
-            s.ceremoniaDesde = AHORA.getAsLong();
-        }
+        Mejoras.fijar(s.dueno, Mejoras.nivel(s.dueno) + 1);
+        subidas++;
+        Gancho.estrenar(s.dueno);
+        s.ceremoniaDesde = AHORA.getAsLong();
         decir(s, T.r("hsgancho.chat.mejorado", "nivel", Mejoras.nombreT(sig)));
         tituloMejora(s.pr, sig);
         efectoMejora(s, st);
@@ -1398,7 +1396,7 @@ final class Mesa {
 
     static boolean mejorarGancho(PlayerRef pr, Inventario inv) {
         Mejoras.Nivel sig = Mejoras.siguiente(pr.getUuid());
-        if (sig == null || Ajustes.sabotaje() || !inv.gastar(sig.coste())) {
+        if (sig == null || !inv.gastar(sig.coste())) {
             return false;
         }
         Mejoras.fijar(pr.getUuid(), Mejoras.nivel(pr.getUuid()) + 1);
@@ -1437,7 +1435,7 @@ final class Mesa {
     static boolean mejorarArma(World w, Store<EntityStore> st, PlayerRef pr, Ref<EntityStore> ref, String familia) {
         Arma a = armaDe(st, ref, familia);
         Inventario inv = inventarioDe(st, ref);
-        if (a == null || a.sig == null || a.coste.isEmpty() || Ajustes.sabotaje() || !inv.tiene(a.coste)) {
+        if (a == null || a.sig == null || a.coste.isEmpty() || !inv.tiene(a.coste)) {
             return false;
         }
         try {
@@ -1452,7 +1450,7 @@ final class Mesa {
                 return false;
             }
         } catch (Throwable t) {
-            Bloques.aviso("[HS_TrenGancho] No se pudo cambiar el arma", t);
+            Bloques.aviso("[OffTheRails] No se pudo cambiar el arma", t);
             return false;
         }
         subidas++;
@@ -1567,7 +1565,7 @@ final class Mesa {
     private static void traza(Sesion s, String txt) {
         if (Ajustes.traza || s.trazas < 6 || txt.contains("Right")) {
             s.trazas++;
-            Bloques.log("[HS_TrenGancho] mesa: " + txt);
+            Bloques.log("[OffTheRails] mesa: " + txt);
         }
     }
 
@@ -1604,7 +1602,7 @@ final class Mesa {
                     CombinedItemContainer inv = c();
                     return inv != null && inv.removeItemStacks(pila(coste)).succeeded();
                 } catch (Throwable t) {
-                    Bloques.aviso("[HS_TrenGancho] No se pudieron gastar los materiales", t);
+                    Bloques.aviso("[OffTheRails] No se pudieron gastar los materiales", t);
                     return false;
                 }
             }
@@ -1668,7 +1666,7 @@ final class Mesa {
                     }
                 });
             } catch (Throwable t) {
-                Bloques.aviso("[HS_TrenGancho] Fallo al usar la mesa", t);
+                Bloques.aviso("[OffTheRails] Fallo al usar la mesa", t);
             }
         }
     }

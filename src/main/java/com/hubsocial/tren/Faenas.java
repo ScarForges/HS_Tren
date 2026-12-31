@@ -284,7 +284,7 @@ final class Faenas {
                 vivas.add(f);
                 ultima = t;
                 anunciar(t.clave());
-                LOG.log(Level.INFO, "[HS_Tren] Faena: " + t + " (" + Math.round(f.dura) + " s)");
+                LOG.log(Level.INFO, "[OffTheRails] Faena: " + t + " (" + Math.round(f.dura) + " s)");
                 return true;
             }
             quitar(f);
@@ -723,7 +723,7 @@ final class Faenas {
         soltarTodas();
         impulso = 0;
         if (hechas + perdidas > 0) {
-            LOG.log(Level.INFO, "[HS_Tren] Faenas del tramo " + (j.tramo + 1) + ": " + hechas + " hechas, " + perdidas + " perdidas");
+            LOG.log(Level.INFO, "[OffTheRails] Faenas del tramo " + (j.tramo + 1) + ": " + hechas + " hechas, " + perdidas + " perdidas");
             hechas = perdidas = 0;
         }
     }

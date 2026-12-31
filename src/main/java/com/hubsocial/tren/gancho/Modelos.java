@@ -105,7 +105,7 @@ final class Modelos {
                 st.removeEntity(r, RemoveReason.REMOVE);
             }
         } catch (Throwable t) {
-            Bloques.aviso("[HS_TrenGancho] No se pudo quitar un modelo", t);
+            Bloques.aviso("[OffTheRails] No se pudo quitar un modelo", t);
         }
     }
 }

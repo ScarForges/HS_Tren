@@ -48,7 +48,7 @@ final class GenEstirado implements IWorldGen {
                 m.setAccessible(true);
                 generar = m;
             } catch (Throwable t) {
-                LOG.log(Level.SEVERE, "[HS_Tren] Sin HytaleGenerator.generateChunk: el tramo no podra alargar su terreno", t);
+                LOG.log(Level.SEVERE, "[OffTheRails] Sin HytaleGenerator.generateChunk: el tramo no podra alargar su terreno", t);
             }
         }
         return generar;
@@ -69,12 +69,12 @@ final class GenEstirado implements IWorldGen {
                 if (intento < 120) {
                     CompletableFuture.delayedExecutor(250, TimeUnit.MILLISECONDS).execute(() -> instalar(w, intento + 1));
                 } else {
-                    LOG.log(Level.WARNING, "[HS_Tren] " + w.getName() + ": sin generador al que envolver; el tramo no alargara su terreno");
+                    LOG.log(Level.WARNING, "[OffTheRails] " + w.getName() + ": sin generador al que envolver; el tramo no alargara su terreno");
                 }
                 return;
             }
             if (!(g instanceof Handle) || generar() == null) {
-                LOG.log(Level.WARNING, "[HS_Tren] " + w.getName() + ": generador " + g.getClass().getName() + " no estirable");
+                LOG.log(Level.WARNING, "[OffTheRails] " + w.getName() + ": generador " + g.getClass().getName() + " no estirable");
                 return;
             }
             Field fg = ChunkGrid.class.getDeclaredField("generator");
@@ -91,9 +91,9 @@ final class GenEstirado implements IWorldGen {
             } finally {
                 lock.unlockWrite(st);
             }
-            LOG.info("[HS_Tren] " + w.getName() + ": generador con tramo estirable instalado");
+            LOG.info("[OffTheRails] " + w.getName() + ": generador con tramo estirable instalado");
         } catch (Throwable t) {
-            LOG.log(Level.SEVERE, "[HS_Tren] No se pudo instalar el generador estirable en " + w.getName(), t);
+            LOG.log(Level.SEVERE, "[OffTheRails] No se pudo instalar el generador estirable en " + w.getName(), t);
         }
     }
 

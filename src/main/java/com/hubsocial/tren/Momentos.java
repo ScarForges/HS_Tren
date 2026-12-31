@@ -304,7 +304,7 @@ final class Momentos {
         Efectos.silbato(j.tren, j.mundo);
         j.titularTodos(q.titulo, q.sub);
         Cubi.comentar(j.mundo, "momento" + q.ordinal(), T.r("hstren.cubi.momento", "titulo", q.titulo), "Ups", true);
-        LOG.log(Level.INFO, "[HS_Tren] Gran momento: " + q);
+        LOG.log(Level.INFO, "[OffTheRails] Gran momento: " + q);
         if (Cinematica.activa) {
             Planos.momento(j, j.mundo.getEntityStore().getStore());
         }

@@ -75,19 +75,15 @@ final class TrenMesa {
             } catch (NoSuchMethodException viejo) {
                 yawGancho = 0;
             }
-            if (Ajustes.sabotaje()) {
-                fallo = "sabotaje";
-                return false;
-            }
             refrescar();
             cambiada = true;
             disenoParcheado = true;
-            Bloques.log("[HS_TrenGancho] piezas del gancho segun la fase de HS_Tren: mesa " + mx + "," + my + "," + mz + ", caldera " + cx + "," + cz
+            Bloques.log("[OffTheRails] piezas del gancho segun la fase de HS_Tren: mesa " + mx + "," + my + "," + mz + ", caldera " + cx + "," + cz
                     + ", mapa " + Mapa.CELDA_X + "," + Mapa.CELDA_Z + ", mesa del tren " + MesaTren.CELDA_X + "," + MesaTren.CELDA_Z);
             return true;
         } catch (Throwable t) {
             fallo = String.valueOf(t);
-            Bloques.aviso("[HS_TrenGancho] No se pudo preparar la mesa del gancho en el tren", t);
+            Bloques.aviso("[OffTheRails] No se pudo preparar la mesa del gancho en el tren", t);
         }
         return false;
     }
@@ -153,7 +149,7 @@ final class TrenMesa {
             Grua.TREN_X0 = h[0] - 1 - (MejorasTren.nivel(MejorasTren.GRUA) > 0 ? Grua.LARGO_VAGON : 0);
             Grua.TREN_X1 = h[1] + 2;
         } catch (Throwable t) {
-            Bloques.aviso("[HS_TrenGancho] No se pudieron leer las celdas de la fase de HS_Tren", t);
+            Bloques.aviso("[OffTheRails] No se pudieron leer las celdas de la fase de HS_Tren", t);
             mCelda = null;
         }
     }

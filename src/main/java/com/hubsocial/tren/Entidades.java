@@ -68,7 +68,7 @@ final class Entidades {
 
     static void aviso1(String clave, String txt) {
         if (AVISADOS.add(clave)) {
-            LOG.log(Level.WARNING, "[HS_Tren] " + txt);
+            LOG.log(Level.WARNING, "[OffTheRails] " + txt);
         }
     }
 

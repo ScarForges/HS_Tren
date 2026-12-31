@@ -815,7 +815,7 @@ final class Vagones {
             int x = k % Diseno.LX;
             int ox = x - com.hypixel.hytale.server.core.util.FillerBlockUtil.unpackX(fl);
             if (slotGrid(x) != slotGrid(ox)) {
-                LOG.log(Level.WARNING, "[HS_Tren] Vagones: una pieza de la fase " + f.n + " cruza la junta en x " + (x - (int) Diseno.PIVOTE_X));
+                LOG.log(Level.WARNING, "[OffTheRails] Vagones: una pieza de la fase " + f.n + " cruza la junta en x " + (x - (int) Diseno.PIVOTE_X));
                 return;
             }
         }

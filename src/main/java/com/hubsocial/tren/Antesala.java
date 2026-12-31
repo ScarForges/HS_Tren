@@ -164,7 +164,7 @@ final class Antesala {
             Objetivos.soltar(pr);
             Espacio.soltar(pr, ref);
         } catch (Throwable t) {
-            Registro.R.log(Level.WARNING, "[HS_Tren] No se pudo llevar a " + pr.getUsername() + " a la antesala", t);
+            Registro.R.log(Level.WARNING, "[OffTheRails] No se pudo llevar a " + pr.getUsername() + " a la antesala", t);
         }
     }
 

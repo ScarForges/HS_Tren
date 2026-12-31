@@ -133,7 +133,7 @@ final class Juego {
         }
         tren.velocidad = directo ? velocidadTramo(Tramos.TRAMOS[tramo]) : 0;
         tren.pedirMesas(tramo);
-        LOG.log(Level.INFO, "[HS_Tren] Tren en " + mundo.getName() + ", tramo " + (tramo + 1) + " (" + Tramos.TRAMOS[tramo].nombre() + ")");
+        LOG.log(Level.INFO, "[OffTheRails] Tren en " + mundo.getName() + ", tramo " + (tramo + 1) + " (" + Tramos.TRAMOS[tramo].nombre() + ")");
         return j;
     }
 
@@ -197,7 +197,7 @@ final class Juego {
                     faseLista(p, store);
                 }
             } catch (Throwable fallo) {
-                LOG.log(Level.WARNING, "[HS_Tren] Fallo al cambiar de fase el tren", fallo);
+                LOG.log(Level.WARNING, "[OffTheRails] Fallo al cambiar de fase el tren", fallo);
             }
         }
         colaPaso(dt);
@@ -205,7 +205,7 @@ final class Juego {
             Tutorial.paso(this);
             Cubi.de(mundo).paso(p);
         } catch (Throwable fallo) {
-            LOG.log(Level.WARNING, "[HS_Tren] Fallo en Cubi", fallo);
+            LOG.log(Level.WARNING, "[OffTheRails] Fallo en Cubi", fallo);
         }
 
         tren.mando.bajandoTurbo = false;
@@ -387,12 +387,12 @@ final class Juego {
         try {
             asaltos.paso(new Vector3d(p.x, tren.baseY + tren.navY, p.z), dt, segundo, store);
         } catch (Throwable fallo) {
-            LOG.log(Level.WARNING, "[HS_Tren] Fallo en los asaltos", fallo);
+            LOG.log(Level.WARNING, "[OffTheRails] Fallo en los asaltos", fallo);
         }
         try {
             jefe.paso(p, dt, segundo, store);
         } catch (Throwable fallo) {
-            LOG.log(Level.WARNING, "[HS_Tren] Fallo en el jefe final", fallo);
+            LOG.log(Level.WARNING, "[OffTheRails] Fallo en el jefe final", fallo);
         }
         try {
             Ruedas.paso(this, store);
@@ -405,12 +405,12 @@ final class Juego {
             momentos.paso(p, dt, store);
             apertura.paso(p, dt, store);
         } catch (Throwable fallo) {
-            LOG.log(Level.WARNING, "[HS_Tren] Fallo en el momento del bioma", fallo);
+            LOG.log(Level.WARNING, "[OffTheRails] Fallo en el momento del bioma", fallo);
         }
         try {
             faenas.paso(p, dt, store);
         } catch (Throwable fallo) {
-            LOG.log(Level.WARNING, "[HS_Tren] Fallo en las faenas de a bordo", fallo);
+            LOG.log(Level.WARNING, "[OffTheRails] Fallo en las faenas de a bordo", fallo);
             faenas.limpiar();
         }
         int objetivo = (int) p.x + Via.DELANTE;
@@ -422,7 +422,7 @@ final class Juego {
         try {
             Vitrina.paso(this, store);
         } catch (Throwable fallo) {
-            LOG.log(Level.WARNING, "[HS_Tren] Fallo en la vitrina de las mesas", fallo);
+            LOG.log(Level.WARNING, "[OffTheRails] Fallo en la vitrina de las mesas", fallo);
         }
         if (pa.atajoJefe && clienteListo && estado == Estado.MARCHA && tramo >= Tramos.TUNELES && (paraJefe -= dt) <= 0) {
             pa.atajoJefe = false;
@@ -443,7 +443,7 @@ final class Juego {
             if (listo != !tren.frenoCarga) {
                 tren.frenoCarga = !listo;
                 if (!listo) {
-                    LOG.info("[HS_Tren] " + mundo.getName() + ": el tren espera a que se genere la via de delante (x=" + (int) fx + ")");
+                    LOG.info("[OffTheRails] " + mundo.getName() + ": el tren espera a que se genere la via de delante (x=" + (int) fx + ")");
                 }
             }
         }
@@ -464,7 +464,7 @@ final class Juego {
                 Rotulos.sincronizar(this);
                 asaltoCubi();
             } catch (Throwable fallo) {
-                LOG.log(Level.WARNING, "[HS_Tren] Fallo en los rotulos", fallo);
+                LOG.log(Level.WARNING, "[OffTheRails] Fallo en los rotulos", fallo);
             }
             via.limpiarDetras(p.x + Fases.actual().x0);
             traerRezagados();
@@ -487,7 +487,7 @@ final class Juego {
             }
             if (muertos.remove(id)) {
                 reaparecido(pr, ref, store);
-                LOG.log(Level.INFO, "[HS_Tren][traza] " + pr.getUsername() + " reaparecido: se le devolvera al tren");
+                LOG.log(Level.INFO, "[OffTheRails][traza] " + pr.getUsername() + " reaparecido: se le devolvera al tren");
                 porSubir.add(id);
             }
             if (porSubir.remove(id)) {
@@ -558,7 +558,7 @@ final class Juego {
         String falta = Partida.P.faltaTexto();
         titularTodosPeq(T.r("hstren.titulo.vuelta"), tramo >= Tramos.TUNELES ? T.r("hstren.titulo.gobliterator.cerrado")
                 : falta.isEmpty() ? T.r("hstren.titulo.vuelta.echad") : T.r("hstren.titulo.vuelta.falta", "falta", falta));
-        LOG.info("[HS_Tren] " + mundo.getName() + ": tramo " + (tramo + 1) + " alargado esperando el encargo (x " + (int) fr + ")");
+        LOG.info("[OffTheRails] " + mundo.getName() + ": tramo " + (tramo + 1) + " alargado esperando el encargo (x " + (int) fr + ")");
     }
 
     private Entidades.Ent cartel;
@@ -689,7 +689,7 @@ final class Juego {
         try {
             asaltos.alArrancar(p, store);
         } catch (Throwable fallo) {
-            LOG.log(Level.WARNING, "[HS_Tren] Fallo al bajar a los asaltantes del tren", fallo);
+            LOG.log(Level.WARNING, "[OffTheRails] Fallo al bajar a los asaltantes del tren", fallo);
         }
     }
 
@@ -930,7 +930,7 @@ final class Juego {
             m.turboExplicado = true;
             Cubi.comentar(mundo, "turbo", T.r("hstren.cubi.turbo"), "GiroEntero", true);
         }
-        LOG.log(Level.INFO, "[HS_Tren] Turbo de viaje (" + T.es(quien) + ") en x=" + (ultimaPos == null ? 0 : (int) ultimaPos.x));
+        LOG.log(Level.INFO, "[OffTheRails] Turbo de viaje (" + T.es(quien) + ") en x=" + (ultimaPos == null ? 0 : (int) ultimaPos.x));
         return "TURBO activado";
     }
 
@@ -1013,7 +1013,7 @@ final class Juego {
             asaltos.rematarEvento();
             asaltos.limpiar();
         } catch (Throwable fallo) {
-            LOG.log(Level.WARNING, "[HS_Tren] No se pudieron quitar los asaltantes al cambiar de nivel", fallo);
+            LOG.log(Level.WARNING, "[OffTheRails] No se pudieron quitar los asaltantes al cambiar de nivel", fallo);
         }
         momentos.limpiar();
         apertura.limpiar();
@@ -1039,7 +1039,7 @@ final class Juego {
         pa.entregado.clear();
         PARTIDAS.put(mundo, j);
         pa.activo = j;
-        LOG.log(Level.INFO, "[HS_Tren] Nivel " + (t + 1) + " (" + Tramos.TRAMOS[t].nombre() + ") en x=" + (int) ultimaPos.x);
+        LOG.log(Level.INFO, "[OffTheRails] Nivel " + (t + 1) + " (" + Tramos.TRAMOS[t].nombre() + ") en x=" + (int) ultimaPos.x);
     }
 
     static final int BLOQUES_POR_PASO = 600;
@@ -1072,12 +1072,12 @@ final class Juego {
             piezas.addAll(Tren.canones());
         }
         int cuantos = tren.cambiarFase(nueva.n, piezas);
-        LOG.log(Level.INFO, "[HS_Tren] Fase " + antes + " -> " + nueva.n + " (" + T.es(nueva.nombre) + "): " + cuantos + " bloques a cambiar");
+        LOG.log(Level.INFO, "[OffTheRails] Fase " + antes + " -> " + nueva.n + " (" + T.es(nueva.nombre) + "): " + cuantos + " bloques a cambiar");
         try {
             asaltos.recolocarSaboteadores();
             Cubi.de(mundo).recolocar();
         } catch (Throwable fallo) {
-            LOG.log(Level.WARNING, "[HS_Tren] Cambio de fase: no se pudo recolocar a Cubi o a los saboteadores", fallo);
+            LOG.log(Level.WARNING, "[OffTheRails] Cambio de fase: no se pudo recolocar a Cubi o a los saboteadores", fallo);
         }
         if (!callado) {
             Efectos.silbato(tren, mundo);
@@ -1134,7 +1134,7 @@ final class Juego {
             }
             int gx = (int) Math.floor(rx + Diseno.PIVOTE_X), gy = (int) Math.floor(ry + Diseno.PIVOTE_Y), gz = (int) Math.floor(rz + Diseno.PIVOTE_Z);
             if (macizo(forma, gx, gy, gz) || macizo(forma, gx, gy + 1, gz)) {
-                LOG.log(Level.INFO, "[HS_Tren][traza] " + pr.getUsername() + " dentro de un bloque tras el cambio de fase: al piso");
+                LOG.log(Level.INFO, "[OffTheRails][traza] " + pr.getUsername() + " dentro de un bloque tras el cambio de fase: al piso");
                 Partida.P.llevarAlTren(pr, null);
             }
         }
@@ -1204,7 +1204,7 @@ final class Juego {
                 inv.addItemStack(new ItemStack(k[0], Integer.parseInt(k[1])));
             }
         } catch (Throwable fallo) {
-            LOG.log(Level.WARNING, "[HS_Tren] No se pudo dar el kit a " + pr.getUsername(), fallo);
+            LOG.log(Level.WARNING, "[OffTheRails] No se pudo dar el kit a " + pr.getUsername(), fallo);
         }
     }
 
@@ -1225,7 +1225,7 @@ final class Juego {
                 inv.clear();
             }
         } catch (Throwable fallo) {
-            LOG.log(Level.WARNING, "[HS_Tren] No se pudo vaciar el inventario de " + pr.getUsername(), fallo);
+            LOG.log(Level.WARNING, "[OffTheRails] No se pudo vaciar el inventario de " + pr.getUsername(), fallo);
         }
     }
 
@@ -1245,7 +1245,7 @@ final class Juego {
         }
         boolean parado = estado == Estado.FINAL || (estado == Estado.JEFE && jefe.trenParado()) || tren.velocidad < PARADO;
         if (pj.distance(pivote) > RADIO_PERDIDO) {
-            LOG.log(Level.INFO, "[HS_Tren][traza] " + pr.getUsername() + " lejos del tren (dist " + String.format(java.util.Locale.ROOT, "%.1f", pj.distance(pivote)) + " > " + RADIO_PERDIDO + ", pos " + pj + "): se le devolvera al tren");
+            LOG.log(Level.INFO, "[OffTheRails][traza] " + pr.getUsername() + " lejos del tren (dist " + String.format(java.util.Locale.ROOT, "%.1f", pj.distance(pivote)) + " > " + RADIO_PERDIDO + ", pos " + pj + "): se le devolvera al tren");
             porSubir.add(id);
             return;
         }
@@ -1295,7 +1295,7 @@ final class Juego {
                     pr.sendMessage(T.t("hstren.chat.inventarioLleno", "item", Tramos.item(b.item())));
                 }
             } catch (Throwable fallo) {
-                LOG.log(Level.WARNING, "[HS_Tren] No se pudo dar " + b.item(), fallo);
+                LOG.log(Level.WARNING, "[OffTheRails] No se pudo dar " + b.item(), fallo);
             }
         }
     }
@@ -1405,7 +1405,7 @@ final class Juego {
             }
             jefe.limpiar();
         } catch (Throwable fallo) {
-            LOG.log(Level.WARNING, "[HS_Tren] No se pudieron quitar los asaltantes", fallo);
+            LOG.log(Level.WARNING, "[OffTheRails] No se pudieron quitar los asaltantes", fallo);
         }
         cola.clear();
         Avisos.limpiar(mundo);
@@ -1453,19 +1453,19 @@ final class Juego {
         try {
             asaltos.limpiar();
         } catch (Throwable fallo) {
-            LOG.log(Level.WARNING, "[HS_Tren] No se pudieron quitar los asaltantes", fallo);
+            LOG.log(Level.WARNING, "[OffTheRails] No se pudieron quitar los asaltantes", fallo);
         }
         try {
             jefe.limpiar();
         } catch (Throwable fallo) {
-            LOG.log(Level.WARNING, "[HS_Tren] No se pudo quitar el jefe", fallo);
+            LOG.log(Level.WARNING, "[OffTheRails] No se pudo quitar el jefe", fallo);
         }
         try {
             Cubi.quitar(mundo);
             Rotulos.quitar(mundo);
             Vitrina.quitar(mundo);
         } catch (Throwable fallo) {
-            LOG.log(Level.WARNING, "[HS_Tren] No se pudo quitar a Cubi o los rotulos", fallo);
+            LOG.log(Level.WARNING, "[OffTheRails] No se pudo quitar a Cubi o los rotulos", fallo);
         }
         tren.quitar();
         if (Vagones.ultimo == tren) {

@@ -169,11 +169,11 @@ final class Prefabs {
                     nombres.add(nombre);
                 }
             }
-            LOG.log(Level.INFO, "[HS_Tren] Prefab " + clave + " de " + pack + ": " + filas.size() + " bloques"
+            LOG.log(Level.INFO, "[OffTheRails] Prefab " + clave + " de " + pack + ": " + filas.size() + " bloques"
                     + (malos > 0 ? " (" + malos + " con bloque que no existe, quitados)" : ""));
             return new Pieza(filas, nombres);
         } catch (Throwable fallo) {
-            LOG.log(Level.WARNING, "[HS_Tren] No se pudo leer el prefab " + clave + " (" + elegido + "): se usa el diseno por codigo", fallo);
+            LOG.log(Level.WARNING, "[OffTheRails] No se pudo leer el prefab " + clave + " (" + elegido + "): se usa el diseno por codigo", fallo);
             return NADA;
         }
     }

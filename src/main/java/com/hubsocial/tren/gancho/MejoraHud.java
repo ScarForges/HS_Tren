@@ -158,7 +158,7 @@ final class MejoraHud {
                 }
                 ULTIMO.put(pr.getUuid(), k);
             } catch (Throwable t) {
-                Bloques.aviso("[HS_TrenGancho] HUD de mejora: no se pudo mostrar", t);
+                Bloques.aviso("[OffTheRails] HUD de mejora: no se pudo mostrar", t);
             }
         }
     }

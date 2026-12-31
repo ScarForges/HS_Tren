@@ -23,7 +23,7 @@ final class Cajas {
     static final float ESCALA = 1.5f;
 
     static float escala() {
-        return Ajustes.sabotaje() ? 1f : ESCALA;
+        return ESCALA;
     }
     static final int ENTRE_MIN = 75, ENTRE_MAX = 110, PRIMERA_MIN = 50, PRIMERA_MAX = 62;
     static final int AEREO_MIN = 18, AEREO_MAX = 23;
@@ -152,7 +152,7 @@ final class Cajas {
             de(w).add(c);
             creadas++;
             deAnden++;
-            Bloques.log("[HS_TrenGancho] caja en el anden de la estacion x=" + x0 + " (" + n + " " + b[0] + ")");
+            Bloques.log("[OffTheRails] caja en el anden de la estacion x=" + x0 + " (" + n + " " + b[0] + ")");
             return;
         }
     }
@@ -225,7 +225,7 @@ final class Cajas {
             avisar(w, Mapa.tramo() < 4 || !Integer.valueOf(Mapa.tramo()).equals(ROTULADO.put(w, Mapa.tramo())));
             TrenCubi.evento(w, "cajas");
         }
-        Bloques.log("[HS_TrenGancho] cajas en paracaidas: " + hechas + " de " + n + " desde x " + Math.round(x0));
+        Bloques.log("[OffTheRails] cajas en paracaidas: " + hechas + " de " + n + " desde x " + Math.round(x0));
         return hechas;
     }
 
@@ -323,7 +323,7 @@ final class Cajas {
                             com.hypixel.hytale.protocol.SoundCategory.UI);
                 }
             } catch (Throwable t) {
-                Bloques.aviso("[HS_TrenGancho] Aviso de cajas", t);
+                Bloques.aviso("[OffTheRails] Aviso de cajas", t);
             }
         }
     }
@@ -383,9 +383,9 @@ final class Cajas {
             c.ancla.y -= caida * facil * flare * dt;
             double env = 0.7 + 0.6 * Math.exp(-c.t / 2.5);
             double calma = conoce ? 0.55 + 0.45 * Math.max(0, Math.min(1, alt / 6)) : 1;
-            double a = Ajustes.sabotaje() ? 0 : AMPLITUD * env * calma;
+            double a = AMPLITUD * env * calma;
             double w0 = Math.PI * 2 / PERIODO;
-            double viento = Ajustes.sabotaje() ? 0 : 0.05 * Math.sin(0.31 * c.t + c.fase2) + 0.03 * Math.sin(0.83 * c.t + c.fase);
+            double viento = 0.05 * Math.sin(0.31 * c.t + c.fase2) + 0.03 * Math.sin(0.83 * c.t + c.fase);
             double ax = a * Math.sin(w0 * c.t + c.fase) + viento, az = a * 0.7 * Math.sin(w0 * 0.83 * c.t + c.fase2) + viento * 0.6;
             c.tAviso += dt;
             if (conoce && alt > 3 && alt < 60 && c.tAviso >= AVISO_CADA) {
@@ -475,7 +475,7 @@ final class Cajas {
             quitar(w, c);
             return;
         }
-        double w0 = Math.PI * 2 / PERIODO, a = Ajustes.sabotaje() ? 0 : AMPLITUD * (0.6 + 0.6 * Math.exp(-c.t / 2.5));
+        double w0 = Math.PI * 2 / PERIODO, a = AMPLITUD * (0.6 + 0.6 * Math.exp(-c.t / 2.5));
         double ax = a * Math.sin(w0 * c.t + c.fase) - 0.3 * Math.min(1, c.vx / 15), az = a * 0.6 * Math.sin(w0 * 0.83 * c.t + c.fase2);
         Vector3d p = new Vector3d(c.ancla.x + LARGO * Math.sin(ax), c.ancla.y - LARGO * Math.cos(ax) * Math.cos(az), c.ancla.z + LARGO * Math.sin(az));
         girar(st, c.cofre, (float) az, (float) -ax);

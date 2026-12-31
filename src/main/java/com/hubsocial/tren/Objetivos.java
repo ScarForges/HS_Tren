@@ -64,7 +64,7 @@ final class Objetivos {
                     antes[1] = bot;
                 }
             } catch (Throwable fallo) {
-                Registro.R.log(Level.WARNING, "[HS_Tren] Panel de objetivos: no se pudo actualizar", fallo);
+                Registro.R.log(Level.WARNING, "[OffTheRails] Panel de objetivos: no se pudo actualizar", fallo);
             }
         }
     }

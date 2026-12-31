@@ -519,7 +519,7 @@ final class Gancho {
         try {
             Grua.paso(w, store, dt);
         } catch (Throwable e) {
-            Bloques.aviso("[HS_TrenGancho] Grua", e);
+            Bloques.aviso("[OffTheRails] Grua", e);
         }
 
         List<Ref<EntityStore>> sueltos = null, enemigos = null;
@@ -626,7 +626,7 @@ final class Gancho {
                     double tMax = alc / Math.max(1, velIda(t)) + (t.conObjetivo() ? 1.2 : 0.6);
                     if (t.rel.distance(t.origenRel) > alc || t.t > tMax) {
                         if (Ajustes.traza) {
-                            Bloques.log("[HS_TrenGancho] traza: falla en " + pos + " t=" + String.format("%.2f", t.t));
+                            Bloques.log("[OffTheRails] traza: falla en " + pos + " t=" + String.format("%.2f", t.t));
                         }
                         fallos++;
                         if (!t.grua) {
@@ -642,7 +642,7 @@ final class Gancho {
                 boolean llega = dest == null || dist <= Ajustes.RADIO_ENTREGA || t.tVuelta > Ajustes.T_MAX_VUELTA;
                 if (llega) {
                     if (Ajustes.traza) {
-                        Bloques.log("[HS_TrenGancho] traza: vuelta en " + String.format("%.2f", t.tVuelta) + " s ("
+                        Bloques.log("[OffTheRails] traza: vuelta en " + String.format("%.2f", t.tVuelta) + " s ("
                                 + (t.vacia ? "vacia" : t.n + " " + t.item) + ")");
                     }
                     if (t.grua && !t.vacia && dest != null && dist < 3
@@ -763,7 +763,7 @@ final class Gancho {
         }
         particula(st, P_POP, origen, otros(w, dueno));
         if (Ajustes.traza) {
-            Bloques.log("[HS_TrenGancho] traza: tiro en " + origen + (t.conObjetivo() ? " (con ayuda)" : ""));
+            Bloques.log("[OffTheRails] traza: tiro en " + origen + (t.conObjetivo() ? " (con ayuda)" : ""));
         }
     }
 
@@ -1060,7 +1060,7 @@ final class Gancho {
         }
         tironDeOro(w, store, t);
         if (Ajustes.traza) {
-            Bloques.log("[HS_TrenGancho] traza: muerde en " + t.agarre + ", vuelve con " + t.n + " " + item);
+            Bloques.log("[OffTheRails] traza: muerde en " + t.agarre + ", vuelve con " + t.n + " " + item);
         }
     }
 
@@ -1319,7 +1319,7 @@ final class Gancho {
                 a = ModelAsset.getAssetMap().getAsset(MODELO_IDA);
             }
             if (a == null) {
-                Bloques.aviso("[HS_TrenGancho] Falta el ModelAsset " + modelo + ": sin gancho", null);
+                Bloques.aviso("[OffTheRails] Falta el ModelAsset " + modelo + ": sin gancho", null);
                 return null;
             }
             float yaw = (float) Math.atan2(-dir.x, -dir.z), pitch = (float) Math.asin(Math.max(-1, Math.min(1, dir.y)));
@@ -1338,13 +1338,13 @@ final class Gancho {
                     h.addComponent(BeamComponent.getComponentType(),
                             new BeamComponent(AttachedBeam.toEntity(cuerda, ESCALA_CUERDA, null, ancla, nodo)));
                 } catch (Throwable sinCuerda) {
-                    Bloques.aviso("[HS_TrenGancho] Gancho sin cuerda", sinCuerda);
+                    Bloques.aviso("[OffTheRails] Gancho sin cuerda", sinCuerda);
                 }
             }
             Ref<EntityStore> r = st.addEntity(h, AddReason.SPAWN);
             return r != null && r.isValid() ? r : null;
         } catch (Throwable t) {
-            Bloques.aviso("[HS_TrenGancho] No se pudo crear la punta del gancho", t);
+            Bloques.aviso("[OffTheRails] No se pudo crear la punta del gancho", t);
             return null;
         }
     }
@@ -1371,7 +1371,7 @@ final class Gancho {
                 store.removeEntity(r, RemoveReason.REMOVE);
             }
         } catch (Throwable t) {
-            Bloques.aviso("[HS_TrenGancho] No se pudo quitar una entidad del gancho", t);
+            Bloques.aviso("[OffTheRails] No se pudo quitar una entidad del gancho", t);
         }
     }
 
@@ -1383,7 +1383,7 @@ final class Gancho {
         try {
             pila = new ItemStack(item, n);
         } catch (Throwable t) {
-            Bloques.aviso("[HS_TrenGancho] No se pudo dar " + item, t);
+            Bloques.aviso("[OffTheRails] No se pudo dar " + item, t);
             return;
         }
         entregarPila(w, store, dueno, pila);
@@ -1407,7 +1407,7 @@ final class Gancho {
             ItemStack resto = inv.addItemStack(pila).getRemainder();
             return resto == null || ItemStack.isEmpty(resto) ? null : resto;
         } catch (Throwable t) {
-            Bloques.aviso("[HS_TrenGancho] No se pudo dar " + pila.getItemId(), t);
+            Bloques.aviso("[OffTheRails] No se pudo dar " + pila.getItemId(), t);
             return pila;
         }
     }
@@ -1668,7 +1668,7 @@ final class Gancho {
                 v.set(0, 0, 0);
             }
         } catch (Throwable e) {
-            Bloques.aviso("[HS_TrenGancho] Arpon: no se pudo mover al enemigo", e);
+            Bloques.aviso("[OffTheRails] Arpon: no se pudo mover al enemigo", e);
             return;
         }
         Pulido.tinte(store, presa, ATURDIDO, true);

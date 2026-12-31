@@ -49,7 +49,7 @@ final class Variante {
                 }
             }
         } catch (Throwable t) {
-            Bloques.aviso("[HS_TrenGancho] No se pudo cambiar el gancho del inventario", t);
+            Bloques.aviso("[OffTheRails] No se pudo cambiar el gancho del inventario", t);
         }
         return n;
     }

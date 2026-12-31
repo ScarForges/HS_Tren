@@ -423,7 +423,7 @@ final class Tutorial {
             boolean todo = pa.encargoCompleto();
             j.llamarada(1, todo);
             Aros.a2(j, Aros.S_MONEDA, 0.9f, 1f);
-            Registro.R.info("[HS_Tren] socorro: la caldera recibe 1 de " + ped.item() + " (tramo " + (j.tramo + 1) + ")");
+            Registro.R.info("[OffTheRails] socorro: la caldera recibe 1 de " + ped.item() + " (tramo " + (j.tramo + 1) + ")");
             if (todo) {
                 Enlace.encargosHechos++;
                 Aros.a2(j, Aros.S_COMBO, 1f, 1f);

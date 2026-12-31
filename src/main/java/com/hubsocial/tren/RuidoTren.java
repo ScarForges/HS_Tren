@@ -50,7 +50,7 @@ final class RuidoTren {
         } catch (Throwable fallo) {
             if (!aviso) {
                 aviso = true;
-                Registro.R.log(Level.WARNING, "[HS_Tren] RuidoTren: fallo (sigue sin el)", fallo);
+                Registro.R.log(Level.WARNING, "[OffTheRails] RuidoTren: fallo (sigue sin el)", fallo);
             }
         }
     }

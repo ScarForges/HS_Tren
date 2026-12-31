@@ -50,7 +50,7 @@ final class Pulido {
 
     static void aviso1(String clave, String txt) {
         if (AVISADOS.add(clave)) {
-            Bloques.log("[HS_TrenGancho] " + txt);
+            Bloques.log("[OffTheRails] " + txt);
         }
     }
 

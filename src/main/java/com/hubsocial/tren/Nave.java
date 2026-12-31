@@ -229,7 +229,7 @@ final class Nave {
         try {
             filtro = PacketAdapters.registerInbound((PlayerPacketWatcher) Nave::paquete);
         } catch (Throwable fallo) {
-            LOG.log(Level.WARNING, "[HS_Tren] Nave: sin vigilante de movimiento (se pilotara con la mirada)", fallo);
+            LOG.log(Level.WARNING, "[OffTheRails] Nave: sin vigilante de movimiento (se pilotara con la mirada)", fallo);
         }
         try {
             filtroCamara = PacketAdapters.registerOutbound((PlayerPacketWatcher) (pr, p) -> {
@@ -241,7 +241,7 @@ final class Nave {
                 }
             });
         } catch (Throwable fallo) {
-            LOG.log(Level.WARNING, "[HS_Tren] Nave: sin vigilante de camara", fallo);
+            LOG.log(Level.WARNING, "[OffTheRails] Nave: sin vigilante de camara", fallo);
         }
     }
 
@@ -353,7 +353,7 @@ final class Nave {
         } catch (Throwable fallo) {
             if (!avisoMirada) {
                 avisoMirada = true;
-                LOG.log(Level.WARNING, "[HS_Tren] Nave: fallo en el clic por interaccion", fallo);
+                LOG.log(Level.WARNING, "[OffTheRails] Nave: fallo en el clic por interaccion", fallo);
             }
         }
     }
@@ -403,7 +403,7 @@ final class Nave {
             p.ratonNs = System.nanoTime();
             pulsar(p, mb.state != MouseButtonState.Released, ev.getTargetEntityRef(), RAFAGA_MAX_S);
         } catch (Throwable fallo) {
-            LOG.log(Level.WARNING, "[HS_Tren] Nave: fallo en el clic", fallo);
+            LOG.log(Level.WARNING, "[OffTheRails] Nave: fallo en el clic", fallo);
         }
     }
 
@@ -521,7 +521,7 @@ final class Nave {
         } catch (Throwable fallo) {
             if (!aviso) {
                 aviso = true;
-                LOG.log(Level.WARNING, "[HS_Tren] Nave: fallo (se sigue)", fallo);
+                LOG.log(Level.WARNING, "[OffTheRails] Nave: fallo (se sigue)", fallo);
             }
         }
     }
@@ -592,7 +592,7 @@ final class Nave {
         notas++;
         for (Piloto p : PILOTOS.values()) {
             double[] r = p.red;
-            LOG.log(Level.INFO, String.format(java.util.Locale.ROOT, "[HS_Tren] Mando de %s: %s; rumbo %.0f/%.0f grados; teclas lado %+.1f alto %+.1f gas %+.1f"
+            LOG.log(Level.INFO, String.format(java.util.Locale.ROOT, "[OffTheRails] Mando de %s: %s; rumbo %.0f/%.0f grados; teclas lado %+.1f alto %+.1f gas %+.1f"
                             + " (cuerpo %.1f %.1f %.1f, cliente %s, %s); nave y %+.1f z %+.1f a %+.1f %+.1f b/s; recolocado %d+%d; clics %d (%d por cadena), disparos %d, aciertos %d; manda %s, cautivo %s, cadenas %s%s",
                     p.pr.getUsername(), p.timon.resumen(), Math.toDegrees(p.timon.lat()), Math.toDegrees(p.timon.pit()), p.kz, p.ky, p.kx, p.vel.x, p.vel.y,
                     p.vel.z, r == null ? "nada" : String.format(java.util.Locale.ROOT, "%.1f %.1f %.1f", r[0], r[1], r[2]), (porRed(p) ? "manda el cliente" : "manda el cuerpo") + (p.quieto ? ", quieto" : p.quietoH ? ", quieto de lado" : "")
@@ -1043,7 +1043,7 @@ final class Nave {
             p.clavadaS = 0;
             if (!p.memo.mirada) {
                 p.memo.mirada = true;
-                LOG.log(Level.INFO, "[HS_Tren] Nave: el raton llega con la via A (" + p.pr.getUsername() + ")");
+                LOG.log(Level.INFO, "[OffTheRails] Nave: el raton llega con la via A (" + p.pr.getUsername() + ")");
             }
         } else {
             p.quietaS += p.memo.mirada || p.teclaS > 0 ? 0 : dt;
@@ -1057,7 +1057,7 @@ final class Nave {
             p.mandan = false;
             p.teclaS = 0;
             p.timon.cautivar();
-            LOG.log(Level.WARNING, "[HS_Tren] Nave: " + p.pr.getUsername() + " pasa a la via B: " + por);
+            LOG.log(Level.WARNING, "[OffTheRails] Nave: " + p.pr.getUsername() + " pasa a la via B: " + por);
         }
     }
 
@@ -1133,7 +1133,7 @@ final class Nave {
             p.mandan = true;
             if (!p.memo.teclas) {
                 p.memo.teclas = true;
-                LOG.log(Level.INFO, "[HS_Tren] Nave: llegan las teclas de " + p.pr.getUsername());
+                LOG.log(Level.INFO, "[OffTheRails] Nave: llegan las teclas de " + p.pr.getUsername());
                 Partida pa = Partida.P;
                 if (pa.activo != null) {
                     pa.activo.mundo.execute(() -> Juego.titulo(p.pr, T.r("hstren.nave.teclas"), T.r("hstren.nave.teclas.sub"), false));
@@ -1245,7 +1245,7 @@ final class Nave {
                     }
                 }
             } catch (Throwable fallo) {
-                LOG.log(Level.WARNING, "[HS_Tren] Nave: no se pudo bajar del vuelo a " + p.pr.getUsername(), fallo);
+                LOG.log(Level.WARNING, "[OffTheRails] Nave: no se pudo bajar del vuelo a " + p.pr.getUsername(), fallo);
             }
         };
         try {
@@ -1335,7 +1335,7 @@ final class Nave {
             if (asset == null) {
                 if (!avisoInvisible) {
                     avisoInvisible = true;
-                    LOG.log(Level.WARNING, "[HS_Tren] Nave: falta el modelo " + MODELO_INVISIBLE + ": el piloto se vera");
+                    LOG.log(Level.WARNING, "[OffTheRails] Nave: falta el modelo " + MODELO_INVISIBLE + ": el piloto se vera");
                 }
                 return;
             }
@@ -1347,7 +1347,7 @@ final class Nave {
         } catch (Throwable fallo) {
             if (!avisoInvisible) {
                 avisoInvisible = true;
-                LOG.log(Level.WARNING, "[HS_Tren] Nave: no se pudo volver invisible al piloto", fallo);
+                LOG.log(Level.WARNING, "[OffTheRails] Nave: no se pudo volver invisible al piloto", fallo);
             }
         }
     }
@@ -1363,7 +1363,7 @@ final class Nave {
             }
             restaurarModelo(ref, ref.getStore(), guardado);
         } catch (Throwable fallo) {
-            LOG.log(Level.WARNING, "[HS_Tren] Nave: no se pudo devolver el modelo a " + pr.getUsername(), fallo);
+            LOG.log(Level.WARNING, "[OffTheRails] Nave: no se pudo devolver el modelo a " + pr.getUsername(), fallo);
         }
     }
 
@@ -1411,7 +1411,7 @@ final class Nave {
                 }
             }
         } catch (Throwable fallo) {
-            LOG.log(Level.WARNING, "[HS_Tren] Nave: no se pudo arreglar el modelo de " + pr.getUsername() + " al entrar", fallo);
+            LOG.log(Level.WARNING, "[OffTheRails] Nave: no se pudo arreglar el modelo de " + pr.getUsername() + " al entrar", fallo);
         }
     }
 
@@ -1639,7 +1639,7 @@ final class Nave {
             try {
                 DamageSystems.executeDamage(goblin, st, new Damage(new Damage.EntitySource(ref), DamageCause.PROJECTILE, (float) (DANO_GOBLIN * Enlace.forja)));
             } catch (Throwable fallo) {
-                LOG.log(Level.WARNING, "[HS_Tren] Nave: el disparo no pudo dañar al goblin", fallo);
+                LOG.log(Level.WARNING, "[OffTheRails] Nave: el disparo no pudo dañar al goblin", fallo);
             }
         }
     }
@@ -1753,7 +1753,7 @@ final class Nave {
             if (!avisoSolo) {
                 avisoSolo = true;
                 disparoSolo = true;
-                LOG.log(Level.INFO, "[HS_Tren] Nave: sin clics de " + p.pr.getUsername() + ": los cañones disparan solos al apuntar");
+                LOG.log(Level.INFO, "[OffTheRails] Nave: sin clics de " + p.pr.getUsername() + ": los cañones disparan solos al apuntar");
             }
             j.mundo.execute(() -> disparar(j, p, null, true));
         }
@@ -1777,7 +1777,7 @@ final class Nave {
         } catch (Throwable fallo) {
             if (!avisoVuelo) {
                 avisoVuelo = true;
-                LOG.log(Level.WARNING, "[HS_Tren] Nave: no se pudo poner a volar al piloto", fallo);
+                LOG.log(Level.WARNING, "[OffTheRails] Nave: no se pudo poner a volar al piloto", fallo);
             }
             return false;
         }
@@ -1793,7 +1793,7 @@ final class Nave {
             mm.applyDefaultSettings();
             mm.update(pr.getPacketHandler());
         } catch (Throwable fallo) {
-            LOG.log(Level.WARNING, "[HS_Tren] Nave: no se pudo quitar el vuelo a " + pr.getUsername(), fallo);
+            LOG.log(Level.WARNING, "[OffTheRails] Nave: no se pudo quitar el vuelo a " + pr.getUsername(), fallo);
         }
     }
 
@@ -1845,7 +1845,7 @@ final class Nave {
         } catch (Throwable fallo) {
             if (!avisoVuelo) {
                 avisoVuelo = true;
-                LOG.log(Level.WARNING, "[HS_Tren] Nave: teletransporte del piloto", fallo);
+                LOG.log(Level.WARNING, "[OffTheRails] Nave: teletransporte del piloto", fallo);
             }
             return false;
         }
@@ -1964,16 +1964,16 @@ final class Nave {
         StringBuilder quien = new StringBuilder();
         for (Piloto p : PILOTOS.values()) {
             quien.append(quien.length() == 0 ? "" : ", ").append(p.pr.getUsername()).append(" ").append(p.balas).append("/").append(BALAS)
-                    .append(p.recargando ? " recargando" : "").append(GUARDADOS.containsKey(p.pr.getUuid()) ? " invisible" : "")
-                    .append("; ").append(p.timon.resumen()).append("; teclas ").append(porRed(p) ? "por la red" : "por el cuerpo");
+                    .append(p.recargando ? " reloading" : "").append(GUARDADOS.containsKey(p.pr.getUuid()) ? " invisible" : "")
+                    .append("; ").append(p.timon.resumen()).append("; keys ").append(porRed(p) ? "from packets" : "from body");
         }
-        return PILOTOS.size() + " a los mandos [" + quien + "], " + A_PIE.size() + " a pie; pilotado " + (int) pilotado + " s, " + tomas
-                + " subidas; wishMovement " + (intenciones > 0 ? "si (" + intenciones + ")" : "no")
-                + "; clics " + clics + " (" + cadenas + " por cadena)" + (disparoSolo ? " -> disparo solo" : "") + "; disparos " + disparos + ", aciertos " + aciertos
-                + String.format(java.util.Locale.ROOT, "; rumbo z %+.1f y %+.1f, teclas z %+.1f y %+.1f b/s", rumboZ, rumboY, teclaZ, teclaY)
-                + "; boost x" + String.format(java.util.Locale.ROOT, "%.2f", boostK) + " (" + boosts + " en marcha, " + esquivas + " esquivas"
-                + (reloj < boostListo ? ", recargando" : ", listo") + ")"
-                + "; vuelo (quiebros " + quiebros + ", recolocado por delante " + hops + ", correa " + correas + ", vuelo repuesto " + vuelos
-                + ")" + (invertir ? "; teclas giradas" : "") + "; camara " + vista + ", cadenas " + TIPOS + ", fijado " + (fijado == null ? "nada" : fijado.jefe() ? "jefe" : fijado.globo() != null ? "globo" : fijado.tiro() != null ? "tiro del jefe" : "goblin");
+        return PILOTOS.size() + " piloting [" + quien + "], " + A_PIE.size() + " on foot; piloted " + (int) pilotado + " s, " + tomas
+                + " boardings; wishMovement " + (intenciones > 0 ? "yes (" + intenciones + ")" : "no")
+                + "; clicks " + clics + " (" + cadenas + " chained)" + (disparoSolo ? " -> auto fire" : "") + "; shots " + disparos + ", hits " + aciertos
+                + String.format(java.util.Locale.ROOT, "; heading z %+.1f y %+.1f, keys z %+.1f y %+.1f b/s", rumboZ, rumboY, teclaZ, teclaY)
+                + "; boost x" + String.format(java.util.Locale.ROOT, "%.2f", boostK) + " (" + boosts + " running, " + esquivas + " dodges"
+                + (reloj < boostListo ? ", recharging" : ", ready") + ")"
+                + "; flight (dodges " + quiebros + ", moved ahead " + hops + ", leash " + correas + ", flight restored " + vuelos
+                + ")" + (invertir ? "; keys inverted" : "") + "; camera " + vista + ", chains " + TIPOS + ", locked " + (fijado == null ? "nothing" : fijado.jefe() ? "boss" : fijado.globo() != null ? "critter" : fijado.tiro() != null ? "boss shot" : "goblin");
     }
 }

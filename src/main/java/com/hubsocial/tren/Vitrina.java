@@ -328,7 +328,7 @@ final class Vitrina {
         sonar(st, SND_GOLPE, cc, 0.6f, 1.2f);
         fx(st, FX_POLVO, cc);
         Cubi.evento(w, "craft");
-        Registro.R.info("[HS_Tren] mejora: " + pr.getUsername() + " pone " + puesto.getItemId() + " en " + bloque + " (-> " + sig + ")");
+        Registro.R.info("[OffTheRails] mejora: " + pr.getUsername() + " pone " + puesto.getItemId() + " en " + bloque + " (-> " + sig + ")");
     }
 
     static boolean abrirGancho(World w, PlayerRef pr) {
@@ -408,7 +408,7 @@ final class Vitrina {
         if (j != null && !st.isProcessing()) {
             acreditar(j, st);
         }
-        Registro.R.info("[HS_Tren] mejora (mesa del gancho): " + pr.getUsername() + " mejora " + antes + " -> " + sig);
+        Registro.R.info("[OffTheRails] mejora (mesa del gancho): " + pr.getUsername() + " mejora " + antes + " -> " + sig);
     }
 
     static int tierArmadura(UUID quien) {
@@ -508,7 +508,7 @@ final class Vitrina {
         if (j != null) {
             acreditar(j, st);
         }
-        Registro.R.info("[HS_Tren] armadura: " + pr.getUsername() + " sube el set a " + ARM_TIER[t + 1]);
+        Registro.R.info("[OffTheRails] armadura: " + pr.getUsername() + " sube el set a " + ARM_TIER[t + 1]);
         return "ok";
     }
 
@@ -826,7 +826,7 @@ final class Vitrina {
             }
         }
         acreditar(j, st);
-        Registro.R.info("[HS_Tren] mejora: " + pr.getUsername() + " mejora " + antes + " -> " + sig + " en " + v.bloque);
+        Registro.R.info("[OffTheRails] mejora: " + pr.getUsername() + " mejora " + antes + " -> " + sig + " en " + v.bloque);
     }
 
     private static boolean dar(Store<EntityStore> st, Ref<EntityStore> ref, ItemStack s, boolean mano) {
@@ -878,7 +878,7 @@ final class Vitrina {
         if (pr != null && avisar) {
             pr.sendMessage(T.msg(pr, T.r(todo ? "hstren.vitrina.devuelto" : "hstren.vitrina.pendiente", "nombre", nombre)));
         }
-        Registro.R.info("[HS_Tren] mejora: se devuelve " + nombre + " a " + v.duenoNombre + (todo ? "" : " (parte pendiente: no le cabe)"));
+        Registro.R.info("[OffTheRails] mejora: se devuelve " + nombre + " a " + v.duenoNombre + (todo ? "" : " (parte pendiente: no le cabe)"));
     }
 
     private static void no(Store<EntityStore> st, Pieza p, Vector3d d, UUID quien, long ahora) {

@@ -66,7 +66,7 @@ final class Diseno {
         int[] id = new int[LX * LY * LZ], rot = new int[LX * LY * LZ], fill = new int[LX * LY * LZ];
         Prefabs.Pieza p = Prefabs.pieza(fase.prefab);
         if (p == null) {
-            LOG.log(Level.SEVERE, "[HS_Tren] Falta el prefab " + fase.prefab + ": se usa Tren.prefab.json");
+            LOG.log(Level.SEVERE, "[OffTheRails] Falta el prefab " + fase.prefab + ": se usa Tren.prefab.json");
             p = Prefabs.pieza(Prefabs.TREN);
         }
         int fuera = 0;
@@ -84,7 +84,7 @@ final class Diseno {
             }
         }
         if (fuera > 0) {
-            LOG.log(Level.WARNING, "[HS_Tren] " + fuera + " bloques del prefab " + fase.prefab + " se salen del grid y no se ponen");
+            LOG.log(Level.WARNING, "[OffTheRails] " + fuera + " bloques del prefab " + fase.prefab + " se salen del grid y no se ponen");
         }
         int[] ejes = ejes(id, rot, fill);
         piezasGancho(id, rot, fill, fase);

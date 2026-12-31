@@ -370,7 +370,7 @@ final class Asaltos {
         Cubi.comentar(j.mundo, "evento" + Partida.P.asaltosRechazados.get() + "-" + j.tramo,
                 T.r(Ventajas.mirador >= 3 ? "hstren.cubi.asaltoMirador" : "hstren.cubi.asaltoAviso"), "Ups", true);
         clima(b.clima());
-        LOG.log(Level.INFO, "[HS_Tren] Evento de asalto en el tramo " + (j.tramo + 1) + " (" + b.clima() + ", " + (int) ev.combate + " s)");
+        LOG.log(Level.INFO, "[OffTheRails] Evento de asalto en el tramo " + (j.tramo + 1) + " (" + b.clima() + ", " + (int) ev.combate + " s)");
     }
 
     private void pasoEvento(Vector3d p, boolean puede, Store<EntityStore> store) {
@@ -497,7 +497,7 @@ final class Asaltos {
             if (id != null && com.hypixel.hytale.server.core.asset.type.weather.config.Weather.getAssetMap().getIndex(id) < 0) {
                 if (!avisoClima) {
                     avisoClima = true;
-                    LOG.log(Level.WARNING, "[HS_Tren] Asaltos: falta el clima " + id + " (el evento va sin cambio de clima)");
+                    LOG.log(Level.WARNING, "[OffTheRails] Asaltos: falta el clima " + id + " (el evento va sin cambio de clima)");
                 }
                 return;
             }
@@ -512,7 +512,7 @@ final class Asaltos {
         } catch (Throwable fallo) {
             if (!avisoClima) {
                 avisoClima = true;
-                LOG.log(Level.WARNING, "[HS_Tren] Asaltos: no se pudo cambiar el clima a " + id, fallo);
+                LOG.log(Level.WARNING, "[OffTheRails] Asaltos: no se pudo cambiar el clima a " + id, fallo);
             }
         }
     }
@@ -975,7 +975,7 @@ final class Asaltos {
                         DamageSystems.executeDamage(obj, store, new Damage(new Damage.EntitySource(a.ref), DamageCause.PHYSICAL,
                                 (float) (GOLPE_BASE + GOLPE_POR_NIVEL * nivel())));
                     } catch (Throwable fallo) {
-                        LOG.log(Level.WARNING, "[HS_Tren] Asaltos: no se pudo dañar a un jugador", fallo);
+                        LOG.log(Level.WARNING, "[OffTheRails] Asaltos: no se pudo dañar a un jugador", fallo);
                     }
                 }
             }
@@ -1434,7 +1434,7 @@ final class Asaltos {
             if (idx < 0) {
                 if (!avisoRol) {
                     avisoRol = true;
-                    LOG.log(Level.WARNING, "[HS_Tren] Asaltos: no existe el rol de NPC " + rol);
+                    LOG.log(Level.WARNING, "[OffTheRails] Asaltos: no existe el rol de NPC " + rol);
                 }
                 return null;
             }
@@ -1460,7 +1460,7 @@ final class Asaltos {
         } catch (Throwable fallo) {
             if (!avisoNpc) {
                 avisoNpc = true;
-                LOG.log(Level.WARNING, "[HS_Tren] Asaltos: no se pudo crear el NPC " + rol, fallo);
+                LOG.log(Level.WARNING, "[OffTheRails] Asaltos: no se pudo crear el NPC " + rol, fallo);
             }
             return null;
         }
@@ -1515,7 +1515,7 @@ final class Asaltos {
                     try {
                         soltarBotin(a, store);
                     } catch (Throwable fallo) {
-                        LOG.log(Level.WARNING, "[HS_Tren] Asaltos: no se pudo soltar el botin de " + a.rol, fallo);
+                        LOG.log(Level.WARNING, "[OffTheRails] Asaltos: no se pudo soltar el botin de " + a.rol, fallo);
                     }
                 }
                 if (a.tipo == Tipo.SABOTEADOR || a.llegada != null || a.vuelo != null) {
@@ -1733,7 +1733,7 @@ final class Asaltos {
                 }
             }
         } catch (Throwable fallo) {
-            LOG.log(Level.WARNING, "[HS_Tren] Asaltos: no se pudo ajustar la vida de " + a.rol, fallo);
+            LOG.log(Level.WARNING, "[OffTheRails] Asaltos: no se pudo ajustar la vida de " + a.rol, fallo);
         }
         if (a.tipo == Tipo.SABOTEADOR) {
             return;
@@ -1803,7 +1803,7 @@ final class Asaltos {
                     }
                 }
             } catch (Throwable fallo) {
-                LOG.log(Level.WARNING, "[HS_Tren] Asaltos: no se pudo dar el premio a " + pr.getUsername(), fallo);
+                LOG.log(Level.WARNING, "[OffTheRails] Asaltos: no se pudo dar el premio a " + pr.getUsername(), fallo);
             }
             j.tituloLuego(pr, titulo, sb.length() == 0 ? T.r("hstren.premio.lleno") : sb.toString(), 3.5);
         }
@@ -1881,7 +1881,7 @@ final class Asaltos {
         if (id == 0) {
             if (!avisoBarrera) {
                 avisoBarrera = true;
-                LOG.log(Level.WARNING, "[HS_Tren] Asaltos: falta el bloque Barrier; los asaltantes de suelo caeran a la via");
+                LOG.log(Level.WARNING, "[OffTheRails] Asaltos: falta el bloque Barrier; los asaltantes de suelo caeran a la via");
             }
             return;
         }
@@ -1970,7 +1970,7 @@ final class Asaltos {
         try {
             st.putComponent(presa, Frozen.getComponentType(), Frozen.get());
         } catch (Throwable fallo) {
-            LOG.log(Level.WARNING, "[HS_Tren] Arpon: no se pudo congelar la presa", fallo);
+            LOG.log(Level.WARNING, "[OffTheRails] Arpon: no se pudo congelar la presa", fallo);
             return false;
         }
         Presa colgada = new Presa(presa, lx, lz, yaw, System.nanoTime() + (long) (segundos * 1e9));
@@ -2022,7 +2022,7 @@ final class Asaltos {
                 try {
                     store.removeComponentIfExists(q.ref, Frozen.getComponentType());
                 } catch (Throwable fallo) {
-                    LOG.log(Level.WARNING, "[HS_Tren] Arpon: no se pudo soltar la presa", fallo);
+                    LOG.log(Level.WARNING, "[OffTheRails] Arpon: no se pudo soltar la presa", fallo);
                 }
                 it.remove();
             }
@@ -2036,7 +2036,7 @@ final class Asaltos {
         try {
             revisarPresas(j.mundo.getEntityStore().getStore(), true);
         } catch (Throwable fallo) {
-            LOG.log(Level.WARNING, "[HS_Tren] Arpon: no se pudieron soltar las presas", fallo);
+            LOG.log(Level.WARNING, "[OffTheRails] Arpon: no se pudieron soltar las presas", fallo);
             presas.clear();
         }
     }
@@ -2046,7 +2046,7 @@ final class Asaltos {
             try {
                 a.ref.getStore().removeEntity(a.ref, RemoveReason.REMOVE);
             } catch (Throwable fallo) {
-                LOG.log(Level.WARNING, "[HS_Tren] Asaltos: no se pudo quitar " + a.rol, fallo);
+                LOG.log(Level.WARNING, "[OffTheRails] Asaltos: no se pudo quitar " + a.rol, fallo);
             }
         }
     }

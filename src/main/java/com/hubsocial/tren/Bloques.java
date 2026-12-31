@@ -35,7 +35,7 @@ final class Bloques {
         return IDS.computeIfAbsent(nombre, n -> {
             int i = BlockType.getAssetMap().getIndex(n);
             if (i <= 0) {
-                LOG.log(Level.WARNING, "[HS_Tren] El bloque " + n + " no existe");
+                LOG.log(Level.WARNING, "[OffTheRails] El bloque " + n + " no existe");
                 return 0;
             }
             return i;
@@ -103,7 +103,7 @@ final class Bloques {
             return fs.setFluid(x, y, z, f, (byte) Math.max(1, f.getMaxFluidLevel()));
         } catch (Throwable fallo) {
             sinFluidos = true;
-            LOG.log(Level.WARNING, "[HS_Tren] No se pueden poner fluidos: " + fallo);
+            LOG.log(Level.WARNING, "[OffTheRails] No se pueden poner fluidos: " + fallo);
             return false;
         }
     }

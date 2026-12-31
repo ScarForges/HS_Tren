@@ -242,7 +242,7 @@ final class GruaPlataforma {
                 grid.getStore().removeEntity(grid, RemoveReason.REMOVE);
             }
         } catch (Throwable t) {
-            Bloques.aviso("[HS_TrenGancho] No se pudo quitar el suelo del vagon grua", t);
+            Bloques.aviso("[OffTheRails] No se pudo quitar el suelo del vagon grua", t);
         }
     }
 

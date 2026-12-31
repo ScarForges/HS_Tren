@@ -86,7 +86,7 @@ final class Laser {
                 try {
                     z.llega.accept(mundo(j, p, z.b));
                 } catch (Throwable fallo) {
-                    Registro.R.log(Level.WARNING, "[HS_Tren] Laser: fallo al llegar", fallo);
+                    Registro.R.log(Level.WARNING, "[OffTheRails] Laser: fallo al llegar", fallo);
                 }
             }
         }

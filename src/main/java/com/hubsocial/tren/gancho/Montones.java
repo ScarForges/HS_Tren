@@ -60,7 +60,7 @@ final class Montones {
             return mActual.invoke(partidaTren);
         } catch (Throwable t) {
             sinBotin = true;
-            Bloques.aviso("[HS_TrenGancho] No se pudo leer el botin del tramo: los montones del bioma dan cascotes", t);
+            Bloques.aviso("[OffTheRails] No se pudo leer el botin del tramo: los montones del bioma dan cascotes", t);
             return null;
         }
     }
@@ -73,7 +73,7 @@ final class Montones {
                 int min = (int) mMin.invoke(b), max = (int) mMax.invoke(b);
                 return new Object[]{(String) mItem.invoke(b), ThreadLocalRandom.current().nextInt(min, Math.max(min, max) + 1)};
             } catch (Throwable t) {
-                Bloques.aviso("[HS_TrenGancho] Botin del tramo", t);
+                Bloques.aviso("[OffTheRails] Botin del tramo", t);
             }
         }
         return new Object[]{"Rubble_Stone", 1};
@@ -127,7 +127,7 @@ final class Montones {
             return new Carga((String) mItem.invoke(b), (int) mMin.invoke(b), (int) mMax.invoke(b));
         } catch (Throwable t) {
             sinReparto = true;
-            Bloques.aviso("[HS_TrenGancho] No se pudo leer el botin por tramo: los montones del bioma vuelven a ser al azar", t);
+            Bloques.aviso("[OffTheRails] No se pudo leer el botin por tramo: los montones del bioma vuelven a ser al azar", t);
             return null;
         }
     }
@@ -170,7 +170,7 @@ final class Montones {
                 }
             } catch (Throwable t) {
                 sinCaja = true;
-                Bloques.aviso("[HS_TrenGancho] No se pudo leer el botin de las cajas (Tramos.botinCaja): sale el del bioma", t);
+                Bloques.aviso("[OffTheRails] No se pudo leer el botin de las cajas (Tramos.botinCaja): sale el del bioma", t);
             }
         }
         Object[] b = tirarBioma();
@@ -383,9 +383,6 @@ final class Montones {
         int quitar(int n) {
             if (!vivo() || n <= 0) {
                 return 0;
-            }
-            if (Ajustes.sabotaje()) {
-                return n;
             }
             int quitarN = (bloques.size() + tirones - 1) / tirones;
             tirones--;

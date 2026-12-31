@@ -5,7 +5,7 @@ import java.util.logging.Level;
 
 final class Registro {
     static final Registro R = new Registro();
-    private static final HytaleLogger H = HytaleLogger.get("HS_Tren");
+    private static final HytaleLogger H = HytaleLogger.get("OffTheRails");
 
     private Registro() {
     }
