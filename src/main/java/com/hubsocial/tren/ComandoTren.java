@@ -15,7 +15,7 @@ import org.joml.Vector3d;
 
 public final class ComandoTren extends AbstractPlayerCommand {
     static final String PERMISO = "hs.tren.admin";
-    public static final String VERSION = "0.50.3";
+    public static final String VERSION = "0.50.4";
 
     ComandoTren() {
         super("tren", "El tren (staff): estado de la partida y pruebas");
@@ -581,7 +581,7 @@ public final class ComandoTren extends AbstractPlayerCommand {
             return;
         }
         Vector3d p = j.ultimaPos;
-        ctx.sendMessage(Message.raw("HS_Tren " + VERSION + ": tramo " + (pa.tramo + 1) + " (" + pa.actual().nombre() + ") en " + j.mundo.getName()
+        ctx.sendMessage(Message.raw("Off The Rails " + VERSION + ": tramo " + (pa.tramo + 1) + " (" + pa.actual().nombre() + ") en " + j.mundo.getName()
                 + " (" + Tramos.ruta() + "), x=" + (p == null ? "?" : (int) p.x) + (j.tramo < Tramos.TUNELES ? " (frontera " + Tramos.FRONTERA[j.tramo]
                 + (j.abierto ? ", paso abierto" : ", paso cerrado") + ")" : "") + ", " + j.estado + ", "
                 + String.format(java.util.Locale.ROOT, "%.1f", j.tren.velocidad) + " b/s. Fase " + Fases.actual().n + " (" + T.es(Fases.actual().nombre) + ")"

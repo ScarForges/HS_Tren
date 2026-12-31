@@ -135,7 +135,7 @@ final class Prefabs {
                 if (!Files.isRegularFile(p)) {
                     continue;
                 }
-                boolean propio = ap.getManifest() != null && "HS_Tren".equals(ap.getManifest().getName());
+                boolean propio = ap.getManifest() != null && "Off The Rails".equals(ap.getManifest().getName());
                 if (elegido == null || !propio) {
                     elegido = p;
                     pack = ap.getName();

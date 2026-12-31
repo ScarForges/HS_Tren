@@ -1,4 +1,4 @@
-# HS Tren
+# Off The Rails
 
 A train mod for Hytale, made for the Hytale ModJam.
 
